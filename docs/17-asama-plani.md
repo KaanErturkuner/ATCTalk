@@ -18,6 +18,7 @@ Kısaltmalar: ORK orkestratör · ARŞ araştırmacı · SES ses mühendisi · Y
 | 8     | Cila ve v1.0                            | Mobil test, erişilebilirlik, 60 kesit                                         | v1.0                                      |
 
 ## Aşama 0 — Kurulum ve erişim
+Durum: **onaylandı (2026-12-18)**.
 
 Önkoşul (Kaan): özel repo, Cloudflare hesabı, Pages'in GitHub uygulamasına repo erişimi.
 Engelleyen kararlar: AK-01, AK-02, AK-03.
