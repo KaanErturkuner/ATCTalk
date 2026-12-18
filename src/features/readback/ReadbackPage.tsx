@@ -4,6 +4,7 @@ import { readbackPool } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreReadback } from './score';
+import { logAttempt } from '../../lib/attempts';
 
 export function ReadbackPage() {
   const { t } = useI18n();
@@ -45,7 +46,15 @@ export function ReadbackPage() {
       <div style={{ display: 'flex', gap: '0.5rem', marginTop: '0.5rem' }}>
         <button
           type="button"
-          onClick={() => setResult(scoreReadback(line.readbackItems ?? [], typed))}
+          onClick={() => {
+            const r = scoreReadback(line.readbackItems ?? [], typed);
+            setResult(r);
+            void logAttempt({
+              module: 'readback',
+              score: r.total === 0 ? 0 : r.correct / r.total,
+              clipId: clip.id,
+            });
+          }}
         >
           {t('practice.check')}
         </button>

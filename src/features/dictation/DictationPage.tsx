@@ -4,6 +4,7 @@ import { dictationPool } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreDictation } from './score';
+import { logAttempt } from '../../lib/attempts';
 
 export function DictationPage() {
   const { t } = useI18n();
@@ -45,7 +46,14 @@ export function DictationPage() {
         style={{ display: 'block', width: '100%', marginTop: '0.5rem' }}
       />
       <div style={{ display: 'flex', gap: '0.5rem', marginTop: '0.5rem' }}>
-        <button type="button" onClick={() => setResult(scoreDictation(line.text, typed))}>
+        <button
+          type="button"
+          onClick={() => {
+            const r = scoreDictation(line.text, typed);
+            setResult(r);
+            void logAttempt({ module: 'dictation', score: r.accuracy, clipId: clip.id });
+          }}
+        >
           {t('practice.check')}
         </button>
         <button

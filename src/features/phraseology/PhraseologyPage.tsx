@@ -4,6 +4,7 @@ import { useI18n } from '../../lib/i18n';
 import { cardSchema, type Card } from '../../schemas/card';
 import { dueQueue, review, type CardState } from './leitner';
 import { loadStates, saveState } from './store';
+import { logAttempt } from '../../lib/attempts';
 
 const cards: Card[] = cardsData.map((c) => cardSchema.parse(c));
 const byId = new Map(cards.map((c) => [c.id, c]));
@@ -43,6 +44,7 @@ export function PhraseologyPage() {
     const next = review(states[card.id], known, today());
     setStates({ ...states, [card.id]: next });
     void saveState(card.id, next);
+    void logAttempt({ module: 'phraseology', score: known ? 1 : 0 });
     setIndex(index + 1);
     setFlipped(false);
   };

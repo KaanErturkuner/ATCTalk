@@ -5,6 +5,7 @@ import { frequencyClips } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreAnswer } from './score';
+import { logAttempt } from '../../lib/attempts';
 
 type Question = Clip['questions'][number];
 
@@ -84,7 +85,20 @@ export function FrequencyPage() {
       </ol>
       <div style={{ display: 'flex', gap: '0.5rem' }}>
         {!checked ? (
-          <button type="button" onClick={() => setChecked(true)}>
+          <button
+            type="button"
+            onClick={() => {
+              setChecked(true);
+              const ok = clip.questions.filter((q, i) =>
+                scoreAnswer(q.answer, answers[i] ?? ''),
+              ).length;
+              void logAttempt({
+                module: 'frequency',
+                score: ok / clip.questions.length,
+                clipId: clip.id,
+              });
+            }}
+          >
             {t('frequency.check')}
           </button>
         ) : (

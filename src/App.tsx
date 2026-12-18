@@ -9,6 +9,9 @@ import { DictationPage } from './features/dictation/DictationPage';
 import { FrequencyPage } from './features/frequency/FrequencyPage';
 import { DetailsPage } from './features/details/DetailsPage';
 import { PhraseologyPage } from './features/phraseology/PhraseologyPage';
+import { FullFlightPage } from './features/fullflight/FullFlightPage';
+import { AccentSetsPage } from './features/accent/AccentSetsPage';
+import { LogbookPage } from './features/logbook/LogbookPage';
 
 export function App() {
   return (
@@ -39,6 +42,12 @@ function renderRoute(route: ReturnType<typeof useRoute>) {
       return <DetailsPage />;
     case 'phraseology':
       return <PhraseologyPage />;
+    case 'full-flight':
+      return <FullFlightPage />;
+    case 'accent-sets':
+      return <AccentSetsPage />;
+    case 'logbook':
+      return <LogbookPage />;
     default:
       return <ModulePage route={route} />;
   }

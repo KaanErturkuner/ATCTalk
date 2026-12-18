@@ -17,3 +17,4 @@ export const scenarioSchema = z.object({
   ),
   status: contentStatus,
 });
+export type Scenario = z.infer<typeof scenarioSchema>;

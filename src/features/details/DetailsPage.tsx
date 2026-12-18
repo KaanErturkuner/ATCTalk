@@ -4,6 +4,7 @@ import { approvedClips } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreAnswer } from '../frequency/score';
+import { logAttempt } from '../../lib/attempts';
 import { buildDetailQuestions, MIN_DETAIL_QUESTIONS, type DetailQuestion } from './questions';
 import type { Clip } from '../../schemas/clip';
 
@@ -73,6 +74,18 @@ export function DetailsPage() {
     // submit, qi ve input değiştiğinde yeniden kurulması gereken yerel işlevler
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase, left, qi]);
+
+  useEffect(() => {
+    if (phase === 'result' && round && answers.length > 0) {
+      void logAttempt({
+        module: 'details',
+        score: answers.filter((a) => a.ok).length / answers.length,
+        clipId: round.clip.id,
+      });
+    }
+    // yalnızca sonuç ekranına geçişte bir kez kaydedilir
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase]);
 
   if (!round) {
     return (

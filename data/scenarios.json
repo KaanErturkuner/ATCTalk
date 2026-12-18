@@ -1,1 +1,116 @@
-[]
+[
+  {
+    "id": "full-katl",
+    "title": {
+      "tr": "KATL kalkış akışı (taksi → kule → kalkış)",
+      "en": "KATL departure flow (taxi → tower → departure)"
+    },
+    "airport": "KATL",
+    "pilotCallsign": "N3280S",
+    "synthetic": true,
+    "steps": [
+      {
+        "clip": "katl-syn-dep-03",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "katl-syn-gnd-01",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "katl-syn-gnd-04",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "katl-syn-twr-02",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "katl-syn-twr-05",
+        "line": "l1",
+        "task": "readback"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "full-kord",
+    "title": {
+      "tr": "KORD kalkış akışı (taksi → kule → kalkış)",
+      "en": "KORD departure flow (taxi → tower → departure)"
+    },
+    "airport": "KORD",
+    "pilotCallsign": "N7769N",
+    "synthetic": true,
+    "steps": [
+      {
+        "clip": "kord-syn-dep-03",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "kord-syn-gnd-01",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "kord-syn-gnd-04",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "kord-syn-twr-02",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "kord-syn-twr-05",
+        "line": "l1",
+        "task": "readback"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "full-kden",
+    "title": {
+      "tr": "KDEN kalkış akışı (taksi → kule → kalkış)",
+      "en": "KDEN departure flow (taxi → tower → departure)"
+    },
+    "airport": "KDEN",
+    "pilotCallsign": "N2142X",
+    "synthetic": true,
+    "steps": [
+      {
+        "clip": "kden-syn-dep-03",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "kden-syn-gnd-01",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "kden-syn-gnd-04",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "kden-syn-twr-02",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "kden-syn-twr-05",
+        "line": "l1",
+        "task": "readback"
+      }
+    ],
+    "status": "draft"
+  }
+]
