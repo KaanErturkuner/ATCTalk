@@ -10,6 +10,7 @@ export function AudioPlayer({ src, lines }: { src: string; lines: Clip['lines'] 
   const [rate, setRate] = useState(1);
   const [playing, setPlaying] = useState(false);
   const [loop, setLoop] = useState<AbLoop>({});
+  const [segmentEnd, setSegmentEnd] = useState<number | null>(null);
   const active = activeLineIndex(lines, time);
 
   useEffect(() => {
@@ -24,6 +25,10 @@ export function AudioPlayer({ src, lines }: { src: string; lines: Clip['lines'] 
   const onTime = () => {
     const el = audio.current;
     if (!el) return;
+    if (segmentEnd !== null && el.currentTime >= segmentEnd) {
+      el.pause();
+      setSegmentEnd(null);
+    }
     const target = loopSeek(loop, el.currentTime);
     if (target !== null) el.currentTime = target;
     setTime(el.currentTime);
@@ -72,7 +77,9 @@ export function AudioPlayer({ src, lines }: { src: string; lines: Clip['lines'] 
             <button
               type="button"
               onClick={() => {
+                // Satır çalma: yalnızca bu satırın aralığını çalar, sonra durur (readback için).
                 seek(line.t0);
+                setSegmentEnd(line.t1);
                 void audio.current?.play();
               }}
               style={{
