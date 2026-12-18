@@ -26,7 +26,5 @@ test('dil değiştirme İngilizce metni gösterir', async ({ page }) => {
   await page.goto('/#/readback');
   await page.getByRole('button', { name: 'Dil' }).click();
   await expect(page.locator('h1')).toHaveText('Readback');
-  await expect(
-    page.getByText('No clips with an approved transcript yet', { exact: false }),
-  ).toBeVisible();
+  await expect(page.getByText('Write the readback as the pilot', { exact: false })).toBeVisible();
 });

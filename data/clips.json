@@ -99,10 +99,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "katl-syn-twr-02",
@@ -210,10 +207,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "katl-syn-dep-03",
@@ -307,10 +301,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "katl-syn-gnd-04",
@@ -412,10 +403,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "katl-syn-twr-05",
@@ -523,10 +511,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kord-syn-gnd-01",
@@ -628,10 +613,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kord-syn-twr-02",
@@ -739,10 +721,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kord-syn-dep-03",
@@ -836,10 +815,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kord-syn-gnd-04",
@@ -941,10 +917,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kord-syn-twr-05",
@@ -1052,10 +1025,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kden-syn-gnd-01",
@@ -1157,10 +1127,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kden-syn-twr-02",
@@ -1268,10 +1235,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kden-syn-dep-03",
@@ -1365,10 +1329,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kden-syn-gnd-04",
@@ -1470,10 +1431,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kden-syn-twr-05",
@@ -1581,10 +1539,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kdfw-syn-gnd-01",
@@ -1686,10 +1641,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kdfw-syn-twr-02",
@@ -1797,10 +1749,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kdfw-syn-dep-03",
@@ -1894,10 +1843,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kdfw-syn-gnd-04",
@@ -1999,10 +1945,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kdfw-syn-twr-05",
@@ -2110,10 +2053,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kjfk-syn-gnd-01",
@@ -2215,10 +2155,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kjfk-syn-twr-02",
@@ -2326,10 +2263,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kjfk-syn-dep-03",
@@ -2423,10 +2357,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kjfk-syn-gnd-04",
@@ -2528,10 +2459,7 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   },
   {
     "id": "kjfk-syn-twr-05",
@@ -2639,9 +2567,6 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": [
-      "synthetic",
-      "phraseology-faa"
-    ]
+    "tags": ["synthetic", "phraseology-faa"]
   }
 ]
