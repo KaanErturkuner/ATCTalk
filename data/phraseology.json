@@ -1,1 +1,794 @@
-[]
+[
+  {
+    "id": "num-tree",
+    "category": "numbers",
+    "phrase": "tree",
+    "meaning": {
+      "tr": "üç (3)",
+      "en": "three (3)"
+    },
+    "example": "Heading tree one zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "num-niner",
+    "category": "numbers",
+    "phrase": "niner",
+    "meaning": {
+      "tr": "dokuz (9)",
+      "en": "nine (9)"
+    },
+    "example": "Descend flight level niner zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "num-fife",
+    "category": "numbers",
+    "phrase": "fife",
+    "meaning": {
+      "tr": "beş (5)",
+      "en": "five (5)"
+    },
+    "example": "Climb and maintain fife thousand.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "num-fower",
+    "category": "numbers",
+    "phrase": "fower",
+    "meaning": {
+      "tr": "dört (4)",
+      "en": "four (4)"
+    },
+    "example": "Squawk fower two one one.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "num-ait",
+    "category": "numbers",
+    "phrase": "ait",
+    "meaning": {
+      "tr": "sekiz (8)",
+      "en": "eight (8)"
+    },
+    "example": "Runway three ait.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "num-thousand",
+    "category": "numbers",
+    "phrase": "thousand",
+    "meaning": {
+      "tr": "bin (1000)",
+      "en": "thousand (1000)"
+    },
+    "example": "Climb one two thousand.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Yüksek irtifada 'thousand' kullanılır.",
+      "en": "'Thousand' is used for altitudes."
+    }
+  },
+  {
+    "id": "num-decimal",
+    "category": "numbers",
+    "phrase": "decimal / point",
+    "meaning": {
+      "tr": "ondalık ayırıcı",
+      "en": "decimal point separator"
+    },
+    "example": "One two one decimal niner.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Frekansta ayırıcı okunuşu.",
+      "en": "Separator read in frequencies."
+    }
+  },
+  {
+    "id": "num-fl",
+    "category": "numbers",
+    "phrase": "flight level three three zero",
+    "meaning": {
+      "tr": "uçuş seviyesi 330 (33.000 ft)",
+      "en": "flight level 330 (33,000 ft)"
+    },
+    "example": "Climb flight level three three zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "num-heading",
+    "category": "numbers",
+    "phrase": "heading three one zero",
+    "meaning": {
+      "tr": "heading 310",
+      "en": "heading 310 degrees"
+    },
+    "example": "Turn left heading three one zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "num-freq",
+    "category": "numbers",
+    "phrase": "one two one decimal niner",
+    "meaning": {
+      "tr": "121.9 MHz",
+      "en": "121.9 MHz"
+    },
+    "example": "Contact departure one two one decimal niner.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-affirm",
+    "category": "standard-words",
+    "phrase": "AFFIRM",
+    "meaning": {
+      "tr": "evet / onaylıyorum",
+      "en": "yes / affirmative"
+    },
+    "example": "Affirm.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-negative",
+    "category": "standard-words",
+    "phrase": "NEGATIVE",
+    "meaning": {
+      "tr": "hayır / olumsuz",
+      "en": "no / negative"
+    },
+    "example": "Negative, unable.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-wilco",
+    "category": "standard-words",
+    "phrase": "WILCO",
+    "meaning": {
+      "tr": "mesajı aldım ve talimata uyacağım",
+      "en": "received and will comply"
+    },
+    "example": "Wilco.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-roger",
+    "category": "standard-words",
+    "phrase": "ROGER",
+    "meaning": {
+      "tr": "mesajın tamamını aldım (uyma anlamına gelmez)",
+      "en": "I have received all of your last transmission"
+    },
+    "example": "Roger.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-standby",
+    "category": "standard-words",
+    "phrase": "STANDBY",
+    "meaning": {
+      "tr": "bekleyin; cevap gecikecek",
+      "en": "wait; response will be delayed"
+    },
+    "example": "Standby.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-say-again",
+    "category": "standard-words",
+    "phrase": "SAY AGAIN",
+    "meaning": {
+      "tr": "tekrar edin",
+      "en": "repeat your transmission"
+    },
+    "example": "Say again your last.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-correction",
+    "category": "standard-words",
+    "phrase": "CORRECTION",
+    "meaning": {
+      "tr": "hata yaptım, düzeltiyorum",
+      "en": "an error was made, correcting"
+    },
+    "example": "Correction, turn left heading two one zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-read-back",
+    "category": "standard-words",
+    "phrase": "READ BACK",
+    "meaning": {
+      "tr": "talimatı geri okuyun",
+      "en": "read back the instruction"
+    },
+    "example": "Read back correct.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-unable",
+    "category": "standard-words",
+    "phrase": "UNABLE",
+    "meaning": {
+      "tr": "yapamam / talimata uyamam",
+      "en": "cannot comply"
+    },
+    "example": "Unable, traffic.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-i-say-again",
+    "category": "standard-words",
+    "phrase": "I SAY AGAIN",
+    "meaning": {
+      "tr": "tekrarlıyorum",
+      "en": "I repeat"
+    },
+    "example": "I say again, hold position.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-break",
+    "category": "standard-words",
+    "phrase": "BREAK",
+    "meaning": {
+      "tr": "mesajlar arasında ayırıcı",
+      "en": "separator between parts of a message"
+    },
+    "example": "Break, Trainee 123, contact tower.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-go-ahead",
+    "category": "standard-words",
+    "phrase": "GO AHEAD",
+    "meaning": {
+      "tr": "konuşabilirsiniz",
+      "en": "proceed with your message"
+    },
+    "example": "Go ahead.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "rb-hold-short",
+    "category": "readback",
+    "phrase": "hold short of runway",
+    "meaning": {
+      "tr": "pist önünde dur — readback zorunlu",
+      "en": "hold short — readback required"
+    },
+    "example": "Hold short of runway three five left.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Dur talimatı okunur.",
+      "en": "Hold-short instructions are read back."
+    }
+  },
+  {
+    "id": "rb-runway-entry",
+    "category": "readback",
+    "phrase": "cleared for takeoff / cleared to land / line up",
+    "meaning": {
+      "tr": "kalkış, iniş izni veya pist girişi — readback zorunlu",
+      "en": "takeoff, landing clearance or runway entry — readback required"
+    },
+    "example": "Cleared for takeoff runway three five left.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Pist izni okunur.",
+      "en": "Runway clearances are read back."
+    }
+  },
+  {
+    "id": "rb-heading",
+    "category": "readback",
+    "phrase": "turn left heading two one zero",
+    "meaning": {
+      "tr": "sol dön, heading 210 — readback zorunlu",
+      "en": "turn left heading 210 — readback required"
+    },
+    "example": "Turn left heading two one zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Yön ve heading okunur.",
+      "en": "Direction and heading are read back."
+    }
+  },
+  {
+    "id": "rb-altitude",
+    "category": "readback",
+    "phrase": "climb / descend and maintain",
+    "meaning": {
+      "tr": "tırmanma veya alçalma — readback zorunlu",
+      "en": "climb or descent — readback required"
+    },
+    "example": "Descend and maintain four thousand.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "İrtifa talimatı okunur.",
+      "en": "Altitude instructions are read back."
+    }
+  },
+  {
+    "id": "rb-squawk",
+    "category": "readback",
+    "phrase": "squawk four two one one",
+    "meaning": {
+      "tr": "transponder kodu — readback zorunlu",
+      "en": "transponder code — readback required"
+    },
+    "example": "Squawk four two one one.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Squawk kodu okunur.",
+      "en": "Squawk codes are read back."
+    }
+  },
+  {
+    "id": "rb-frequency",
+    "category": "readback",
+    "phrase": "contact tower one one eight decimal seven",
+    "meaning": {
+      "tr": "frekans değişimi — readback zorunlu",
+      "en": "frequency change — readback required"
+    },
+    "example": "Contact tower one one eight decimal seven.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Frekans okunur.",
+      "en": "Frequencies are read back."
+    }
+  },
+  {
+    "id": "rb-qnh",
+    "category": "readback",
+    "phrase": "QNH one zero one three",
+    "meaning": {
+      "tr": "basınç ayarı — readback zorunlu",
+      "en": "altimeter setting — readback required"
+    },
+    "example": "QNH one zero one three.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "QNH okunur.",
+      "en": "QNH is read back."
+    }
+  },
+  {
+    "id": "rb-speed",
+    "category": "readback",
+    "phrase": "reduce speed two five zero knots",
+    "meaning": {
+      "tr": "hız talimatı — readback zorunlu",
+      "en": "speed instruction — readback required"
+    },
+    "example": "Reduce speed two five zero knots.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Hız talimatı okunur.",
+      "en": "Speed instructions are read back."
+    }
+  },
+  {
+    "id": "em-mayday",
+    "category": "emergency",
+    "phrase": "MAYDAY MAYDAY MAYDAY",
+    "meaning": {
+      "tr": "tehlike; anında yardım gerekiyor (en yüksek öncelik)",
+      "en": "distress; immediate assistance required (highest priority)"
+    },
+    "example": "Mayday, mayday, mayday.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "em-panpan",
+    "category": "emergency",
+    "phrase": "PAN PAN PAN",
+    "meaning": {
+      "tr": "aciliyet; tehlike henüz yakın değil",
+      "en": "urgency; no immediate danger"
+    },
+    "example": "Pan pan, pan pan, pan pan.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "em-7700",
+    "category": "emergency",
+    "phrase": "squawk 7700",
+    "meaning": {
+      "tr": "genel acil durum",
+      "en": "general emergency"
+    },
+    "example": "Squawk seven seven zero zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "em-7600",
+    "category": "emergency",
+    "phrase": "squawk 7600",
+    "meaning": {
+      "tr": "telsiz arızası",
+      "en": "radio communication failure"
+    },
+    "example": "Squawk seven six zero zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "em-7500",
+    "category": "emergency",
+    "phrase": "squawk 7500",
+    "meaning": {
+      "tr": "uçakta yasa dışı müdahale",
+      "en": "unlawful interference"
+    },
+    "example": "Squawk seven five zero zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "em-declare",
+    "category": "emergency",
+    "phrase": "declaring emergency",
+    "meaning": {
+      "tr": "acil durum ilan ediyorum",
+      "en": "declaring an emergency"
+    },
+    "example": "Declaring emergency, request priority.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "em-min-fuel",
+    "category": "emergency",
+    "phrase": "minimum fuel",
+    "meaning": {
+      "tr": "yakıt minimum seviyede; gecikme kabul edilemez",
+      "en": "fuel at minimum level; delay not acceptable"
+    },
+    "example": "Declaring minimum fuel.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "em-souls",
+    "category": "emergency",
+    "phrase": "souls on board",
+    "meaning": {
+      "tr": "uçakta bulunan kişi sayısı",
+      "en": "number of people on board"
+    },
+    "example": "Four souls on board.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-taxi-holding",
+    "category": "taxi",
+    "phrase": "taxi to holding point",
+    "meaning": {
+      "tr": "bekleme noktasına taksi",
+      "en": "taxi to the holding point"
+    },
+    "example": "Taxi to holding point runway three five left via Charlie.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-cross-runway",
+    "category": "taxi",
+    "phrase": "cross runway",
+    "meaning": {
+      "tr": "pisti geçin",
+      "en": "cross the runway"
+    },
+    "example": "Cross runway three five right.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-number-one",
+    "category": "taxi",
+    "phrase": "number one",
+    "meaning": {
+      "tr": "kalkış sırasında ilk",
+      "en": "first for departure"
+    },
+    "example": "Number one, cleared for takeoff.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-cleared-takeoff",
+    "category": "departure",
+    "phrase": "cleared for takeoff",
+    "meaning": {
+      "tr": "kalkış izni",
+      "en": "takeoff clearance"
+    },
+    "example": "Cleared for takeoff runway three five left.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-contact-departure",
+    "category": "departure",
+    "phrase": "contact departure",
+    "meaning": {
+      "tr": "kalkış kontrolüne geç",
+      "en": "contact departure control"
+    },
+    "example": "Contact departure one two one decimal niner.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-turn-left",
+    "category": "departure",
+    "phrase": "turn left heading",
+    "meaning": {
+      "tr": "sola dön, belirtilen heading",
+      "en": "turn left to heading"
+    },
+    "example": "Turn left heading two one zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-turn-right",
+    "category": "departure",
+    "phrase": "turn right heading",
+    "meaning": {
+      "tr": "sağa dön, belirtilen heading",
+      "en": "turn right to heading"
+    },
+    "example": "Turn right heading three six zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-descend-maintain",
+    "category": "approach",
+    "phrase": "descend and maintain",
+    "meaning": {
+      "tr": "alçal ve belirtilen irtifada kal",
+      "en": "descend and remain at altitude"
+    },
+    "example": "Descend and maintain four thousand.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-cleared-land",
+    "category": "approach",
+    "phrase": "cleared to land",
+    "meaning": {
+      "tr": "iniş izni",
+      "en": "landing clearance"
+    },
+    "example": "Cleared to land runway three five left.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-go-around",
+    "category": "approach",
+    "phrase": "go around",
+    "meaning": {
+      "tr": "pozisyonu terk et, yeniden yaklaş",
+      "en": "abandon approach and climb"
+    },
+    "example": "Go around, I say again, go around.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-maintain-present",
+    "category": "approach",
+    "phrase": "maintain present heading",
+    "meaning": {
+      "tr": "mevcut heading'i koru",
+      "en": "continue on current heading"
+    },
+    "example": "Maintain present heading.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-report-field",
+    "category": "approach",
+    "phrase": "report field in sight",
+    "meaning": {
+      "tr": "pisti görünce bildir",
+      "en": "report when the airport is in sight"
+    },
+    "example": "Report field in sight.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "fd-position-hold",
+    "category": "faa-differences",
+    "phrase": "position and hold",
+    "meaning": {
+      "tr": "pozisyona gir ve bekle (FAA)",
+      "en": "position on runway and hold (FAA)"
+    },
+    "example": "Position and hold runway three five left.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Taslak: DK, FAA JO 7110.65 ile karşılaştıracak.",
+      "en": "Draft: fact-checker to compare with FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "fd-line-up-wait",
+    "category": "faa-differences",
+    "phrase": "line up and wait",
+    "meaning": {
+      "tr": "pistte pozisyon al ve bekle",
+      "en": "line up on the runway and wait"
+    },
+    "example": "Line up and wait runway three five left.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Taslak: DK doğrulayacak.",
+      "en": "Draft: fact-checker to verify."
+    }
+  },
+  {
+    "id": "fd-climb-maintain",
+    "category": "faa-differences",
+    "phrase": "climb and maintain",
+    "meaning": {
+      "tr": "tırman ve belirtilen irtifada kal",
+      "en": "climb and remain at altitude"
+    },
+    "example": "Climb and maintain five thousand.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Taslak: DK doğrulayacak.",
+      "en": "Draft: fact-checker to verify."
+    }
+  },
+  {
+    "id": "fd-cleared-ils",
+    "category": "faa-differences",
+    "phrase": "cleared ILS runway approach",
+    "meaning": {
+      "tr": "ILS yaklaşma izni (pist belirtilir)",
+      "en": "cleared for ILS approach to the runway"
+    },
+    "example": "Cleared ILS runway three five left approach.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Taslak: DK doğrulayacak.",
+      "en": "Draft: fact-checker to verify."
+    }
+  },
+  {
+    "id": "fd-hold-short",
+    "category": "faa-differences",
+    "phrase": "hold short of runway",
+    "meaning": {
+      "tr": "pist önünde dur",
+      "en": "stop short of the runway"
+    },
+    "example": "Hold short of runway three five left.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Taslak: DK doğrulayacak.",
+      "en": "Draft: fact-checker to verify."
+    }
+  },
+  {
+    "id": "fd-expect-further",
+    "category": "faa-differences",
+    "phrase": "expect further clearance",
+    "meaning": {
+      "tr": "daha sonra izin bekle",
+      "en": "further clearance will follow later"
+    },
+    "example": "Expect further clearance at one zero.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Taslak: DK doğrulayacak.",
+      "en": "Draft: fact-checker to verify."
+    }
+  },
+  {
+    "id": "fd-traffic-in-sight",
+    "category": "faa-differences",
+    "phrase": "traffic in sight",
+    "meaning": {
+      "tr": "trafiği görüyorum",
+      "en": "traffic is in sight"
+    },
+    "example": "Traffic in sight.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Taslak: DK doğrulayacak.",
+      "en": "Draft: fact-checker to verify."
+    }
+  },
+  {
+    "id": "fd-visual-approach",
+    "category": "faa-differences",
+    "phrase": "cleared visual approach",
+    "meaning": {
+      "tr": "görsel yaklaşma izni",
+      "en": "cleared for a visual approach"
+    },
+    "example": "Cleared visual approach runway three five left.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft",
+    "icaoNote": {
+      "tr": "Taslak: DK doğrulayacak.",
+      "en": "Draft: fact-checker to verify."
+    }
+  },
+  {
+    "id": "td-contact-tower",
+    "category": "taxi",
+    "phrase": "contact tower",
+    "meaning": {
+      "tr": "kule kontrolüne geç",
+      "en": "contact the tower"
+    },
+    "example": "Contact tower one one eight decimal seven.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "td-expect-ils",
+    "category": "approach",
+    "phrase": "expect ILS approach",
+    "meaning": {
+      "tr": "ILS yaklaşması beklenecek",
+      "en": "an ILS approach is expected"
+    },
+    "example": "Expect ILS runway three five left approach.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  }
+]

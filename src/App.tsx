@@ -8,6 +8,7 @@ import { ReadbackPage } from './features/readback/ReadbackPage';
 import { DictationPage } from './features/dictation/DictationPage';
 import { FrequencyPage } from './features/frequency/FrequencyPage';
 import { DetailsPage } from './features/details/DetailsPage';
+import { PhraseologyPage } from './features/phraseology/PhraseologyPage';
 
 export function App() {
   return (
@@ -36,6 +37,8 @@ function renderRoute(route: ReturnType<typeof useRoute>) {
       return <FrequencyPage />;
     case 'catch-the-details':
       return <DetailsPage />;
+    case 'phraseology':
+      return <PhraseologyPage />;
     default:
       return <ModulePage route={route} />;
   }

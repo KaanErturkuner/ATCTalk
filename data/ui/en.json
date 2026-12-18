@@ -55,5 +55,20 @@
   "details.timeLeft": "Time left",
   "details.submit": "Submit",
   "details.result": "Result",
-  "details.playLine": "Play the relevant line"
+  "details.playLine": "Play the relevant line",
+  "phraseology.hint": "Read the front, flip the card, check the meaning. Know / Don't know moves the box (1, 2, 4, 8, 16 days).",
+  "phraseology.flip": "Flip card",
+  "phraseology.know": "Know it",
+  "phraseology.dontKnow": "Don't know",
+  "phraseology.done": "That's all for today. Review cards come back tomorrow.",
+  "phraseology.draft": "Draft — awaiting fact-check",
+  "phraseology.example": "Example radio call",
+  "phraseology.cat.numbers": "Numbers",
+  "phraseology.cat.standard-words": "Standard words",
+  "phraseology.cat.readback": "Readback",
+  "phraseology.cat.emergency": "Emergency",
+  "phraseology.cat.taxi": "Taxi",
+  "phraseology.cat.departure": "Departure",
+  "phraseology.cat.approach": "Approach",
+  "phraseology.cat.faa-differences": "FAA differences"
 }

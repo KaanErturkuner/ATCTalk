@@ -22,3 +22,4 @@ export const cardSchema = z.object({
   sourceId: z.string().min(1),
   status: contentStatus,
 });
+export type Card = z.infer<typeof cardSchema>;

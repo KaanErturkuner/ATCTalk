@@ -55,5 +55,20 @@
   "details.timeLeft": "Kalan süre",
   "details.submit": "Gönder",
   "details.result": "Sonuç",
-  "details.playLine": "İlgili satırı çal"
+  "details.playLine": "İlgili satırı çal",
+  "phraseology.hint": "Kartın önünü oku, çevir, anlamını kontrol et. Bildim / Bilmedim ile kutu güncellenir (1, 2, 4, 8, 16 gün).",
+  "phraseology.flip": "Kartı çevir",
+  "phraseology.know": "Bildim",
+  "phraseology.dontKnow": "Bilmedim",
+  "phraseology.done": "Bugünlük bu kadar. Yarın tekrar kartları gelecek.",
+  "phraseology.draft": "Taslak — DK onayı bekliyor",
+  "phraseology.example": "Örnek telsiz cümlesi",
+  "phraseology.cat.numbers": "Sayılar",
+  "phraseology.cat.standard-words": "Standart kelimeler",
+  "phraseology.cat.readback": "Readback",
+  "phraseology.cat.emergency": "Acil durum",
+  "phraseology.cat.taxi": "Taksi",
+  "phraseology.cat.departure": "Kalkış",
+  "phraseology.cat.approach": "Yaklaşma",
+  "phraseology.cat.faa-differences": "FAA farkları"
 }
