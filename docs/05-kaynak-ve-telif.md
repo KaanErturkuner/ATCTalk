@@ -7,7 +7,7 @@
 - **Kurallar:**
   - Kayıtları yalnızca Kaan elle indirir ([arşiv sayfası](https://www.liveatc.net/archive.php)). Ajanlar LiveATC'yi kazımaz, otomatik indirmez.
   - Her kesit ekranında "Kaynak: LiveATC.net" görünür.
-  - Site yalnızca Cloudflare Access arkasında yayınlanır; herkese açık kopya, ayna, paylaşım yok.
+  - Herkese açık kopya, ayna, paylaşım yok. Barındırma kararı AK-12'de (Cloudflare kuralı Kaan kararıyla kaldırıldı, 2026-12-18).
   - İzin maili taslağı tasarım dokümanının ekinde; göndermek Kaan'ın kararı.
 
 ## 2. Kaza transkriptleri
