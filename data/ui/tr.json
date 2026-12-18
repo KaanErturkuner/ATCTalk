@@ -40,5 +40,13 @@
   "practice.missing": "Eksik",
   "practice.wrong": "Yanlış",
   "practice.extra": "Fazla",
-  "readback.prompt": "Pilot olarak readback yaz. Zorunlu öğeler: çağrı adı, pist, izin ve diğerleri."
+  "readback.prompt": "Pilot olarak readback yaz. Zorunlu öğeler: çağrı adı, pist, izin ve diğerleri.",
+  "frequency.questions": "Sorular",
+  "frequency.check": "Cevapları kontrol et",
+  "frequency.right": "Doğru",
+  "frequency.wrong": "Yanlış",
+  "frequency.expected": "Doğru cevap",
+  "frequency.yours": "Senin cevabın",
+  "frequency.transcript": "Transkript (cevaplardan sonra açılır)",
+  "frequency.hint": "Önce sorulara cevap ver; transkript cevaplardan sonra görünür."
 }

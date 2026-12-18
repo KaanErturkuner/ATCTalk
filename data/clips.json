@@ -102,7 +102,35 @@
         "text": "Hold position, November seven three one two Alpha."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "katl-syn-gnd-01-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N7312A"
+      },
+      {
+        "id": "katl-syn-gnd-01-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "35L"
+      },
+      {
+        "id": "katl-syn-gnd-01-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "124.5"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -222,7 +250,44 @@
         "text": "Climb and maintain four thousand feet, November four two seven eight Tango."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "katl-syn-twr-02-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N4278T"
+      },
+      {
+        "id": "katl-syn-twr-02-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "18L"
+      },
+      {
+        "id": "katl-syn-twr-02-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "one eight zero"
+      },
+      {
+        "id": "katl-syn-twr-02-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "124.5"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -324,7 +389,44 @@
         "text": "Squawk five five three six, November three two eight zero Sierra."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "katl-syn-dep-03-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N3280S"
+      },
+      {
+        "id": "katl-syn-dep-03-q2",
+        "kind": "altitude",
+        "q": {
+          "tr": "Hangi irtifa?",
+          "en": "Which altitude?"
+        },
+        "answer": "6000"
+      },
+      {
+        "id": "katl-syn-dep-03-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "two one zero"
+      },
+      {
+        "id": "katl-syn-dep-03-q4",
+        "kind": "squawk",
+        "q": {
+          "tr": "Hangi squawk kodu?",
+          "en": "Which squawk code?"
+        },
+        "answer": "5536"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -434,7 +536,35 @@
         "text": "Hold position, November three two seven niner Sierra."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "katl-syn-gnd-04-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N3279S"
+      },
+      {
+        "id": "katl-syn-gnd-04-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "18L"
+      },
+      {
+        "id": "katl-syn-gnd-04-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "118.3"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -554,7 +684,44 @@
         "text": "Climb and maintain five thousand feet, November one one five four Echo."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "katl-syn-twr-05-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N1154E"
+      },
+      {
+        "id": "katl-syn-twr-05-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "09"
+      },
+      {
+        "id": "katl-syn-twr-05-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "three zero zero"
+      },
+      {
+        "id": "katl-syn-twr-05-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "119.7"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -664,7 +831,35 @@
         "text": "Hold position, November niner four eight seven Mike."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kord-syn-gnd-01-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N9487M"
+      },
+      {
+        "id": "kord-syn-gnd-01-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "27"
+      },
+      {
+        "id": "kord-syn-gnd-01-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "118.3"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -784,7 +979,44 @@
         "text": "Climb and maintain five thousand feet, November five niner niner one Delta."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kord-syn-twr-02-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N5991D"
+      },
+      {
+        "id": "kord-syn-twr-02-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "18L"
+      },
+      {
+        "id": "kord-syn-twr-02-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "two one zero"
+      },
+      {
+        "id": "kord-syn-twr-02-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "118.3"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -886,7 +1118,44 @@
         "text": "Squawk six five seven four, November seven seven six niner November."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kord-syn-dep-03-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N7769N"
+      },
+      {
+        "id": "kord-syn-dep-03-q2",
+        "kind": "altitude",
+        "q": {
+          "tr": "Hangi irtifa?",
+          "en": "Which altitude?"
+        },
+        "answer": "3000"
+      },
+      {
+        "id": "kord-syn-dep-03-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "three zero zero"
+      },
+      {
+        "id": "kord-syn-dep-03-q4",
+        "kind": "squawk",
+        "q": {
+          "tr": "Hangi squawk kodu?",
+          "en": "Which squawk code?"
+        },
+        "answer": "6574"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -996,7 +1265,35 @@
         "text": "Hold position, November eight zero niner niner Papa."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kord-syn-gnd-04-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N8099P"
+      },
+      {
+        "id": "kord-syn-gnd-04-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "26R"
+      },
+      {
+        "id": "kord-syn-gnd-04-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "121.9"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -1116,7 +1413,44 @@
         "text": "Climb and maintain six thousand feet, November two niner five zero Kilo."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kord-syn-twr-05-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N2950K"
+      },
+      {
+        "id": "kord-syn-twr-05-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "26R"
+      },
+      {
+        "id": "kord-syn-twr-05-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "zero niner zero"
+      },
+      {
+        "id": "kord-syn-twr-05-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "121.9"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -1226,7 +1560,35 @@
         "text": "Hold position, November five six five zero Uniform."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kden-syn-gnd-01-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N5650U"
+      },
+      {
+        "id": "kden-syn-gnd-01-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "18L"
+      },
+      {
+        "id": "kden-syn-gnd-01-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "118.3"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -1346,7 +1708,44 @@
         "text": "Climb and maintain five thousand feet, November one five five four Victor."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kden-syn-twr-02-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N1554V"
+      },
+      {
+        "id": "kden-syn-twr-02-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "35L"
+      },
+      {
+        "id": "kden-syn-twr-02-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "two seven zero"
+      },
+      {
+        "id": "kden-syn-twr-02-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "124.5"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -1448,7 +1847,44 @@
         "text": "Squawk six two seven two, November two one four two X-ray."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kden-syn-dep-03-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N2142X"
+      },
+      {
+        "id": "kden-syn-dep-03-q2",
+        "kind": "altitude",
+        "q": {
+          "tr": "Hangi irtifa?",
+          "en": "Which altitude?"
+        },
+        "answer": "4000"
+      },
+      {
+        "id": "kden-syn-dep-03-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "two one zero"
+      },
+      {
+        "id": "kden-syn-dep-03-q4",
+        "kind": "squawk",
+        "q": {
+          "tr": "Hangi squawk kodu?",
+          "en": "Which squawk code?"
+        },
+        "answer": "6272"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -1558,7 +1994,35 @@
         "text": "Hold position, November five four two eight Romeo."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kden-syn-gnd-04-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N5428R"
+      },
+      {
+        "id": "kden-syn-gnd-04-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "08R"
+      },
+      {
+        "id": "kden-syn-gnd-04-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "124.5"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -1678,7 +2142,44 @@
         "text": "Climb and maintain three thousand feet, November one four six three Charlie."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kden-syn-twr-05-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N1463C"
+      },
+      {
+        "id": "kden-syn-twr-05-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "08R"
+      },
+      {
+        "id": "kden-syn-twr-05-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "two one zero"
+      },
+      {
+        "id": "kden-syn-twr-05-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "124.5"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -1788,7 +2289,35 @@
         "text": "Hold position, November niner seven one niner Yankee."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kdfw-syn-gnd-01-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N9719Y"
+      },
+      {
+        "id": "kdfw-syn-gnd-01-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "18L"
+      },
+      {
+        "id": "kdfw-syn-gnd-01-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "124.5"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -1908,7 +2437,44 @@
         "text": "Climb and maintain five thousand feet, November eight niner niner seven Foxtrot."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kdfw-syn-twr-02-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N8997F"
+      },
+      {
+        "id": "kdfw-syn-twr-02-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "26R"
+      },
+      {
+        "id": "kdfw-syn-twr-02-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "two one zero"
+      },
+      {
+        "id": "kdfw-syn-twr-02-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "121.9"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -2010,7 +2576,44 @@
         "text": "Squawk two three seven seven, November five three one two Quebec."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kdfw-syn-dep-03-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N5312Q"
+      },
+      {
+        "id": "kdfw-syn-dep-03-q2",
+        "kind": "altitude",
+        "q": {
+          "tr": "Hangi irtifa?",
+          "en": "Which altitude?"
+        },
+        "answer": "5000"
+      },
+      {
+        "id": "kdfw-syn-dep-03-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "one eight zero"
+      },
+      {
+        "id": "kdfw-syn-dep-03-q4",
+        "kind": "squawk",
+        "q": {
+          "tr": "Hangi squawk kodu?",
+          "en": "Which squawk code?"
+        },
+        "answer": "2377"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -2120,7 +2723,35 @@
         "text": "Hold position, November six niner five six Lima."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kdfw-syn-gnd-04-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N6956L"
+      },
+      {
+        "id": "kdfw-syn-gnd-04-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "27"
+      },
+      {
+        "id": "kdfw-syn-gnd-04-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "119.7"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -2240,7 +2871,44 @@
         "text": "Climb and maintain four thousand feet, November seven four niner five Hotel."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kdfw-syn-twr-05-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N7495H"
+      },
+      {
+        "id": "kdfw-syn-twr-05-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "18L"
+      },
+      {
+        "id": "kdfw-syn-twr-05-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "two one zero"
+      },
+      {
+        "id": "kdfw-syn-twr-05-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "121.9"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -2350,7 +3018,35 @@
         "text": "Hold position, November niner one four seven Papa."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kjfk-syn-gnd-01-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N9147P"
+      },
+      {
+        "id": "kjfk-syn-gnd-01-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "26R"
+      },
+      {
+        "id": "kjfk-syn-gnd-01-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "124.5"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -2470,7 +3166,44 @@
         "text": "Climb and maintain four thousand feet, November niner seven eight zero Victor."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kjfk-syn-twr-02-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N9780V"
+      },
+      {
+        "id": "kjfk-syn-twr-02-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "27"
+      },
+      {
+        "id": "kjfk-syn-twr-02-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "three zero zero"
+      },
+      {
+        "id": "kjfk-syn-twr-02-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "121.9"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -2572,7 +3305,44 @@
         "text": "Squawk four five seven seven, November seven eight zero eight November."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kjfk-syn-dep-03-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N7808N"
+      },
+      {
+        "id": "kjfk-syn-dep-03-q2",
+        "kind": "altitude",
+        "q": {
+          "tr": "Hangi irtifa?",
+          "en": "Which altitude?"
+        },
+        "answer": "6000"
+      },
+      {
+        "id": "kjfk-syn-dep-03-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "two one zero"
+      },
+      {
+        "id": "kjfk-syn-dep-03-q4",
+        "kind": "squawk",
+        "q": {
+          "tr": "Hangi squawk kodu?",
+          "en": "Which squawk code?"
+        },
+        "answer": "4577"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -2682,7 +3452,35 @@
         "text": "Hold position, November eight zero six eight Uniform."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kjfk-syn-gnd-04-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N8068U"
+      },
+      {
+        "id": "kjfk-syn-gnd-04-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "35L"
+      },
+      {
+        "id": "kjfk-syn-gnd-04-q3",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "118.3"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
@@ -2802,7 +3600,44 @@
         "text": "Climb and maintain four thousand feet, November two six niner zero Juliett."
       }
     ],
-    "questions": [],
+    "questions": [
+      {
+        "id": "kjfk-syn-twr-05-q1",
+        "kind": "callsign",
+        "q": {
+          "tr": "Hangi çağrı işareti hitap ediliyor?",
+          "en": "Which callsign is addressed?"
+        },
+        "answer": "N2690J"
+      },
+      {
+        "id": "kjfk-syn-twr-05-q2",
+        "kind": "runway",
+        "q": {
+          "tr": "Hangi pist?",
+          "en": "Which runway?"
+        },
+        "answer": "35L"
+      },
+      {
+        "id": "kjfk-syn-twr-05-q3",
+        "kind": "heading",
+        "q": {
+          "tr": "Hangi heading?",
+          "en": "Which heading?"
+        },
+        "answer": "one two zero"
+      },
+      {
+        "id": "kjfk-syn-twr-05-q4",
+        "kind": "frequency",
+        "q": {
+          "tr": "Hangi frekans?",
+          "en": "Which frequency?"
+        },
+        "answer": "124.5"
+      }
+    ],
     "notes": {
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."

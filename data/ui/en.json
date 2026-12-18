@@ -40,5 +40,13 @@
   "practice.missing": "Missing",
   "practice.wrong": "Wrong",
   "practice.extra": "Extra",
-  "readback.prompt": "Write the readback as the pilot. Required items: callsign, runway, clearance and the rest."
+  "readback.prompt": "Write the readback as the pilot. Required items: callsign, runway, clearance and the rest.",
+  "frequency.questions": "Questions",
+  "frequency.check": "Check answers",
+  "frequency.right": "Correct",
+  "frequency.wrong": "Wrong",
+  "frequency.expected": "Correct answer",
+  "frequency.yours": "Your answer",
+  "frequency.transcript": "Transcript (shown after answering)",
+  "frequency.hint": "Answer the questions first; the transcript appears after you answer."
 }

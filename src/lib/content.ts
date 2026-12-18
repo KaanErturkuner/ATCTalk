@@ -21,3 +21,6 @@ export const readbackPool: PracticeLine[] = approvedClips.flatMap((clip) =>
 export const dictationPool: PracticeLine[] = approvedClips.flatMap((clip) =>
   clip.lines.map((line) => ({ clip, line })),
 );
+
+/** Dinle ve anla: onaylı transkriptli ve en az bir sorusu olan kesitler. */
+export const frequencyClips: Clip[] = approvedClips.filter((c) => c.questions.length > 0);

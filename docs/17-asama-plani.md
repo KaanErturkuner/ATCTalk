@@ -52,7 +52,7 @@ Engelleyen: AK-07 (onay dosyası).
 | Id    | Görev                                                                                 | Sahip    |
 | ----- | ------------------------------------------------------------------------------------- | -------- |
 | A2-01 | `normalize.ts` + birim testleri (ICAO ve FAA sayı okuma, FL, pist, frekans, callsign) | PLT      |
-| A2-02 | Frequency ekranı                                                                      | FE       |
+| A2-02 | Frequency ekranı                                                                      | FE       | Yapıldı (`features/frequency`; sorular otomatik üretildi, Kaan onayı bekliyor) |
 | A2-03 | Dictation ekranı + kelime farkı                                                       | FE + PLT |
 | A2-04 | Catch the Details soru üreteci + ekran                                                | PLT + FE |
 | A2-05 | 10 kesite soru ve `details`                                                           | YAZ + DK |
