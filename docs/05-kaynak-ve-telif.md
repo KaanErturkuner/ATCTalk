@@ -3,6 +3,7 @@
 ## 1. LiveATC
 
 - [Şartlar](https://liveatc.net/legal): kişisel ve ticari olmayan kullanım lisansı (2.1). Kayıtları kopyalama, saklama, düzenleme kısıtlı (3.2). Başkalarının kullanabileceği bir ağda sunmak yasak (3.3). Doğrudan stream bağlantısından önce LiveATC'ye danışılmalı (3.15).
+- **LiveATC izni (2026-12-18, Kaan'ın ilettiği yanıt):** Eğitim amaçlı kullanım ve kayıt yapma serbest; kayıtların satılması yasak. Otomatik indirme (betik, scraping) izni yazılmadı: kural geçerli, arşivleri Kaan elle indirir. Kayıtların başkalarının erişebileceği bir ağda sunulması 3.3 gereği yasak kalır.
 - [SSS](https://www.liveatc.net/faq/): arşiv 7 gün; daha eskisi için LiveATC ile iletişim.
 - **Kurallar:**
   - Kayıtları yalnızca Kaan elle indirir ([arşiv sayfası](https://www.liveatc.net/archive.php)). Ajanlar LiveATC'yi kazımaz, otomatik indirmez.
