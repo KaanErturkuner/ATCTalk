@@ -49,7 +49,7 @@
   "frequency.yours": "Your answer",
   "frequency.transcript": "Transcript (shown after answering)",
   "frequency.hint": "Answer the questions first; the transcript appears after you answer.",
-  "details.hint": "The clip plays once. Then you have 15 seconds per question.",
+  "details.hint": "Read the questions first, then listen to the clip once. The questions then come in shuffled order, with 15 seconds for each.",
   "details.start": "Go to questions",
   "details.question": "Question",
   "details.timeLeft": "Time left",

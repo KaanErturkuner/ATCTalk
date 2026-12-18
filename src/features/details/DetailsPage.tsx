@@ -12,7 +12,10 @@ const SECONDS_PER_QUESTION = 15;
 /** Kesit ve onunla birlikte sorulacak 3–5 soru (havuzdan karışık). */
 interface Round {
   clip: Clip;
+  /** Dinlemeden önce gösterilen sorular. */
   qs: DetailQuestion[];
+  /** Cevaplama sırası: karışık. */
+  order: DetailQuestion[];
 }
 
 const detailClips = approvedClips.filter(
@@ -24,7 +27,9 @@ function newRound(): Round | null {
   const clip = detailClips[Math.floor(Math.random() * detailClips.length)]!;
   const pool = buildDetailQuestions(clip).sort(() => Math.random() - 0.5);
   const k = Math.min(pool.length, 3 + Math.floor(Math.random() * 3));
-  return { clip, qs: pool.slice(0, k) };
+  const qs = pool.slice(0, k);
+  const order = [...qs].sort(() => Math.random() - 0.5);
+  return { clip, qs, order };
 }
 
 interface Answered {
@@ -44,11 +49,11 @@ export function DetailsPage() {
 
   const submit = (typed: string) => {
     if (!round) return;
-    const q = round.qs[qi]!;
+    const q = round.order[qi]!;
     const entry = { q, typed, ok: scoreAnswer(q.answer, typed) };
     setAnswers((prev) => [...prev, entry]);
     setInput('');
-    if (qi + 1 < round.qs.length) {
+    if (qi + 1 < round.order.length) {
       setQi(qi + 1);
       setLeft(SECONDS_PER_QUESTION);
     } else {
@@ -92,6 +97,12 @@ export function DetailsPage() {
       <section>
         <h1>{t('nav.catch-the-details')}</h1>
         <p>{t('details.hint')}</p>
+        <h2>{t('frequency.questions')}</h2>
+        <ol>
+          {round.qs.map((q) => (
+            <li key={q.id}>{q.q[lang]}</li>
+          ))}
+        </ol>
         <SegmentPlayer
           src={audioUrl(round.clip.audio)}
           t0={0}
@@ -112,12 +123,12 @@ export function DetailsPage() {
   }
 
   if (phase === 'questions') {
-    const q = round.qs[qi]!;
+    const q = round.order[qi]!;
     return (
       <section>
         <h1>{t('nav.catch-the-details')}</h1>
         <p>
-          {t('details.question')} {qi + 1} / {round.qs.length} — {t('details.timeLeft')}: {left}s
+          {t('details.question')} {qi + 1} / {round.order.length} — {t('details.timeLeft')}: {left}s
         </p>
         <p>{q.q[lang]}</p>
         <input

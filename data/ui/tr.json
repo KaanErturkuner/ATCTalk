@@ -49,7 +49,7 @@
   "frequency.yours": "Senin cevabın",
   "frequency.transcript": "Transkript (cevaplardan sonra açılır)",
   "frequency.hint": "Önce sorulara cevap ver; transkript cevaplardan sonra görünür.",
-  "details.hint": "Kesit bir kez çalar. Ardından her soru için 15 saniyen var.",
+  "details.hint": "Soruları önce oku, sonra kesiti bir kez dinle. Ardından sorular karışık sırayla gelir ve her biri için 15 saniyen var.",
   "details.start": "Sorulara geç",
   "details.question": "Soru",
   "details.timeLeft": "Kalan süre",
