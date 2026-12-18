@@ -23,13 +23,13 @@ Tek kullanıcı: Kaan. Pilotaj öğrencisi (BAU), DA20/DA40/DA42, IFR/VFR günd�
 | Clip Library      | Kayıt yükle, kes, etiketle, transkript onayla             | `14`  |
 | Logbook           | İlerleme panosu, yedekleme                                | `15`  |
 
-Havalimanı havuzu: ACI 2025 yolcu sıralamasındaki ilk 10 (KATL, OMDB, RJTT, KDFW, ZSPD, KORD, EGLL, LTFM, ZGGG, KDEN) + LTFJ yedek. LiveATC'de arşivi olmayanlar Aşama 1'de çıkarılır.
+Havalimanı havuzu: ACI 2025 yolcu sıralamasındaki ilk 10 (KATL, OMDB, RJTT, KDFW, ZSPD, KORD, EGLL, LTFM, ZGGG, KDEN) + LTFJ yedek.
 
 ## 4. Kapsam dışı (v1)
 
 - Başka kullanıcılar, kayıt olma, paylaşım, herkese açık sayfa.
 - Sunucu tarafı kod.
-- LiveATC'den otomatik indirme veya kazıma (scraping). Kayıtları Kaan elle indirir.
+- Gerçek kayıt indirme veya kazıma. Ses sentetiktir.
 - Canlı yayın dinleme (stream gömme).
 - Yapay zekâ ile ATC sesi üretme (yalnızca Mayday Files'ta tarayıcının konuşma sesi).
 

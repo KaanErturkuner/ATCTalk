@@ -8,7 +8,7 @@ Bir uçuşun telsiz akışını sırayla yaşamak: ATIS → Delivery → Ground 
 
 ## Senaryo kurma
 
-- Tercih: aynı uçağın farklı pozisyonlardaki konuşmaları (aynı gün, aynı callsign). LiveATC'de bir havalimanının pozisyonları tek yayında birleşikse (ör. LTFM Gnd/Twr) bulmak kolaylaşır.
+- Tercih: aynı uçağın farklı pozisyonlardaki konuşmaları (aynı gün, aynı callsign).
 - Bulunamazsa: aynı havalimanından farklı kesitlerle **sentetik zincir** (`synthetic: true`), ekranda "Farklı uçuşlardan derlendi" yazar.
 - Kaan senaryoda pilot rolündedir; `pilotCallsign` gösterilir.
 

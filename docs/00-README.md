@@ -2,7 +2,7 @@
 
 Bu klasör, ATC Talk web uygulamasının Claude Code ile baştan sona üretilmesi için gereken her şeyi içerir: kapsam, mimari, veri şemaları, modül tanımları, içerik hattı, aşama planı, test ve yayın kuralları, alt ajan istemleri ve şablonlar.
 
-ATC Talk, Kaan'ın gerçek ATC kayıtları (LiveATC arşivleri) ve kaza raporu transkriptleriyle telsiz anlama, readback ve frazeoloji pratiği yaptığı **kişisel, girişli** bir sitedir.
+ATC Talk, Kaan'ın eğitim amaçlı üretilmiş (sentetik) telsiz konuşmaları ve kaza raporu transkriptleriyle telsiz anlama, readback ve frazeoloji pratiği yaptığı **kişisel, girişli** bir sitedir.
 
 - **Ürün sahibi ve onaylayan:** Kaan (GitHub: `KaanErturkuner`)
 - **Kaynak tasarım dokümanı:** "ATC Talk tasarım dokümanı" (Claude Doc). Çelişki olursa önce Kaan'ın yazılı kararı, sonra bu set, sonra o doküman geçerlidir.
@@ -20,7 +20,7 @@ ATC Talk, Kaan'ın gerçek ATC kayıtları (LiveATC arşivleri) ve kaza raporu t
 | `02-ekip-ve-roller.md`          | Orkestratör + 7 alt ajan, sorumluluklar, devir kuralları        |
 | `03-mimari.md`                  | Teknoloji, klasör yapısı, ses, konuşma tanıma, depolama, erişim |
 | `04-veri-semalari.md`           | Kesit, vaka, kart, senaryo, ilerleme şemaları ve örnek JSON     |
-| `05-kaynak-ve-telif.md`         | LiveATC şartları, NTSB/UEİM, frazeoloji kaynakları, kurallar    |
+| `05-kaynak-ve-telif.md`         | Ses kaynağı, NTSB/UEİM, frazeoloji kaynakları, kurallar |
 | `06-modul-frequency.md`         | Dinle ve anla                                                   |
 | `07-modul-dictation.md`         | Yazıya dökme ve kelime karşılaştırma                            |
 | `08-modul-readback.md`          | Readback pratiği + **sesli readback puanlama**                  |

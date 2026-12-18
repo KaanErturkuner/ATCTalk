@@ -1,3 +1,4 @@
+import { audioUrl } from '../../lib/audioUrl';
 import { useState } from 'react';
 import { readbackPool } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
@@ -29,7 +30,7 @@ export function ReadbackPage() {
       <h1>{t('nav.readback')}</h1>
       <p>{t('readback.prompt')}</p>
       <SegmentPlayer
-        src={`/${clip.audio}`}
+        src={audioUrl(clip.audio)}
         t0={line.t0}
         t1={line.t1}
         label={t('practice.listen')}

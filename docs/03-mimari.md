@@ -36,14 +36,9 @@ atc-talk/
 │   ├── sources.json        kaynaklar
 │   └── ui/tr.json, en.json
 ├── public/audio/<ICAO>/<clip-id>.mp3
-├── content-work/            (raw/ git dışında)
-│   ├── raw/                 LiveATC'den indirilen 30 dk'lık dosyalar — .gitignore
-│   ├── cutlists/            kesme listeleri (CSV)
 │   ├── research/
 │   └── tasks/
 ├── scripts/
-│   ├── audio/cut.ts         cutlist → ffmpeg
-│   ├── audio/transcribe.py  faster-whisper → taslak satırlar
 │   ├── validate-content.ts
 │   └── content-report.ts
 ├── src/
@@ -55,7 +50,6 @@ atc-talk/
 
 - Kesit: 20 sn – 3 dk, mono, 22,05 kHz, 32 kbps MP3, `loudnorm` ile normalleştirilmiş. ≈ 0,24 MB/dk.
 - GitHub 100 MiB üstünü reddeder, repo 1 GB altında kalmalı. 1.000 kesit ≈ 500 MB'tan az.
-- Ham dosyalar (`content-work/raw/`) asla commit edilmez.
 
 ## 4. Konuşma tanıma ve puanlama (`src/speech/`)
 

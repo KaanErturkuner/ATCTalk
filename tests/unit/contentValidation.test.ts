@@ -12,7 +12,6 @@ const airports = [
     name: 'Tokyo Haneda',
     region: 'east-asia',
     phraseology: 'icao',
-    liveatcVerified: true,
     positions: ['TWR'],
   },
 ];
@@ -39,7 +38,7 @@ describe('kesit doğrulama', () => {
 
   it('bozuk kesit (kaynak, zaman aralığı, süre) hata üretir', () => {
     const errors = validateContent(setWith({ clips: [fixture('clip-broken.json')] }));
-    expect(errors.some((e) => e.includes('source') || e.includes('LiveATC'))).toBe(true);
+    expect(errors.some((e) => e.includes('source'))).toBe(true);
     expect(errors.some((e) => e.includes('t0, t1'))).toBe(true);
   });
 
@@ -47,12 +46,6 @@ describe('kesit doğrulama', () => {
     const clip = { ...(fixture('clip-valid.json') as object), durationSec: 10 };
     const errors = validateContent(setWith({ clips: [clip] }));
     expect(errors.some((e) => e.includes('aşıyor'))).toBe(true);
-  });
-
-  it('onaylı kesit doğrulanmamış havalimanından olamaz', () => {
-    const clip = { ...(fixture('clip-valid.json') as object), airport: 'KORD' };
-    const errors = validateContent(setWith({ clips: [clip] }));
-    expect(errors.some((e) => e.includes('airports.json içinde yok'))).toBe(true);
   });
 
   it('eksik ses dosyası onaylı kesitte hata verir', () => {

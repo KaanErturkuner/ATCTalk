@@ -16,7 +16,5 @@ for (const [name, data] of collections) {
     `${name}: toplam ${items.length} · approved ${by('approved')} · reviewed ${by('reviewed')} · draft ${by('draft')}`,
   );
 }
-const airports = c.airports as { liveatcVerified: boolean }[];
-console.log(
-  `Havalimanı: ${airports.length}, LiveATC doğrulanmış: ${airports.filter((a) => a.liveatcVerified).length}`,
-);
+const airports = c.airports as { icao: string }[];
+console.log(`Havalimanı: ${airports.length}`);

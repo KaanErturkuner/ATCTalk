@@ -1,15 +1,11 @@
 # 05 — Kaynaklar ve Telif Kuralları
 
-## 1. LiveATC
+## 1. Ses kaynağı
 
-- [Şartlar](https://liveatc.net/legal): kişisel ve ticari olmayan kullanım lisansı (2.1). Kayıtları kopyalama, saklama, düzenleme kısıtlı (3.2). Başkalarının kullanabileceği bir ağda sunmak yasak (3.3). Doğrudan stream bağlantısından önce LiveATC'ye danışılmalı (3.15).
-- **LiveATC izni (2026-12-18, Kaan'ın ilettiği yanıt):** Eğitim amaçlı kullanım ve kayıt yapma serbest; kayıtların satılması yasak. Otomatik indirme (betik, scraping) izni yazılmadı: kural geçerli, arşivleri Kaan elle indirir. Kayıtların başkalarının erişebileceği bir ağda sunulması 3.3 gereği yasak kalır.
-- [SSS](https://www.liveatc.net/faq/): arşiv 7 gün; daha eskisi için LiveATC ile iletişim.
-- **Kurallar:**
-  - Kayıtları yalnızca Kaan elle indirir ([arşiv sayfası](https://www.liveatc.net/archive.php)). Ajanlar LiveATC'yi kazımaz, otomatik indirmez.
-  - Her kesit ekranında "Kaynak: LiveATC.net" görünür.
-  - Herkese açık kopya, ayna, paylaşım yok. Barındırma kararı AK-12'de (Cloudflare kuralı Kaan kararıyla kaldırıldı, 2026-12-18).
-  - İzin maili taslağı tasarım dokümanının ekinde; göndermek Kaan'ın kararı.
+- Tüm ses sentetiktir: ElevenLabs ile önceden üretilir (`npm run voice:generate`). Gerçek telsiz kaydı kullanılmaz.
+- Her kesit ekranda "Sentetik, eğitim amaçlı" etiketiyle gösterilir.
+- ElevenLabs hesabının kullanım koşullarına uyulur; API anahtarı yalnızca ortam sırrı olarak tutulur, repoya yazılmaz.
+- Kayıt indirme, kazıma ve başka kanallardan ses alma yok.
 
 ## 2. Kaza transkriptleri
 

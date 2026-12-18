@@ -49,8 +49,8 @@ export const clipSchema = z
     position: z.string().min(1),
     phase: z.string().min(1),
     recordedAt: z.string().datetime(),
-    source: z.enum(['LiveATC.net', 'synthetic']),
-    synthetic: z.boolean().default(false),
+    source: z.literal('synthetic'),
+    synthetic: z.literal(true),
     audio: z
       .string()
       .regex(/^audio\/[A-Z]{4}\/[a-z0-9-]+\.mp3$/, 'Ses yolu audio/<ICAO>/<id>.mp3 olmalı'),
@@ -64,13 +64,6 @@ export const clipSchema = z
     tags: z.array(z.string()).default([]),
   })
   .superRefine((clip, ctx) => {
-    if ((clip.source === 'synthetic') !== clip.synthetic) {
-      ctx.addIssue({
-        code: z.ZodIssueCode.custom,
-        path: ['synthetic'],
-        message: 'source ve synthetic birbiriyle uyumlu olmalı',
-      });
-    }
     const ids = new Set<string>();
     clip.lines.forEach((line, i) => {
       if (ids.has(line.id)) {

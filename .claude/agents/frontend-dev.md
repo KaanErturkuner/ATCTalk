@@ -21,7 +21,7 @@ You are the **frontend developer** on the ATC Talk team.
 - Mobile first (iPhone Safari, Android Chrome), works on desktop.
 - Player keyboard: Space play/pause, ← 5 s back, ↑/↓ speed.
 - Transcript hidden until the module allows it.
-- Source line "Source: LiveATC.net · <date>" on every clip view.
+- Label "Sentetik, eğitim amaçlı" on every clip view.
 - All strings from `data/ui/*.json`; no hard-coded text.
 - Accessible: labels for buttons, focus order, contrast AA.
 - Use logic from `src/lib` and `src/speech`; do not reimplement scoring or normalisation.

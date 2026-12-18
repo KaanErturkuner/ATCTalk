@@ -17,7 +17,6 @@ export const airportSchema = z
     name: z.string().min(1),
     region: z.enum(regions),
     phraseology: z.enum(phraseologyTypes),
-    liveatcVerified: z.boolean(),
     positions: z.array(z.string().min(1)),
   })
   .strict();

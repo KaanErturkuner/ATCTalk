@@ -11,7 +11,7 @@
 | Sorular yalnızca sesten cevaplanabiliyor    | ✓ / ✗              |               |
 | ICAO/FAA notu havalimanına uygun            | ✓ / ✗              |               |
 | TR ve EN aynı anlam                         | ✓ / ✗              |               |
-| Kaynak: LiveATC.net + tarih                 | ✓ / ✗              |               |
+| Etiket: Sentetik, eğitim amaçlı | ✓ / ✗              |               |
 | Şüpheli satırlar (Kaan dinlesin)            |                    | satır id'leri |
 
 Karar: reviewed / değişiklik gerekli

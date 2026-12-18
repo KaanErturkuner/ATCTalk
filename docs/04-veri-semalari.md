@@ -10,7 +10,6 @@ Tüm şemalar `src/schemas/` altında Zod ile tanımlanır. `status`: `draft | r
   "name": "Tokyo Haneda",
   "region": "east-asia",
   "phraseology": "icao",
-  "liveatcVerified": false,
   "positions": ["DEL", "GND", "TWR", "APP", "DEP"]
 }
 ```
@@ -26,7 +25,8 @@ Tüm şemalar `src/schemas/` altında Zod ile tanımlanır. `status`: `draft | r
   "position": "TWR",
   "phase": "takeoff",
   "recordedAt": "2026-12-20T08:15:00Z",
-  "source": "LiveATC.net",
+  "source": "synthetic",
+  "synthetic": true,
   "audio": "audio/RJTT/rjtt-2026-12-20-twr-0815.mp3",
   "durationSec": 74,
   "difficulty": 2,
@@ -70,7 +70,7 @@ Tüm şemalar `src/schemas/` altında Zod ile tanımlanır. `status`: `draft | r
 - `readbackItems.type`: `callsign | runway | clearance | altitude | flightLevel | heading | speed | squawk | frequency | qnh | route | holdShort | taxiRoute | transitionLevel`.
 - `details.type` (Catch the Details): yukarıdakiler + `atis | wind | traffic | visibility | otherCallsign`.
 - `speaker`: `ATC | PILOT | OTHER`. Bölge `airports.json`'dan gelir.
-- `source`: `LiveATC.net` (gerçek kayıt) veya `synthetic` (AK-13). Sentetik kesitte `synthetic: true`; ekranda "Sentetik, eğitim amaçlı" rozeti gösterilir.
+- `source`: `synthetic` (AK-13). Sentetik kesitte `synthetic: true`; ekranda "Sentetik, eğitim amaçlı" etiketi gösterilir.
 - Doğrulama: her ATC satırında readback gereken talimat varsa `readbackItems` dolu olmalı; `t0 < t1 ≤ durationSec`.
 
 ## 3. Senaryo (`scenarios.json`)

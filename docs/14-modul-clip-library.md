@@ -15,5 +15,5 @@ Kesitleri ve transkriptleri gözden geçirip onaylamak. İçerik üretimi betikl
 
 ## Kabul kriterleri
 
-- Her kesitte "Kaynak: LiveATC.net" ve kayıt tarihi görünür.
+- Her kesitte "Sentetik, eğitim amaçlı" etiketi görünür.
 - Onaylanmamış transkript Frequency/Readback'te kullanılmaz.

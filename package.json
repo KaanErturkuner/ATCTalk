@@ -15,8 +15,6 @@
     "validate": "tsx scripts/validate-content.ts",
     "content:report": "tsx scripts/content-report.ts",
     "preview": "vite preview",
-    "audio:cut": "tsx scripts/audio/cut.ts",
-    "audio:transcribe": "python3 scripts/audio/transcribe.py",
     "voice:generate": "tsx scripts/voice/generate.ts"
   },
   "dependencies": {

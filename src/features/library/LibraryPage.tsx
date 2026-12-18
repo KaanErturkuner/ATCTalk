@@ -1,3 +1,4 @@
+import { audioUrl } from '../../lib/audioUrl';
 import { useMemo, useState } from 'react';
 import clipsData from '../../../data/clips.json';
 import { z } from 'zod';
@@ -84,13 +85,9 @@ export function LibraryPage() {
         ← {t('library.close')}
       </button>
       <h1>{selected.id}</h1>
-      <p>
-        {selected.source === 'synthetic'
-          ? t('library.synthetic')
-          : `${t('library.source')} · ${t('library.recorded')}: ${selected.recordedAt}`}
-      </p>
+      <p>{t('library.synthetic')}</p>
       {!approved && <p role="alert">{t('library.unapproved')}</p>}
-      <AudioPlayer src={`/${selected.audio}`} lines={selected.lines} />
+      <AudioPlayer src={audioUrl(selected.audio)} lines={selected.lines} />
       <label style={{ display: 'flex', gap: '0.5rem', margin: '1rem 0' }}>
         <input type="checkbox" checked={review} onChange={(e) => setReview(e.target.checked)} />
         {t('library.review')}
