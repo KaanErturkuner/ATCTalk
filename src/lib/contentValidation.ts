@@ -104,7 +104,7 @@ export function validateContent(set: ContentSet, opts: ValidateOptions = {}): st
       errors.push(`clips.json › ${clip.id}: havalimanı "${clip.airport}" airports.json içinde yok`);
     }
     if (clip.status === 'approved') {
-      if (airport && !airport.liveatcVerified) {
+      if (clip.source === 'LiveATC.net' && airport && !airport.liveatcVerified) {
         errors.push(
           `clips.json › ${clip.id}: onaylı kesit, LiveATC'de doğrulanmamış bir havalimanından`,
         );

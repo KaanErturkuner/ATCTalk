@@ -7,3 +7,4 @@ test-results/
 
 # Ham kayıtlar asla commit edilmez
 content-work/raw/
+content-work/synthetic/tts/

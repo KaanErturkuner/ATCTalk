@@ -85,7 +85,9 @@ export function LibraryPage() {
       </button>
       <h1>{selected.id}</h1>
       <p>
-        {t('library.source')} · {t('library.recorded')}: {selected.recordedAt}
+        {selected.source === 'synthetic'
+          ? t('library.synthetic')
+          : `${t('library.source')} · ${t('library.recorded')}: ${selected.recordedAt}`}
       </p>
       {!approved && <p role="alert">{t('library.unapproved')}</p>}
       <AudioPlayer src={`/${selected.audio}`} lines={selected.lines} />

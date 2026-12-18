@@ -70,6 +70,7 @@ Tüm şemalar `src/schemas/` altında Zod ile tanımlanır. `status`: `draft | r
 - `readbackItems.type`: `callsign | runway | clearance | altitude | flightLevel | heading | speed | squawk | frequency | qnh | route | holdShort | taxiRoute | transitionLevel`.
 - `details.type` (Catch the Details): yukarıdakiler + `atis | wind | traffic | visibility | otherCallsign`.
 - `speaker`: `ATC | PILOT | OTHER`. Bölge `airports.json`'dan gelir.
+- `source`: `LiveATC.net` (gerçek kayıt) veya `synthetic` (AK-13). Sentetik kesitte `synthetic: true`; ekranda "Sentetik, eğitim amaçlı" rozeti gösterilir.
 - Doğrulama: her ATC satırında readback gereken talimat varsa `readbackItems` dolu olmalı; `t0 < t1 ≤ durationSec`.
 
 ## 3. Senaryo (`scenarios.json`)

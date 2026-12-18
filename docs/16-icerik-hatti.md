@@ -19,6 +19,12 @@ Kurallar:
 - Duyulmayan kısım `[unreadable]` yazılır; tahmin yazılmaz.
 - Ham dosyalar repoya girmez.
 
+## 1a. Sentetik kesitler (AK-13)
+
+- Metin: `content-work/synthetic/scripts.json` (kesit başına 6 satır; ATC ve PILOT). Frazeoloji `data/sources.json` kaynağına bağlanır; pist, frekans ve callsign değerleri örnektir.
+- Ses: `npm run voice:generate` ElevenLabs ile önceden üretir; ses seçimi `scripts/voice/voices.json` içinde bölgeye göre yapılır. Önbellek `content-work/synthetic/tts/` (git dışı) aynı satırı ikinci kez ücretlendirmez.
+- Uygulama çalışırken dış istek yapılmaz.
+
 ## 2. Senaryolar
 
 content-writer onaylı kesitlerden zincir kurar; aynı callsign'ı birden fazla pozisyonda bulursa `synthetic: false`.

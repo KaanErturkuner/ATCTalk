@@ -28,5 +28,6 @@
   "library.approve": "Approve transcript",
   "library.download": "Download change file",
   "library.unapproved": "This transcript is not approved yet; it is not used in Frequency or Readback.",
-  "library.close": "Back to list"
+  "library.close": "Back to list",
+  "library.synthetic": "Synthetic audio made for training. Not a real recording."
 }

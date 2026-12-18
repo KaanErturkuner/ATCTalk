@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "katl-syn-gnd-01",
+    "airport": "KATL",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November seven three one two Alpha, Atlanta Ground, taxi to runway three five left via Charlie, hold short of runway three five left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7312A"
+          },
+          {
+            "type": "runway",
+            "value": "35L"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Charlie"
+          },
+          {
+            "type": "holdShort",
+            "value": "35L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway three five left via Charlie, hold short of runway three five left, November seven three one two Alpha."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven three one two Alpha, contact tower one two four point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7312A"
+          },
+          {
+            "type": "frequency",
+            "value": "124.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one two four point five, November seven three one two Alpha."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven three one two Alpha, hold position, traffic on final runway three five left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7312A"
+          },
+          {
+            "type": "holdShort",
+            "value": "35L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November seven three one two Alpha."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "katl-syn-twr-02",
+    "airport": "KATL",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November four two seven eight Tango, Atlanta Tower, runway one eight left, cleared for takeoff, wind two seven zero at six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N4278T"
+          },
+          {
+            "type": "runway",
+            "value": "18L"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "270/6"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway one eight left, November four two seven eight Tango."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four two seven eight Tango, turn left heading one eight zero, contact departure one two four point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N4278T"
+          },
+          {
+            "type": "heading",
+            "value": "one eight zero"
+          },
+          {
+            "type": "frequency",
+            "value": "124.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading one eight zero, contact departure one two four point five, November four two seven eight Tango."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four two seven eight Tango, climb and maintain four thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N4278T"
+          },
+          {
+            "type": "altitude",
+            "value": "4000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain four thousand feet, November four two seven eight Tango."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "katl-syn-dep-03",
+    "airport": "KATL",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November three two eight zero Sierra, Atlanta Departure, radar contact, climb and maintain six thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N3280S"
+          },
+          {
+            "type": "altitude",
+            "value": "6000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain six thousand feet, November three two eight zero Sierra."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three two eight zero Sierra, turn right heading two one zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N3280S"
+          },
+          {
+            "type": "heading",
+            "value": "two one zero"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading two one zero, November three two eight zero Sierra."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three two eight zero Sierra, squawk five five three six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N3280S"
+          },
+          {
+            "type": "squawk",
+            "value": "5536"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Squawk five five three six, November three two eight zero Sierra."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "katl-syn-gnd-04",
+    "airport": "KATL",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November three two seven niner Sierra, Atlanta Ground, taxi to runway one eight left via Alpha, hold short of runway one eight left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N3279S"
+          },
+          {
+            "type": "runway",
+            "value": "18L"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Alpha"
+          },
+          {
+            "type": "holdShort",
+            "value": "18L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway one eight left via Alpha, hold short of runway one eight left, November three two seven niner Sierra."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three two seven niner Sierra, contact tower one one eight point three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N3279S"
+          },
+          {
+            "type": "frequency",
+            "value": "118.3"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point three, November three two seven niner Sierra."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three two seven niner Sierra, hold position, traffic on final runway one eight left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N3279S"
+          },
+          {
+            "type": "holdShort",
+            "value": "18L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November three two seven niner Sierra."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "katl-syn-twr-05",
+    "airport": "KATL",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November one one five four Echo, Atlanta Tower, runway zero, cleared for takeoff, wind three one zero at five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N1154E"
+          },
+          {
+            "type": "runway",
+            "value": "09"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "310/5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway zero, November one one five four Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one one five four Echo, turn left heading three zero zero, contact departure one one niner point seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N1154E"
+          },
+          {
+            "type": "heading",
+            "value": "three zero zero"
+          },
+          {
+            "type": "frequency",
+            "value": "119.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading three zero zero, contact departure one one niner point seven, November one one five four Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one one five four Echo, climb and maintain five thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N1154E"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain five thousand feet, November one one five four Echo."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kord-syn-gnd-01",
+    "airport": "KORD",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 1,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November niner four eight seven Mike, Chicago Ground, taxi to runway two via Alpha, hold short of runway two.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9487M"
+          },
+          {
+            "type": "runway",
+            "value": "27"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Alpha"
+          },
+          {
+            "type": "holdShort",
+            "value": "27"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two via Alpha, hold short of runway two, November niner four eight seven Mike."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November niner four eight seven Mike, contact tower one one eight point three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9487M"
+          },
+          {
+            "type": "frequency",
+            "value": "118.3"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point three, November niner four eight seven Mike."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November niner four eight seven Mike, hold position, traffic on final runway two.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9487M"
+          },
+          {
+            "type": "holdShort",
+            "value": "27"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November niner four eight seven Mike."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kord-syn-twr-02",
+    "airport": "KORD",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November five niner niner one Delta, Chicago Tower, runway one eight left, cleared for takeoff, wind two zero zero at six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5991D"
+          },
+          {
+            "type": "runway",
+            "value": "18L"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "200/6"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway one eight left, November five niner niner one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November five niner niner one Delta, turn left heading two one zero, contact departure one one eight point three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5991D"
+          },
+          {
+            "type": "heading",
+            "value": "two one zero"
+          },
+          {
+            "type": "frequency",
+            "value": "118.3"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two one zero, contact departure one one eight point three, November five niner niner one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November five niner niner one Delta, climb and maintain five thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5991D"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain five thousand feet, November five niner niner one Delta."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kord-syn-dep-03",
+    "airport": "KORD",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November seven seven six niner November, Chicago Departure, radar contact, climb and maintain three thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7769N"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain three thousand feet, November seven seven six niner November."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven seven six niner November, turn right heading three zero zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7769N"
+          },
+          {
+            "type": "heading",
+            "value": "three zero zero"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three zero zero, November seven seven six niner November."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven seven six niner November, squawk six five seven four.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7769N"
+          },
+          {
+            "type": "squawk",
+            "value": "6574"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Squawk six five seven four, November seven seven six niner November."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kord-syn-gnd-04",
+    "airport": "KORD",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 1,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November eight zero niner niner Papa, Chicago Ground, taxi to runway two six right via Charlie, hold short of runway two six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N8099P"
+          },
+          {
+            "type": "runway",
+            "value": "26R"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Charlie"
+          },
+          {
+            "type": "holdShort",
+            "value": "26R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two six right via Charlie, hold short of runway two six right, November eight zero niner niner Papa."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November eight zero niner niner Papa, contact tower one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N8099P"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one two one point niner, November eight zero niner niner Papa."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November eight zero niner niner Papa, hold position, traffic on final runway two six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N8099P"
+          },
+          {
+            "type": "holdShort",
+            "value": "26R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November eight zero niner niner Papa."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kord-syn-twr-05",
+    "airport": "KORD",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November two niner five zero Kilo, Chicago Tower, runway two six right, cleared for takeoff, wind three one zero at one zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N2950K"
+          },
+          {
+            "type": "runway",
+            "value": "26R"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "310/10"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two six right, November two niner five zero Kilo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two niner five zero Kilo, turn left heading zero niner zero, contact departure one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N2950K"
+          },
+          {
+            "type": "heading",
+            "value": "zero niner zero"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading zero niner zero, contact departure one two one point niner, November two niner five zero Kilo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two niner five zero Kilo, climb and maintain six thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N2950K"
+          },
+          {
+            "type": "altitude",
+            "value": "6000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain six thousand feet, November two niner five zero Kilo."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kden-syn-gnd-01",
+    "airport": "KDEN",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 1,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November five six five zero Uniform, Denver Ground, taxi to runway one eight left via Bravo, hold short of runway one eight left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5650U"
+          },
+          {
+            "type": "runway",
+            "value": "18L"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Bravo"
+          },
+          {
+            "type": "holdShort",
+            "value": "18L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway one eight left via Bravo, hold short of runway one eight left, November five six five zero Uniform."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November five six five zero Uniform, contact tower one one eight point three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5650U"
+          },
+          {
+            "type": "frequency",
+            "value": "118.3"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point three, November five six five zero Uniform."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November five six five zero Uniform, hold position, traffic on final runway one eight left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5650U"
+          },
+          {
+            "type": "holdShort",
+            "value": "18L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November five six five zero Uniform."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kden-syn-twr-02",
+    "airport": "KDEN",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November one five five four Victor, Denver Tower, runway three five left, cleared for takeoff, wind three one zero at seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N1554V"
+          },
+          {
+            "type": "runway",
+            "value": "35L"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "310/7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway three five left, November one five five four Victor."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one five five four Victor, turn left heading two seven zero, contact departure one two four point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N1554V"
+          },
+          {
+            "type": "heading",
+            "value": "two seven zero"
+          },
+          {
+            "type": "frequency",
+            "value": "124.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, contact departure one two four point five, November one five five four Victor."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one five five four Victor, climb and maintain five thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N1554V"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain five thousand feet, November one five five four Victor."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kden-syn-dep-03",
+    "airport": "KDEN",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November two one four two X-ray, Denver Departure, radar contact, climb and maintain four thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N2142X"
+          },
+          {
+            "type": "altitude",
+            "value": "4000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain four thousand feet, November two one four two X-ray."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two one four two X-ray, turn right heading two one zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N2142X"
+          },
+          {
+            "type": "heading",
+            "value": "two one zero"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading two one zero, November two one four two X-ray."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two one four two X-ray, squawk six two seven two.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N2142X"
+          },
+          {
+            "type": "squawk",
+            "value": "6272"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Squawk six two seven two, November two one four two X-ray."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kden-syn-gnd-04",
+    "airport": "KDEN",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November five four two eight Romeo, Denver Ground, taxi to runway zero eight right via Alpha, hold short of runway zero eight right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5428R"
+          },
+          {
+            "type": "runway",
+            "value": "08R"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Alpha"
+          },
+          {
+            "type": "holdShort",
+            "value": "08R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway zero eight right via Alpha, hold short of runway zero eight right, November five four two eight Romeo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November five four two eight Romeo, contact tower one two four point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5428R"
+          },
+          {
+            "type": "frequency",
+            "value": "124.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one two four point five, November five four two eight Romeo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November five four two eight Romeo, hold position, traffic on final runway zero eight right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5428R"
+          },
+          {
+            "type": "holdShort",
+            "value": "08R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November five four two eight Romeo."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kden-syn-twr-05",
+    "airport": "KDEN",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November one four six three Charlie, Denver Tower, runway zero eight right, cleared for takeoff, wind one eight zero at niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N1463C"
+          },
+          {
+            "type": "runway",
+            "value": "08R"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "180/9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway zero eight right, November one four six three Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one four six three Charlie, turn left heading two one zero, contact departure one two four point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N1463C"
+          },
+          {
+            "type": "heading",
+            "value": "two one zero"
+          },
+          {
+            "type": "frequency",
+            "value": "124.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two one zero, contact departure one two four point five, November one four six three Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one four six three Charlie, climb and maintain three thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N1463C"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain three thousand feet, November one four six three Charlie."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kdfw-syn-gnd-01",
+    "airport": "KDFW",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November niner seven one niner Yankee, Dallas Fort Worth Ground, taxi to runway one eight left via Charlie, hold short of runway one eight left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9719Y"
+          },
+          {
+            "type": "runway",
+            "value": "18L"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Charlie"
+          },
+          {
+            "type": "holdShort",
+            "value": "18L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway one eight left via Charlie, hold short of runway one eight left, November niner seven one niner Yankee."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November niner seven one niner Yankee, contact tower one two four point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9719Y"
+          },
+          {
+            "type": "frequency",
+            "value": "124.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one two four point five, November niner seven one niner Yankee."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November niner seven one niner Yankee, hold position, traffic on final runway one eight left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9719Y"
+          },
+          {
+            "type": "holdShort",
+            "value": "18L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November niner seven one niner Yankee."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kdfw-syn-twr-02",
+    "airport": "KDFW",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November eight niner niner seven Foxtrot, Dallas Fort Worth Tower, runway two six right, cleared for takeoff, wind two two zero at one two.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N8997F"
+          },
+          {
+            "type": "runway",
+            "value": "26R"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "220/12"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two six right, November eight niner niner seven Foxtrot."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November eight niner niner seven Foxtrot, turn left heading two one zero, contact departure one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N8997F"
+          },
+          {
+            "type": "heading",
+            "value": "two one zero"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two one zero, contact departure one two one point niner, November eight niner niner seven Foxtrot."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November eight niner niner seven Foxtrot, climb and maintain five thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N8997F"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain five thousand feet, November eight niner niner seven Foxtrot."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kdfw-syn-dep-03",
+    "airport": "KDFW",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November five three one two Quebec, Dallas Fort Worth Departure, radar contact, climb and maintain five thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5312Q"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain five thousand feet, November five three one two Quebec."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November five three one two Quebec, turn right heading one eight zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5312Q"
+          },
+          {
+            "type": "heading",
+            "value": "one eight zero"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading one eight zero, November five three one two Quebec."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November five three one two Quebec, squawk two three seven seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N5312Q"
+          },
+          {
+            "type": "squawk",
+            "value": "2377"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Squawk two three seven seven, November five three one two Quebec."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kdfw-syn-gnd-04",
+    "airport": "KDFW",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 1,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November six niner five six Lima, Dallas Fort Worth Ground, taxi to runway two via Alpha, hold short of runway two.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N6956L"
+          },
+          {
+            "type": "runway",
+            "value": "27"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Alpha"
+          },
+          {
+            "type": "holdShort",
+            "value": "27"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two via Alpha, hold short of runway two, November six niner five six Lima."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November six niner five six Lima, contact tower one one niner point seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N6956L"
+          },
+          {
+            "type": "frequency",
+            "value": "119.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one niner point seven, November six niner five six Lima."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November six niner five six Lima, hold position, traffic on final runway two.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N6956L"
+          },
+          {
+            "type": "holdShort",
+            "value": "27"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November six niner five six Lima."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kdfw-syn-twr-05",
+    "airport": "KDFW",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November seven four niner five Hotel, Dallas Fort Worth Tower, runway one eight left, cleared for takeoff, wind three one zero at niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7495H"
+          },
+          {
+            "type": "runway",
+            "value": "18L"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "310/9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway one eight left, November seven four niner five Hotel."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven four niner five Hotel, turn left heading two one zero, contact departure one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7495H"
+          },
+          {
+            "type": "heading",
+            "value": "two one zero"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two one zero, contact departure one two one point niner, November seven four niner five Hotel."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven four niner five Hotel, climb and maintain four thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7495H"
+          },
+          {
+            "type": "altitude",
+            "value": "4000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain four thousand feet, November seven four niner five Hotel."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kjfk-syn-gnd-01",
+    "airport": "KJFK",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 1,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November niner one four seven Papa, Kennedy Ground, taxi to runway two six right via Charlie, hold short of runway two six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9147P"
+          },
+          {
+            "type": "runway",
+            "value": "26R"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Charlie"
+          },
+          {
+            "type": "holdShort",
+            "value": "26R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two six right via Charlie, hold short of runway two six right, November niner one four seven Papa."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November niner one four seven Papa, contact tower one two four point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9147P"
+          },
+          {
+            "type": "frequency",
+            "value": "124.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one two four point five, November niner one four seven Papa."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November niner one four seven Papa, hold position, traffic on final runway two six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9147P"
+          },
+          {
+            "type": "holdShort",
+            "value": "26R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November niner one four seven Papa."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kjfk-syn-twr-02",
+    "airport": "KJFK",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November niner seven eight zero Victor, Kennedy Tower, runway two, cleared for takeoff, wind one eight zero at one zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9780V"
+          },
+          {
+            "type": "runway",
+            "value": "27"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "180/10"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two, November niner seven eight zero Victor."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November niner seven eight zero Victor, turn left heading three zero zero, contact departure one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9780V"
+          },
+          {
+            "type": "heading",
+            "value": "three zero zero"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading three zero zero, contact departure one two one point niner, November niner seven eight zero Victor."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November niner seven eight zero Victor, climb and maintain four thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N9780V"
+          },
+          {
+            "type": "altitude",
+            "value": "4000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain four thousand feet, November niner seven eight zero Victor."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kjfk-syn-dep-03",
+    "airport": "KJFK",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November seven eight zero eight November, Kennedy Departure, radar contact, climb and maintain six thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7808N"
+          },
+          {
+            "type": "altitude",
+            "value": "6000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain six thousand feet, November seven eight zero eight November."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight zero eight November, turn right heading two one zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7808N"
+          },
+          {
+            "type": "heading",
+            "value": "two one zero"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading two one zero, November seven eight zero eight November."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight zero eight November, squawk four five seven seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N7808N"
+          },
+          {
+            "type": "squawk",
+            "value": "4577"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Squawk four five seven seven, November seven eight zero eight November."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kjfk-syn-gnd-04",
+    "airport": "KJFK",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November eight zero six eight Uniform, Kennedy Ground, taxi to runway three five left via Bravo, hold short of runway three five left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N8068U"
+          },
+          {
+            "type": "runway",
+            "value": "35L"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Bravo"
+          },
+          {
+            "type": "holdShort",
+            "value": "35L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway three five left via Bravo, hold short of runway three five left, November eight zero six eight Uniform."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November eight zero six eight Uniform, contact tower one one eight point three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N8068U"
+          },
+          {
+            "type": "frequency",
+            "value": "118.3"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point three, November eight zero six eight Uniform."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November eight zero six eight Uniform, hold position, traffic on final runway three five left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N8068U"
+          },
+          {
+            "type": "holdShort",
+            "value": "35L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, November eight zero six eight Uniform."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  },
+  {
+    "id": "kjfk-syn-twr-05",
+    "airport": "KJFK",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "north-america",
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November two six niner zero Juliett, Kennedy Tower, runway three five left, cleared for takeoff, wind two four zero at one two.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N2690J"
+          },
+          {
+            "type": "runway",
+            "value": "35L"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared for takeoff"
+          }
+        ],
+        "details": [
+          {
+            "type": "wind",
+            "value": "240/12"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway three five left, November two six niner zero Juliett."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two six niner zero Juliett, turn left heading one two zero, contact departure one two four point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N2690J"
+          },
+          {
+            "type": "heading",
+            "value": "one two zero"
+          },
+          {
+            "type": "frequency",
+            "value": "124.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading one two zero, contact departure one two four point five, November two six niner zero Juliett."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two six niner zero Juliett, climb and maintain four thousand feet.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N2690J"
+          },
+          {
+            "type": "altitude",
+            "value": "4000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb and maintain four thousand feet, November two six niner zero Juliett."
+      }
+    ],
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    }
+  }
+]

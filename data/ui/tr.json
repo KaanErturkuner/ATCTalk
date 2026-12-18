@@ -28,5 +28,6 @@
   "library.approve": "Transkripti onayla",
   "library.download": "Değişiklik dosyasını indir",
   "library.unapproved": "Bu transkript henüz onaylanmadı; Frequency ve Readback'te kullanılmaz.",
-  "library.close": "Listeye dön"
+  "library.close": "Listeye dön",
+  "library.synthetic": "Sentetik, eğitim amaçlı üretilmiş ses. Gerçek kayıt değildir."
 }

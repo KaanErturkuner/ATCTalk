@@ -1,0 +1,219 @@
+// Sentetik kesitleri ElevenLabs ile ÖNCEDEN üretir. Uygulama çalışırken dış istek yapılmaz.
+// Kullanım: npm run voice:generate            (üretir)
+//           npm run voice:generate -- --dry   (yalnızca karakter sayısını gösterir)
+// Girdi:  content-work/synthetic/scripts.json   Ses seçimi: scripts/voice/voices.json (bölgeye göre)
+// Çıktı:  public/audio/<ICAO>/<id>.mp3 ve data/clips.json (taslak, status: draft)
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { root } from '../content-files';
+
+const API = 'https://api.elevenlabs.io/v1/text-to-speech';
+const MODEL = 'eleven_multilingual_v2';
+const FORMAT = 'mp3_22050_32';
+const GAP = 0.8;
+const MIN_DUR = 20;
+
+interface Line {
+  speaker: 'ATC' | 'PILOT';
+  text: string;
+  readbackItems?: unknown;
+  details?: unknown;
+}
+interface Script {
+  id: string;
+  airport: string;
+  position: string;
+  phase: string;
+  difficulty: number;
+  region: string;
+  recordedAt: string;
+  status: string;
+  tags: string[];
+  notes: unknown;
+  lines: Line[];
+}
+
+const dry = process.argv.includes('--dry');
+const voices = JSON.parse(readFileSync(join(root, 'scripts/voice/voices.json'), 'utf8')) as Record<
+  string,
+  Record<'ATC' | 'PILOT', string[]>
+>;
+const scripts = JSON.parse(
+  readFileSync(join(root, 'content-work/synthetic/scripts.json'), 'utf8'),
+) as Script[];
+const ttsDir = join(root, 'content-work/synthetic/tts');
+mkdirSync(ttsDir, { recursive: true });
+
+const sha = (s: string) => createHash('sha1').update(s).digest('hex').slice(0, 12);
+
+async function tts(text: string, voiceId: string, out: string): Promise<void> {
+  if (existsSync(out)) return; // önbellek: aynı metin ve ses bir daha ücretlendirilmez
+  const key = process.env.ELEVENLABS_API_KEY ?? 'proxy-injected';
+  const body = JSON.stringify({
+    text,
+    model_id: MODEL,
+    voice_settings: { stability: 0.55, similarity_boost: 0.75 },
+  });
+  // curl: sandbox proxy'si HTTPS_PROXY üzerinden çalışır; Node fetch bu proxy'yi kullanmaz.
+  try {
+    execFileSync('curl', [
+      '-sS',
+      '-f',
+      '-X',
+      'POST',
+      `${API}/${voiceId}?output_format=${FORMAT}`,
+      '-H',
+      `xi-api-key: ${key}`,
+      '-H',
+      'Content-Type: application/json',
+      '-d',
+      body,
+      '-o',
+      out,
+    ]);
+  } catch (e) {
+    rmSync(out, { force: true });
+    throw new Error(
+      `ElevenLabs isteği başarısız (${voiceId}): ${e instanceof Error ? e.message.split('\n')[0] : e}`,
+    );
+  }
+}
+
+function duration(file: string): number {
+  const out = execFileSync('ffprobe', [
+    '-v',
+    'error',
+    '-show_entries',
+    'format=duration',
+    '-of',
+    'csv=p=0',
+    file,
+  ]);
+  return Number(out.toString().trim());
+}
+
+function ensureSilence(): string {
+  const f = join(ttsDir, '_silence.mp3');
+  if (!existsSync(f)) {
+    execFileSync('ffmpeg', [
+      '-hide_banner',
+      '-loglevel',
+      'error',
+      '-y',
+      '-f',
+      'lavfi',
+      '-i',
+      `anullsrc=r=22050:cl=mono`,
+      '-t',
+      String(GAP),
+      '-b:a',
+      '32k',
+      f,
+    ]);
+  }
+  return f;
+}
+
+async function main() {
+  const totalChars = scripts.reduce(
+    (n, s) => n + s.lines.reduce((m, l) => m + l.text.length, 0),
+    0,
+  );
+  const totalCalls = scripts.reduce((n, s) => n + s.lines.length, 0);
+  console.log(`${scripts.length} kesit, ${totalCalls} satır, ${totalChars} karakter`);
+  if (dry) return;
+
+  const silence = ensureSilence();
+  const clips: unknown[] = [];
+
+  for (const [index, s] of scripts.entries()) {
+    const pool = voices[s.region];
+    if (!pool) throw new Error(`${s.id}: bölge için ses tanımı yok (${s.region})`);
+    const parts: string[] = [];
+    const times: { t0: number; t1: number }[] = [];
+    let cursor = 0;
+
+    for (const line of s.lines) {
+      const voices = pool[line.speaker];
+      const voiceId = voices[index % voices.length] as string;
+      const file = join(ttsDir, `${voiceId}-${sha(line.text)}.mp3`);
+      await tts(line.text, voiceId, file);
+      const d = duration(file);
+      times.push({ t0: round(cursor), t1: round(cursor + d) });
+      parts.push(file, silence);
+      cursor += d + GAP;
+    }
+    const total = round(cursor - GAP);
+    if (total < MIN_DUR) throw new Error(`${s.id}: süre ${total}s, en az ${MIN_DUR}s olmalı`);
+
+    const listFile = join(ttsDir, `${s.id}.txt`);
+    writeFileSync(listFile, parts.map((p) => `file '${p}'`).join('\n'));
+    const outRel = `audio/${s.airport}/${s.id}.mp3`;
+    const out = join(root, 'public', outRel);
+    mkdirSync(dirname(out), { recursive: true });
+    execFileSync('ffmpeg', [
+      '-hide_banner',
+      '-loglevel',
+      'error',
+      '-y',
+      '-f',
+      'concat',
+      '-safe',
+      '0',
+      '-i',
+      listFile,
+      '-af',
+      'loudnorm',
+      '-ac',
+      '1',
+      '-ar',
+      '22050',
+      '-b:a',
+      '32k',
+      out,
+    ]);
+    rmSync(listFile);
+
+    clips.push({
+      id: s.id,
+      airport: s.airport,
+      position: s.position,
+      phase: s.phase,
+      recordedAt: s.recordedAt,
+      source: 'synthetic',
+      synthetic: true,
+      audio: outRel,
+      durationSec: total,
+      difficulty: s.difficulty,
+      transcriptStatus: 'draft',
+      status: 'draft',
+      lines: s.lines.map((l, i) => ({
+        id: `l${i + 1}`,
+        t0: times[i]!.t0,
+        t1: times[i]!.t1,
+        speaker: l.speaker,
+        text: l.text,
+        ...(l.readbackItems ? { readbackItems: l.readbackItems } : {}),
+        ...(l.details ? { details: l.details } : {}),
+      })),
+      questions: [],
+      notes: s.notes,
+      tags: s.tags,
+    });
+    console.log(`✓ ${s.id} (${total}s)`);
+  }
+
+  writeFileSync(join(root, 'data/clips.json'), JSON.stringify(clips, null, 2) + '\n');
+  console.log(`data/clips.json: ${clips.length} kesit yazıldı`);
+}
+
+function round(n: number): number {
+  return Math.round(n * 100) / 100;
+}
+
+main().catch((e: unknown) => {
+  console.error(e instanceof Error ? e.message : e);
+  process.exit(1);
+});
