@@ -27,3 +27,16 @@ describe('readback örneği', () => {
     expect(r.passed).toBe(true);
   });
 });
+
+describe('hold position örneği', () => {
+  const hold = [
+    { type: 'callsign', value: 'N8068U' },
+    { type: 'clearance', value: 'hold position' },
+  ];
+  it('"Holding position N8068U" geçer', () => {
+    expect(scoreReadback(hold, 'Holding position N8068U').passed).toBe(true);
+  });
+  it('callsign yanlışsa geçmez', () => {
+    expect(scoreReadback(hold, 'Holding position N8068V').passed).toBe(false);
+  });
+});

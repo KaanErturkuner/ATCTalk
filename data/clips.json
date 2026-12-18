@@ -89,10 +89,6 @@
             "value": "N7312A"
           },
           {
-            "type": "holdShort",
-            "value": "35L"
-          },
-          {
             "type": "clearance",
             "value": "hold position"
           }
@@ -425,10 +421,6 @@
             "value": "N3279S"
           },
           {
-            "type": "holdShort",
-            "value": "18L"
-          },
-          {
             "type": "clearance",
             "value": "hold position"
           }
@@ -657,10 +649,6 @@
           {
             "type": "callsign",
             "value": "N9487M"
-          },
-          {
-            "type": "holdShort",
-            "value": "27"
           },
           {
             "type": "clearance",
@@ -995,10 +983,6 @@
             "value": "N8099P"
           },
           {
-            "type": "holdShort",
-            "value": "26R"
-          },
-          {
             "type": "clearance",
             "value": "hold position"
           }
@@ -1227,10 +1211,6 @@
           {
             "type": "callsign",
             "value": "N5650U"
-          },
-          {
-            "type": "holdShort",
-            "value": "18L"
           },
           {
             "type": "clearance",
@@ -1565,10 +1545,6 @@
             "value": "N5428R"
           },
           {
-            "type": "holdShort",
-            "value": "08R"
-          },
-          {
             "type": "clearance",
             "value": "hold position"
           }
@@ -1797,10 +1773,6 @@
           {
             "type": "callsign",
             "value": "N9719Y"
-          },
-          {
-            "type": "holdShort",
-            "value": "18L"
           },
           {
             "type": "clearance",
@@ -2135,10 +2107,6 @@
             "value": "N6956L"
           },
           {
-            "type": "holdShort",
-            "value": "27"
-          },
-          {
             "type": "clearance",
             "value": "hold position"
           }
@@ -2367,10 +2335,6 @@
           {
             "type": "callsign",
             "value": "N9147P"
-          },
-          {
-            "type": "holdShort",
-            "value": "26R"
           },
           {
             "type": "clearance",
@@ -2703,10 +2667,6 @@
           {
             "type": "callsign",
             "value": "N8068U"
-          },
-          {
-            "type": "holdShort",
-            "value": "35L"
           },
           {
             "type": "clearance",

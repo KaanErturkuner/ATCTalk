@@ -47,6 +47,8 @@ const LETTERS: Record<string, string> = {
 };
 const SIDES: Record<string, string> = { left: 'l', right: 'r', center: 'c', centre: 'c' };
 const SYMBOLS: Record<string, string> = { point: '.', decimal: '.' };
+// Readback'te yaygın çekim biçimleri: "holding position" = "hold position".
+const SYNONYMS: Record<string, string> = { holding: 'hold', holds: 'hold' };
 
 /** Tek karakter, saf sayı veya nokta: konuşulmuş harf/rakam parçası. Yazılmış kod (N7495H, 121.9) birleşmez. */
 function isPiece(t: string): boolean {
@@ -71,7 +73,7 @@ export function normalizeTokens(text: string): string[] {
       words.push((words.pop() ?? '') + '000');
       continue;
     }
-    words.push(NUMBERS[w] ?? LETTERS[w] ?? SIDES[w] ?? SYMBOLS[w] ?? w);
+    words.push(NUMBERS[w] ?? LETTERS[w] ?? SIDES[w] ?? SYMBOLS[w] ?? SYNONYMS[w] ?? w);
   }
   const merged: string[] = [];
   let prevPiece = false;
