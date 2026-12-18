@@ -20,7 +20,7 @@
     "name": "Tokyo Haneda",
     "region": "east-asia",
     "phraseology": "icao",
-    "liveatcVerified": false,
+    "liveatcVerified": true,
     "positions": []
   },
   {
@@ -28,7 +28,7 @@
     "name": "Atlanta Hartsfield-Jackson",
     "region": "north-america",
     "phraseology": "faa",
-    "liveatcVerified": false,
+    "liveatcVerified": true,
     "positions": []
   },
   {
@@ -36,7 +36,7 @@
     "name": "Chicago O'Hare",
     "region": "north-america",
     "phraseology": "faa",
-    "liveatcVerified": false,
+    "liveatcVerified": true,
     "positions": []
   },
   {
@@ -44,7 +44,23 @@
     "name": "Denver International",
     "region": "north-america",
     "phraseology": "faa",
-    "liveatcVerified": false,
+    "liveatcVerified": true,
+    "positions": []
+  },
+  {
+    "icao": "KDFW",
+    "name": "Dallas/Fort Worth International",
+    "region": "north-america",
+    "phraseology": "faa",
+    "liveatcVerified": true,
+    "positions": []
+  },
+  {
+    "icao": "KJFK",
+    "name": "John F. Kennedy International",
+    "region": "north-america",
+    "phraseology": "faa",
+    "liveatcVerified": true,
     "positions": []
   }
 ]

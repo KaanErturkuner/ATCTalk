@@ -40,10 +40,10 @@ Engelleyen: AK-02 (havalimanları), AK-07 (onay dosyası).
 
 | Id    | Görev                                                                                                                                   | Sahip          |
 | ----- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| A1-01 | 10 havalimanı için LiveATC pozisyon/arşiv kontrol listesi (Kaan siteye bakar, ARŞ tabloyu hazırlar) → `airports.json` `liveatcVerified` | ARŞ + Kaan     |
-| A1-02 | `scripts/audio/cut.ts`, `transcribe.py`, `npm run audio:*`                                                                              | SES + PLT      |
-| A1-03 | Oynatıcı bileşeni (hız, geri, satır vurgulama, A-B)                                                                                     | FE             |
-| A1-04 | Clip Library liste + detay + inceleme + değişiklik dosyası                                                                              | FE             |
+| A1-01 | LiveATC kontrol listesi, `airports.json` `liveatcVerified` | ARŞ + Kaan | Kaan 2026-12-18: RJTT, KATL, KORD, KDEN, KDFW, KJFK doğrulandı |
+| A1-02 | `cut.ts`, `transcribe.py`, `npm run audio:*` | SES + PLT | Yapıldı; kesme smoke testi geçti, transkript Kaan'ın makinesinde çalıştırılacak |
+| A1-03 | Oynatıcı bileşeni (hız, geri, satır vurgulama, A-B) | FE | Yapıldı (`features/library/AudioPlayer.tsx`) |
+| A1-04 | Clip Library liste + detay + inceleme + değişiklik dosyası | FE | Yapıldı (`features/library/LibraryPage.tsx`) |
 | A1-05 | İlk 10 kesit (en az 4 havalimanı)                                                                                                       | SES + YAZ + DK |
 | A1-06 | E2E: kesit aç, satıra tıkla, çal                                                                                                        | TEST           |
 

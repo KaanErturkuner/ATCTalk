@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 
 export const ROUTES = [
   'home',
-  'clips',
+  'library',
   'frequency',
   'dictation',
   'catch-the-details',

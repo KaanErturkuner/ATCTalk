@@ -3,6 +3,7 @@ import { useRoute } from './lib/router';
 import { Layout } from './ui/Layout';
 import { ModulePage } from './ui/ModulePage';
 import { HomePage } from './features/home/HomePage';
+import { LibraryPage } from './features/library/LibraryPage';
 
 export function App() {
   return (
@@ -15,6 +16,14 @@ export function App() {
 function Shell() {
   const route = useRoute();
   return (
-    <Layout active={route}>{route === 'home' ? <HomePage /> : <ModulePage route={route} />}</Layout>
+    <Layout active={route}>
+      {route === 'home' ? (
+        <HomePage />
+      ) : route === 'library' ? (
+        <LibraryPage />
+      ) : (
+        <ModulePage route={route} />
+      )}
+    </Layout>
   );
 }

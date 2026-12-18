@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 const routes = [
   '',
-  'clips',
+  'library',
   'frequency',
   'dictation',
   'catch-the-details',
