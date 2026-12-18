@@ -28,7 +28,7 @@ Havalimanı havuzu: ACI 2025 yolcu sıralamasındaki ilk 10 (KATL, OMDB, RJTT, K
 ## 4. Kapsam dışı (v1)
 
 - Başka kullanıcılar, kayıt olma, paylaşım, herkese açık sayfa.
-- Sunucu tarafı kod (Cloudflare Access dışında).
+- Sunucu tarafı kod.
 - LiveATC'den otomatik indirme veya kazıma (scraping). Kayıtları Kaan elle indirir.
 - Canlı yayın dinleme (stream gömme).
 - Yapay zekâ ile ATC sesi üretme (yalnızca Mayday Files'ta tarayıcının konuşma sesi).

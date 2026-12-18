@@ -34,7 +34,7 @@ ATC Talk, Kaan'ın gerçek ATC kayıtları (LiveATC arşivleri) ve kaza raporu t
 | `16-icerik-hatti.md`            | İndir → kes → Whisper → incele → onayla akışı                   |
 | `17-asama-plani.md`             | Aşama 0–8, görevler, bitti tanımı, onay kapıları                |
 | `18-kalite-ve-test.md`          | Test stratejisi ve kabul testleri                               |
-| `19-yayin-ve-erisim.md`         | Özel repo, Cloudflare Pages, Cloudflare Access, dal ve PR akışı |
+| `19-yayin-ve-erisim.md`         | Özel repo, dal ve PR akışı, barındırma durumu |
 | `20-backlog.md`                 | Sonraki sürüm fikirleri                                         |
 | `21-acik-kararlar.md`           | Açık kararlar (AK-xx) ve öneriler                               |
 | `CLAUDE.md`                     | Repo köküne konacak orkestratör talimatı                        |
@@ -46,16 +46,15 @@ ATC Talk, Kaan'ın gerçek ATC kayıtları (LiveATC arşivleri) ve kaza raporu t
 Bu adımlar hesap açma ve şartları kabul etme içerdiği için Kaan tarafından yapılır; ajanlar yapmaz.
 
 1. GitHub'da **özel (private)** repo oluştur. Ad önerisi: `atc-talk` (AK-01).
-2. Cloudflare hesabı aç (ücretsiz), Zero Trust'ı ücretsiz planla etkinleştir.
-3. Repoyu klonla ve bu seti şöyle yerleştir:
+2. Repoyu klonla ve bu seti şöyle yerleştir:
    ```
    atc-talk/
    ├── CLAUDE.md               ← bu setteki CLAUDE.md
    ├── .claude/agents/         ← agents/*.md
    └── docs/                   ← 00–21 numaralı dosyalar ve templates/
    ```
-4. Bilgisayarında `ffmpeg` ve Python 3.10+ olsun (kesme ve Whisper için). Kurulum komutlarını Claude Code Aşama 0'da söyler; kurulumu sen onaylarsın.
-5. Repo kökünde Claude Code'u başlat ve ilk mesaj olarak şunu yaz:
+3. Bilgisayarında `ffmpeg` ve Python 3.10+ olsun (kesme ve Whisper için). Kurulum komutlarını Claude Code Aşama 0'da söyler; kurulumu sen onaylarsın.
+4. Repo kökünde Claude Code'u başlat ve ilk mesaj olarak şunu yaz:
 
 ```
 docs/00-README.md ve CLAUDE.md'yi oku. Aşama 0'ı başlat: önce beni engelleyen açık kararları sor.

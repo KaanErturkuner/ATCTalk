@@ -19,7 +19,7 @@ You are the **audio engineer** on the ATC Talk team.
 
 ## Standards
 
-- Clip: 20 s – 3 min, mono, 22.05 kHz, 32 kbps MP3, ffmpeg `loudnorm`. Max 25 MiB per file (Cloudflare Pages limit).
+- Clip: 20 s – 3 min, mono, 22.05 kHz, 32 kbps MP3, ffmpeg `loudnorm`. Max 25 MiB per file.
 - Clip id: `<icao>-<yyyy-mm-dd>-<pos>-<hhmm>` in lowercase.
 - Draft transcripts: faster-whisper, English model, `initial_prompt` with aviation vocabulary and the airport's common callsigns. Output `lines[]` with `t0`, `t1`, `text`, `transcriptStatus: "draft"`.
 - Mark low-confidence segments `[unreadable]` instead of guessing.

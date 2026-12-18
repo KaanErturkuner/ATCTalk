@@ -7,7 +7,7 @@ Kısaltmalar: ORK orkestratör · ARŞ araştırmacı · SES ses mühendisi · Y
 
 | Aşama | Ad                                      | Ana çıktı                                                                     | Kaan'ın onayladığı                        |
 | ----- | --------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------- |
-| 0     | Kurulum ve erişim                       | İskelet, şemalar, CI, Cloudflare Pages + Access                               | Girişsiz tarayıcıda site ve MP3 açılmıyor |
+| 0     | Kurulum ve erişim                       | İskelet, şemalar, CI, yerel çalıştırma                                         | Kabuk, şemalar ve CI yeşil |
 | 1     | İçerik hattı + Clip Library             | Kesme/Whisper betikleri, oynatıcı, inceleme ekranı, havalimanı arşiv kontrolü | 10 kesit, en az 4 havalimanı              |
 | 2     | Frequency, Dictation, Catch the Details | 3 modül, normalleştirme                                                       | 10 kesitle tam tur                        |
 | 3     | Phraseology + yazılı Readback           | 60 kart, readback durdurma                                                    | Örnek kartlar, 10 readback                |
@@ -20,7 +20,7 @@ Kısaltmalar: ORK orkestratör · ARŞ araştırmacı · SES ses mühendisi · Y
 ## Aşama 0 — Kurulum ve erişim
 Durum: **onaylandı (2026-12-18)**.
 
-Önkoşul (Kaan): özel repo, Cloudflare hesabı, Pages'in GitHub uygulamasına repo erişimi.
+Önkoşul (Kaan): özel repo.
 Engelleyen kararlar: AK-01, AK-02, AK-03.
 
 | Id    | Görev                                                            | Sahip | Bitti tanımı                                                                                    |
@@ -31,7 +31,7 @@ Engelleyen kararlar: AK-01, AK-02, AK-03.
 | A0-04 | Zod şemaları + `validate-content.ts` + `content-report.ts`       | PLT   | Bozuk fixture ile test başarısız                                                                |
 | A0-05 | CI (`ci.yml`): lint, test, validate, build                       | PLT   | PR'da çalışıyor                                                                                 |
 | A0-06 | Uygulama kabuğu: gezinme, boş modül sayfaları, TR/EN             | FE    | Tüm rotalar açılıyor                                                                            |
-| A0-07 | Cloudflare Pages + Access kurulum talimatı | PLT | İPTAL (Kaan kararı, 2026-12-18) |
+| A0-07 | Barındırma kurulum talimatı | PLT | İPTAL (Kaan kararı, 2026-12-18) |
 | A0-08 | Erişim testi | TEST | İPTAL (Kaan kararı, 2026-12-18) |
 
 ## Aşama 1 — İçerik hattı + Clip Library

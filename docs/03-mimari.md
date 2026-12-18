@@ -14,8 +14,8 @@
 | Kesme                          | `ffmpeg`                                                                       |
 | İlerleme                       | IndexedDB (`idb` paketi), JSON dışa/içe aktarım                                |
 | Konuşma sesi (Mayday Files)    | Web Speech API `speechSynthesis`                                               |
-| Barındırma                     | Cloudflare Pages, özel GitHub reposundan otomatik yayın                        |
-| Erişim                         | Cloudflare Access, yalnızca Kaan'ın e-postası, tek kullanımlık kod             |
+| Barındırma                     | Yerel çalıştırma; yayın hedefi AK-12'de açık                                   |
+| Erişim                         | Yerel kullanım; erişim kararı AK-12'de açık                                    |
 
 Sunucu kodu, analitik, takip kodu, dış font yok. Tek dış istek: Whisper modelinin ilk indirmesi (AK-05).
 
@@ -54,7 +54,7 @@ atc-talk/
 ## 3. Ses biçimi
 
 - Kesit: 20 sn – 3 dk, mono, 22,05 kHz, 32 kbps MP3, `loudnorm` ile normalleştirilmiş. ≈ 0,24 MB/dk.
-- Cloudflare Pages dosya başına 25 MiB ve site başına 20.000 dosya sınırı; GitHub 100 MiB üstünü reddeder, repo 1 GB altında kalmalı. 1.000 kesit ≈ 500 MB'tan az.
+- GitHub 100 MiB üstünü reddeder, repo 1 GB altında kalmalı. 1.000 kesit ≈ 500 MB'tan az.
 - Ham dosyalar (`content-work/raw/`) asla commit edilmez.
 
 ## 4. Konuşma tanıma ve puanlama (`src/speech/`)
@@ -75,7 +75,7 @@ Whisper başarısız olursa (model indirilemedi, mikrofon izni yok) yazılı rea
 
 ## 6. Erişim
 
-Cloudflare Access, Pages projesinin tüm adreslerini korur (üretim + önizleme). Kurulum ve test `19-yayin-ve-erisim.md`'de. JavaScript ile şifre ekranı **yapılmaz**; koruma yalnızca Access'tir.
+Yayın ve erişim kararı AK-12'dedir (`19-yayin-ve-erisim.md`). JavaScript ile şifre ekranı **yapılmaz**; JavaScript ile sahte koruma sağlanmaz.
 
 ## 7. i18n
 

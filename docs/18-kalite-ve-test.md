@@ -15,7 +15,7 @@
 ## Elle kontrol (her aşama)
 
 - Telefon: iOS Safari, Android Chrome. Bilgisayar: Chrome, Safari.
-- Erişim: gizli pencerede site ve bir MP3 adresi Access'e yönleniyor.
+- Erişim: yayın kararı (AK-12) verilince yazılır.
 
 ## Aşama test raporu
 

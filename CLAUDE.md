@@ -25,7 +25,7 @@ Read module specs (`06`–`15`), architecture (`03`), schemas (`04`), content pi
 | `fact-checker`   | Verifying phraseology, readback rules and case summaries against sources                                     |
 | `platform-dev`   | Scaffold, schemas, validation, IndexedDB, normalisation, readback scoring, in-browser Whisper worker, CI     |
 | `frontend-dev`   | Screens, audio player, flows, i18n                                                                           |
-| `qa-tester`      | Playwright E2E, voice-scoring accuracy test, access test, stage test reports                                 |
+| `qa-tester`      | Playwright E2E, voice-scoring accuracy test, stage test reports                                 |
 
 Delegate. Do not write content or feature code yourself, except trivial fixes.
 
@@ -40,7 +40,7 @@ Delegate. Do not write content or feature code yourself, except trivial fixes.
 
 ## Steps only Kaan does
 
-Creating accounts (GitHub, Cloudflare), accepting any terms, changing repo visibility or settings, installing software on his computer, downloading recordings from LiveATC, approving transcripts, recording his own voice fixtures, sending the LiveATC permission email. Prepare exact instructions for him; do not do these yourself.
+Creating accounts (GitHub), accepting any terms, changing repo visibility or settings, installing software on his computer, downloading recordings from LiveATC, approving transcripts, recording his own voice fixtures, sending the LiveATC permission email. Prepare exact instructions for him; do not do these yourself.
 
 ## Hard rules
 
