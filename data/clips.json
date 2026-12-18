@@ -35,6 +35,10 @@
           {
             "type": "holdShort",
             "value": "35L"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -59,6 +63,10 @@
           {
             "type": "frequency",
             "value": "124.5"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -83,6 +91,10 @@
           {
             "type": "holdShort",
             "value": "35L"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -167,6 +179,14 @@
           {
             "type": "frequency",
             "value": "124.5"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -191,6 +211,10 @@
           {
             "type": "altitude",
             "value": "4000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -237,6 +261,10 @@
           {
             "type": "altitude",
             "value": "6000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -261,6 +289,10 @@
           {
             "type": "heading",
             "value": "two one zero"
+          },
+          {
+            "type": "clearance",
+            "value": "turn right"
           }
         ]
       },
@@ -339,6 +371,10 @@
           {
             "type": "holdShort",
             "value": "18L"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -363,6 +399,10 @@
           {
             "type": "frequency",
             "value": "118.3"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -387,6 +427,10 @@
           {
             "type": "holdShort",
             "value": "18L"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -471,6 +515,14 @@
           {
             "type": "frequency",
             "value": "119.7"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -495,6 +547,10 @@
           {
             "type": "altitude",
             "value": "5000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -549,6 +605,10 @@
           {
             "type": "holdShort",
             "value": "27"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -573,6 +633,10 @@
           {
             "type": "frequency",
             "value": "118.3"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -597,6 +661,10 @@
           {
             "type": "holdShort",
             "value": "27"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -681,6 +749,14 @@
           {
             "type": "frequency",
             "value": "118.3"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -705,6 +781,10 @@
           {
             "type": "altitude",
             "value": "5000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -751,6 +831,10 @@
           {
             "type": "altitude",
             "value": "3000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -775,6 +859,10 @@
           {
             "type": "heading",
             "value": "three zero zero"
+          },
+          {
+            "type": "clearance",
+            "value": "turn right"
           }
         ]
       },
@@ -853,6 +941,10 @@
           {
             "type": "holdShort",
             "value": "26R"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -877,6 +969,10 @@
           {
             "type": "frequency",
             "value": "121.9"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -901,6 +997,10 @@
           {
             "type": "holdShort",
             "value": "26R"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -985,6 +1085,14 @@
           {
             "type": "frequency",
             "value": "121.9"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -1009,6 +1117,10 @@
           {
             "type": "altitude",
             "value": "6000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -1063,6 +1175,10 @@
           {
             "type": "holdShort",
             "value": "18L"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -1087,6 +1203,10 @@
           {
             "type": "frequency",
             "value": "118.3"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -1111,6 +1231,10 @@
           {
             "type": "holdShort",
             "value": "18L"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -1195,6 +1319,14 @@
           {
             "type": "frequency",
             "value": "124.5"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -1219,6 +1351,10 @@
           {
             "type": "altitude",
             "value": "5000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -1265,6 +1401,10 @@
           {
             "type": "altitude",
             "value": "4000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -1289,6 +1429,10 @@
           {
             "type": "heading",
             "value": "two one zero"
+          },
+          {
+            "type": "clearance",
+            "value": "turn right"
           }
         ]
       },
@@ -1367,6 +1511,10 @@
           {
             "type": "holdShort",
             "value": "08R"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -1391,6 +1539,10 @@
           {
             "type": "frequency",
             "value": "124.5"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -1415,6 +1567,10 @@
           {
             "type": "holdShort",
             "value": "08R"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -1499,6 +1655,14 @@
           {
             "type": "frequency",
             "value": "124.5"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -1523,6 +1687,10 @@
           {
             "type": "altitude",
             "value": "3000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -1577,6 +1745,10 @@
           {
             "type": "holdShort",
             "value": "18L"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -1601,6 +1773,10 @@
           {
             "type": "frequency",
             "value": "124.5"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -1625,6 +1801,10 @@
           {
             "type": "holdShort",
             "value": "18L"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -1709,6 +1889,14 @@
           {
             "type": "frequency",
             "value": "121.9"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -1733,6 +1921,10 @@
           {
             "type": "altitude",
             "value": "5000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -1779,6 +1971,10 @@
           {
             "type": "altitude",
             "value": "5000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -1803,6 +1999,10 @@
           {
             "type": "heading",
             "value": "one eight zero"
+          },
+          {
+            "type": "clearance",
+            "value": "turn right"
           }
         ]
       },
@@ -1881,6 +2081,10 @@
           {
             "type": "holdShort",
             "value": "27"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -1905,6 +2109,10 @@
           {
             "type": "frequency",
             "value": "119.7"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -1929,6 +2137,10 @@
           {
             "type": "holdShort",
             "value": "27"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -2013,6 +2225,14 @@
           {
             "type": "frequency",
             "value": "121.9"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -2037,6 +2257,10 @@
           {
             "type": "altitude",
             "value": "4000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -2091,6 +2315,10 @@
           {
             "type": "holdShort",
             "value": "26R"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -2115,6 +2343,10 @@
           {
             "type": "frequency",
             "value": "124.5"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -2139,6 +2371,10 @@
           {
             "type": "holdShort",
             "value": "26R"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -2223,6 +2459,14 @@
           {
             "type": "frequency",
             "value": "121.9"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -2247,6 +2491,10 @@
           {
             "type": "altitude",
             "value": "4000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -2293,6 +2541,10 @@
           {
             "type": "altitude",
             "value": "6000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },
@@ -2317,6 +2569,10 @@
           {
             "type": "heading",
             "value": "two one zero"
+          },
+          {
+            "type": "clearance",
+            "value": "turn right"
           }
         ]
       },
@@ -2395,6 +2651,10 @@
           {
             "type": "holdShort",
             "value": "35L"
+          },
+          {
+            "type": "clearance",
+            "value": "taxi to runway"
           }
         ]
       },
@@ -2419,6 +2679,10 @@
           {
             "type": "frequency",
             "value": "118.3"
+          },
+          {
+            "type": "clearance",
+            "value": "contact tower"
           }
         ]
       },
@@ -2443,6 +2707,10 @@
           {
             "type": "holdShort",
             "value": "35L"
+          },
+          {
+            "type": "clearance",
+            "value": "hold position"
           }
         ]
       },
@@ -2527,6 +2795,14 @@
           {
             "type": "frequency",
             "value": "124.5"
+          },
+          {
+            "type": "clearance",
+            "value": "turn left"
+          },
+          {
+            "type": "clearance",
+            "value": "contact departure"
           }
         ]
       },
@@ -2551,6 +2827,10 @@
           {
             "type": "altitude",
             "value": "4000"
+          },
+          {
+            "type": "clearance",
+            "value": "climb and maintain"
           }
         ]
       },

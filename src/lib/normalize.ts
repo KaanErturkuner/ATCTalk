@@ -48,8 +48,9 @@ const LETTERS: Record<string, string> = {
 const SIDES: Record<string, string> = { left: 'l', right: 'r', center: 'c', centre: 'c' };
 const SYMBOLS: Record<string, string> = { point: '.', decimal: '.' };
 
-function isCode(t: string): boolean {
-  return t === '.' || t.length === 1 || (/\d/.test(t) && /^[a-z0-9.]+$/.test(t));
+/** Tek karakter, saf sayı veya nokta: konuşulmuş harf/rakam parçası. Yazılmış kod (N7495H, 121.9) birleşmez. */
+function isPiece(t: string): boolean {
+  return t === '.' || t.length === 1 || /^\d+$/.test(t);
 }
 
 /** Metni karşılaştırılabilir belirteçlere çevirir: sayılar, harfler ve kod parçaları birleşir. */
@@ -73,16 +74,23 @@ export function normalizeTokens(text: string): string[] {
     words.push(NUMBERS[w] ?? LETTERS[w] ?? SIDES[w] ?? SYMBOLS[w] ?? w);
   }
   const merged: string[] = [];
-  let prevCode = false;
+  let prevPiece = false;
   for (const t of words) {
     if (t === '|') {
-      prevCode = false;
+      prevPiece = false;
       continue;
     }
-    const code = isCode(t);
-    if (code && prevCode) merged[merged.length - 1] += t;
+    if (!isPiece(t)) {
+      merged.push(t);
+      prevPiece = false;
+      continue;
+    }
+    const last = merged.length - 1;
+    // Ondalıklı sayıdan sonra gelen harf (ör. "niner November") yeni bir kod başlatır.
+    const afterDecimal = prevPiece && merged[last]!.includes('.') && /^[a-z]$/.test(t);
+    if (prevPiece && !afterDecimal) merged[last] += t;
     else merged.push(t);
-    prevCode = code;
+    prevPiece = true;
   }
   return merged;
 }
