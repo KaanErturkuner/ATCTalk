@@ -31,8 +31,8 @@ Engelleyen kararlar: AK-01, AK-02, AK-03.
 | A0-04 | Zod şemaları + `validate-content.ts` + `content-report.ts`       | PLT   | Bozuk fixture ile test başarısız                                                                |
 | A0-05 | CI (`ci.yml`): lint, test, validate, build                       | PLT   | PR'da çalışıyor                                                                                 |
 | A0-06 | Uygulama kabuğu: gezinme, boş modül sayfaları, TR/EN             | FE    | Tüm rotalar açılıyor                                                                            |
-| A0-07 | Cloudflare Pages + Access kurulum talimatı (Kaan için adım adım) | PLT   | `19` §2 izlenebilir                                                                             |
-| A0-08 | Erişim testi                                                     | TEST  | Gizli pencerede `/` ve `/audio/test.mp3` Access giriş sayfasına gidiyor; giriş sonrası açılıyor |
+| A0-07 | Cloudflare Pages + Access kurulum talimatı | PLT | İPTAL (Kaan kararı, 2026-12-18) |
+| A0-08 | Erişim testi | TEST | İPTAL (Kaan kararı, 2026-12-18) |
 
 ## Aşama 1 — İçerik hattı + Clip Library
 

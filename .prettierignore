@@ -5,3 +5,6 @@ coverage
 playwright-report
 test-results
 package-lock.json
+docs/
+.claude/
+CLAUDE.md
