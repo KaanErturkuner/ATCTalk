@@ -16,3 +16,4 @@ Orkestratör bunları kendi başına karara bağlamaz; ilgili aşama başlamadan
 | AK-10 | Arayüz varsayılan dili                        | Türkçe                                                                                                                                                                 | 0     |
 | AK-11 | LiveATC izin maili | Kaan gönderdi; yanıt (2026-12-18): eğitim amaçlı kullanım serbest, satış yok. Otomatik indirme izni yok, arşivleri Kaan elle indirir (`05` §1) | — |
 | AK-12 | Barındırma ve erişim | Cloudflare Pages + Access kurulmayacak (Kaan kararı, 2026-12-18). `CLAUDE.md`'deki Cloudflare kuralı Kaan'ın isteğiyle kaldırıldı. Barındırma ve erişim hedefi henüz belirlenmedi. | 0 |
+| AK-13 | Sentetik telsiz konuşması (ElevenLabs, eğitim amaçlı) | `source: "synthetic"` kabul, ekranda "Sentetik, eğitim amaçlı" rozeti, önceden üretim (uygulama dış servis çağırmaz) → **Kaan onayladı (2026-12-18)** | 1 |
