@@ -1,0 +1,9 @@
+# Yerel çıktılar
+node_modules/
+dist/
+*.log
+playwright-report/
+test-results/
+
+# Ham kayıtlar asla commit edilmez
+content-work/raw/

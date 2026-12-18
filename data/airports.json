@@ -1,0 +1,50 @@
+[
+  {
+    "icao": "LTFM",
+    "name": "Istanbul Airport",
+    "region": "turkiye",
+    "phraseology": "icao",
+    "liveatcVerified": false,
+    "positions": []
+  },
+  {
+    "icao": "OMDB",
+    "name": "Dubai International",
+    "region": "middle-east",
+    "phraseology": "icao",
+    "liveatcVerified": false,
+    "positions": []
+  },
+  {
+    "icao": "RJTT",
+    "name": "Tokyo Haneda",
+    "region": "east-asia",
+    "phraseology": "icao",
+    "liveatcVerified": false,
+    "positions": []
+  },
+  {
+    "icao": "KATL",
+    "name": "Atlanta Hartsfield-Jackson",
+    "region": "north-america",
+    "phraseology": "faa",
+    "liveatcVerified": false,
+    "positions": []
+  },
+  {
+    "icao": "KORD",
+    "name": "Chicago O'Hare",
+    "region": "north-america",
+    "phraseology": "faa",
+    "liveatcVerified": false,
+    "positions": []
+  },
+  {
+    "icao": "KDEN",
+    "name": "Denver International",
+    "region": "north-america",
+    "phraseology": "faa",
+    "liveatcVerified": false,
+    "positions": []
+  }
+]

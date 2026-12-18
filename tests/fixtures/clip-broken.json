@@ -1,0 +1,19 @@
+{
+  "id": "rjtt-bozuk-kesit",
+  "airport": "RJTT",
+  "position": "TWR",
+  "phase": "takeoff",
+  "recordedAt": "2026-12-20T08:15:00Z",
+  "source": "Başka Kaynak",
+  "audio": "audio/RJTT/rjtt-bozuk-kesit.mp3",
+  "durationSec": 74,
+  "difficulty": 2,
+  "transcriptStatus": "approved",
+  "status": "approved",
+  "lines": [
+    { "id": "l1", "t0": 9.0, "t1": 3.0, "speaker": "ATC", "text": "Ters zaman aralığı" },
+    { "id": "l2", "t0": 60.0, "t1": 90.0, "speaker": "PILOT", "text": "Süre dışı" }
+  ],
+  "questions": [],
+  "tags": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "rjtt-2026-12-20-twr-0815",
+  "airport": "RJTT",
+  "position": "TWR",
+  "phase": "takeoff",
+  "recordedAt": "2026-12-20T08:15:00Z",
+  "source": "LiveATC.net",
+  "audio": "audio/RJTT/rjtt-2026-12-20-twr-0815.mp3",
+  "durationSec": 74,
+  "difficulty": 2,
+  "transcriptStatus": "approved",
+  "status": "approved",
+  "lines": [
+    {
+      "id": "l1",
+      "t0": 3.2,
+      "t1": 8.9,
+      "speaker": "ATC",
+      "text": "Japan Air one two three, runway three four right, cleared for takeoff",
+      "readbackItems": [
+        { "type": "callsign", "value": "JAL123" },
+        { "type": "runway", "value": "34R" },
+        { "type": "clearance", "value": "cleared for takeoff" }
+      ],
+      "details": [{ "type": "wind", "value": "330/08" }]
+    },
+    {
+      "id": "l2",
+      "t0": 9.8,
+      "t1": 13.1,
+      "speaker": "PILOT",
+      "text": "Cleared for takeoff runway three four right, Japan Air one two three"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "short",
+      "q": { "tr": "Hangi piste kalkış izni verildi?", "en": "Which runway?" },
+      "answer": "34R"
+    }
+  ],
+  "notes": { "tr": "Test verisi.", "en": "Test data." },
+  "tags": ["takeoff"]
+}

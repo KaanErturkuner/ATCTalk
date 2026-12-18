@@ -1,0 +1,18 @@
+{
+  "app.title": "ATC Talk",
+  "common.comingSoon": "This module is not ready yet.",
+  "common.language": "Language",
+  "home.title": "Home",
+  "home.text": "Radio listening, readback and phraseology practice. Open modules from the top menu.",
+  "nav.home": "Home",
+  "nav.clips": "Clip library",
+  "nav.frequency": "Listen and understand",
+  "nav.dictation": "Dictation",
+  "nav.catch-the-details": "Catch the details",
+  "nav.readback": "Readback",
+  "nav.phraseology": "Phraseology",
+  "nav.full-flight": "Full flight",
+  "nav.mayday-files": "Mayday files",
+  "nav.accent-sets": "Accent sets",
+  "nav.logbook": "Logbook"
+}

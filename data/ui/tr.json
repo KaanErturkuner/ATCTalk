@@ -1,0 +1,18 @@
+{
+  "app.title": "ATC Talk",
+  "common.comingSoon": "Bu modül henüz hazır değil.",
+  "common.language": "Dil",
+  "home.title": "Ana sayfa",
+  "home.text": "Telsiz dinleme, readback ve frazeoloji pratiği. Modüller üst menüden açılır.",
+  "nav.home": "Ana sayfa",
+  "nav.clips": "Kesit kütüphanesi",
+  "nav.frequency": "Dinle ve anla",
+  "nav.dictation": "Yazıya dökme",
+  "nav.catch-the-details": "Detayı yakala",
+  "nav.readback": "Readback",
+  "nav.phraseology": "Frazeoloji",
+  "nav.full-flight": "Tam uçuş",
+  "nav.mayday-files": "Mayday dosyaları",
+  "nav.accent-sets": "Aksan setleri",
+  "nav.logbook": "Pano"
+}
