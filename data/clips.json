@@ -10,8 +10,8 @@
     "audio": "audio/KATL/katl-syn-gnd-01.mp3",
     "durationSec": 40.31,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -99,7 +99,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "katl-syn-twr-02",
@@ -112,8 +115,8 @@
     "audio": "audio/KATL/katl-syn-twr-02.mp3",
     "durationSec": 38.01,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -207,7 +210,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "katl-syn-dep-03",
@@ -220,8 +226,8 @@
     "audio": "audio/KATL/katl-syn-dep-03.mp3",
     "durationSec": 32.6,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -301,7 +307,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "katl-syn-gnd-04",
@@ -314,8 +323,8 @@
     "audio": "audio/KATL/katl-syn-gnd-04.mp3",
     "durationSec": 41.49,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -403,7 +412,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "katl-syn-twr-05",
@@ -416,8 +428,8 @@
     "audio": "audio/KATL/katl-syn-twr-05.mp3",
     "durationSec": 37.07,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -511,7 +523,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kord-syn-gnd-01",
@@ -524,8 +539,8 @@
     "audio": "audio/KORD/kord-syn-gnd-01.mp3",
     "durationSec": 35.11,
     "difficulty": 1,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -613,7 +628,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kord-syn-twr-02",
@@ -626,8 +644,8 @@
     "audio": "audio/KORD/kord-syn-twr-02.mp3",
     "durationSec": 42.92,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -721,7 +739,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kord-syn-dep-03",
@@ -734,8 +755,8 @@
     "audio": "audio/KORD/kord-syn-dep-03.mp3",
     "durationSec": 33.99,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -815,7 +836,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kord-syn-gnd-04",
@@ -828,8 +852,8 @@
     "audio": "audio/KORD/kord-syn-gnd-04.mp3",
     "durationSec": 40.31,
     "difficulty": 1,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -917,7 +941,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kord-syn-twr-05",
@@ -930,8 +957,8 @@
     "audio": "audio/KORD/kord-syn-twr-05.mp3",
     "durationSec": 43.08,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1025,7 +1052,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kden-syn-gnd-01",
@@ -1038,8 +1068,8 @@
     "audio": "audio/KDEN/kden-syn-gnd-01.mp3",
     "durationSec": 37.31,
     "difficulty": 1,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1127,7 +1157,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kden-syn-twr-02",
@@ -1140,8 +1173,8 @@
     "audio": "audio/KDEN/kden-syn-twr-02.mp3",
     "durationSec": 41.49,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1235,7 +1268,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kden-syn-dep-03",
@@ -1248,8 +1284,8 @@
     "audio": "audio/KDEN/kden-syn-dep-03.mp3",
     "durationSec": 34.64,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1329,7 +1365,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kden-syn-gnd-04",
@@ -1342,8 +1381,8 @@
     "audio": "audio/KDEN/kden-syn-gnd-04.mp3",
     "durationSec": 38.38,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1431,7 +1470,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kden-syn-twr-05",
@@ -1444,8 +1486,8 @@
     "audio": "audio/KDEN/kden-syn-twr-05.mp3",
     "durationSec": 38.77,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1539,7 +1581,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kdfw-syn-gnd-01",
@@ -1552,8 +1597,8 @@
     "audio": "audio/KDFW/kdfw-syn-gnd-01.mp3",
     "durationSec": 41.77,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1641,7 +1686,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kdfw-syn-twr-02",
@@ -1654,8 +1702,8 @@
     "audio": "audio/KDFW/kdfw-syn-twr-02.mp3",
     "durationSec": 39.97,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1749,7 +1797,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kdfw-syn-dep-03",
@@ -1762,8 +1813,8 @@
     "audio": "audio/KDFW/kdfw-syn-dep-03.mp3",
     "durationSec": 32.37,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1843,7 +1894,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kdfw-syn-gnd-04",
@@ -1856,8 +1910,8 @@
     "audio": "audio/KDFW/kdfw-syn-gnd-04.mp3",
     "durationSec": 36.91,
     "difficulty": 1,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -1945,7 +1999,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kdfw-syn-twr-05",
@@ -1958,8 +2015,8 @@
     "audio": "audio/KDFW/kdfw-syn-twr-05.mp3",
     "durationSec": 40.47,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -2053,7 +2110,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kjfk-syn-gnd-01",
@@ -2066,8 +2126,8 @@
     "audio": "audio/KJFK/kjfk-syn-gnd-01.mp3",
     "durationSec": 38.72,
     "difficulty": 1,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -2155,7 +2215,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kjfk-syn-twr-02",
@@ -2168,8 +2231,8 @@
     "audio": "audio/KJFK/kjfk-syn-twr-02.mp3",
     "durationSec": 43.24,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -2263,7 +2326,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kjfk-syn-dep-03",
@@ -2276,8 +2342,8 @@
     "audio": "audio/KJFK/kjfk-syn-dep-03.mp3",
     "durationSec": 31.87,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -2357,7 +2423,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kjfk-syn-gnd-04",
@@ -2370,8 +2439,8 @@
     "audio": "audio/KJFK/kjfk-syn-gnd-04.mp3",
     "durationSec": 38.38,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -2459,7 +2528,10 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   },
   {
     "id": "kjfk-syn-twr-05",
@@ -2472,8 +2544,8 @@
     "audio": "audio/KJFK/kjfk-syn-twr-05.mp3",
     "durationSec": 43.55,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -2567,6 +2639,9 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     },
-    "tags": ["synthetic", "phraseology-faa"]
+    "tags": [
+      "synthetic",
+      "phraseology-faa"
+    ]
   }
 ]
