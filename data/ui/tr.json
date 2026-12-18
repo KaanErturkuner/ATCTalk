@@ -29,5 +29,18 @@
   "library.download": "Değişiklik dosyasını indir",
   "library.unapproved": "Bu transkript henüz onaylanmadı; Frequency ve Readback'te kullanılmaz.",
   "library.close": "Listeye dön",
-  "library.synthetic": "Sentetik, eğitim amaçlı üretilmiş ses. Gerçek kayıt değildir."
+  "library.synthetic": "Sentetik, eğitim amaçlı üretilmiş ses. Gerçek kayıt değildir.",
+  "practice.empty": "Henüz onaylı transkriptli kesit yok. Kesit kütüphanesinde transkript onaylanınca burada kullanılır.",
+  "practice.listen": "Satırı dinle",
+  "practice.input": "Yanıtın",
+  "practice.check": "Kontrol et",
+  "practice.next": "Sonraki",
+  "practice.score": "Puan",
+  "practice.pass": "Geçti",
+  "practice.expected": "Beklenen metin",
+  "practice.accuracy": "Doğruluk",
+  "practice.missing": "Eksik",
+  "practice.wrong": "Yanlış",
+  "practice.extra": "Fazla",
+  "readback.prompt": "Pilot olarak readback yaz. Zorunlu öğeler: çağrı adı, pist, izin ve diğerleri."
 }

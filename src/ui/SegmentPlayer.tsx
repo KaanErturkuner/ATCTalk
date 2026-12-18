@@ -1,0 +1,43 @@
+import { useRef, useState } from 'react';
+
+/** Yalnızca bir satırın aralığını (t0–t1) çalar, sonra durur. */
+export function SegmentPlayer({
+  src,
+  t0,
+  t1,
+  label,
+}: {
+  src: string;
+  t0: number;
+  t1: number;
+  label: string;
+}) {
+  const audio = useRef<HTMLAudioElement>(null);
+  const [playing, setPlaying] = useState(false);
+  return (
+    <>
+      <audio
+        ref={audio}
+        src={src}
+        preload="metadata"
+        onPlay={() => setPlaying(true)}
+        onPause={() => setPlaying(false)}
+        onTimeUpdate={() => {
+          const el = audio.current;
+          if (el && el.currentTime >= t1) el.pause();
+        }}
+      />
+      <button
+        type="button"
+        onClick={() => {
+          const el = audio.current;
+          if (!el) return;
+          el.currentTime = t0;
+          void el.play();
+        }}
+      >
+        {playing ? '…' : label}
+      </button>
+    </>
+  );
+}

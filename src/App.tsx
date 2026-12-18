@@ -4,6 +4,8 @@ import { Layout } from './ui/Layout';
 import { ModulePage } from './ui/ModulePage';
 import { HomePage } from './features/home/HomePage';
 import { LibraryPage } from './features/library/LibraryPage';
+import { ReadbackPage } from './features/readback/ReadbackPage';
+import { DictationPage } from './features/dictation/DictationPage';
 
 export function App() {
   return (
@@ -15,15 +17,20 @@ export function App() {
 
 function Shell() {
   const route = useRoute();
-  return (
-    <Layout active={route}>
-      {route === 'home' ? (
-        <HomePage />
-      ) : route === 'library' ? (
-        <LibraryPage />
-      ) : (
-        <ModulePage route={route} />
-      )}
-    </Layout>
-  );
+  return <Layout active={route}>{renderRoute(route)}</Layout>;
+}
+
+function renderRoute(route: ReturnType<typeof useRoute>) {
+  switch (route) {
+    case 'home':
+      return <HomePage />;
+    case 'library':
+      return <LibraryPage />;
+    case 'readback':
+      return <ReadbackPage />;
+    case 'dictation':
+      return <DictationPage />;
+    default:
+      return <ModulePage route={route} />;
+  }
 }

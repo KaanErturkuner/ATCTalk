@@ -29,5 +29,18 @@
   "library.download": "Download change file",
   "library.unapproved": "This transcript is not approved yet; it is not used in Frequency or Readback.",
   "library.close": "Back to list",
-  "library.synthetic": "Synthetic audio made for training. Not a real recording."
+  "library.synthetic": "Synthetic audio made for training. Not a real recording.",
+  "practice.empty": "No clips with an approved transcript yet. They are used here once transcripts are approved in the clip library.",
+  "practice.listen": "Listen to the line",
+  "practice.input": "Your answer",
+  "practice.check": "Check",
+  "practice.next": "Next",
+  "practice.score": "Score",
+  "practice.pass": "Passed",
+  "practice.expected": "Expected text",
+  "practice.accuracy": "Accuracy",
+  "practice.missing": "Missing",
+  "practice.wrong": "Wrong",
+  "practice.extra": "Extra",
+  "readback.prompt": "Write the readback as the pilot. Required items: callsign, runway, clearance and the rest."
 }

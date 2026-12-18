@@ -1,0 +1,82 @@
+import { useState } from 'react';
+import { readbackPool } from '../../lib/content';
+import { useI18n } from '../../lib/i18n';
+import { SegmentPlayer } from '../../ui/SegmentPlayer';
+import { scoreReadback } from './score';
+
+export function ReadbackPage() {
+  const { t } = useI18n();
+  const [index, setIndex] = useState(() =>
+    Math.floor(Math.random() * Math.max(1, readbackPool.length)),
+  );
+  const [typed, setTyped] = useState('');
+  const [result, setResult] = useState<ReturnType<typeof scoreReadback> | null>(null);
+
+  if (readbackPool.length === 0) {
+    return (
+      <section>
+        <h1>{t('nav.readback')}</h1>
+        <p>{t('practice.empty')}</p>
+      </section>
+    );
+  }
+
+  const current = readbackPool[index % readbackPool.length]!;
+  const { clip, line } = current;
+
+  return (
+    <section>
+      <h1>{t('nav.readback')}</h1>
+      <p>{t('readback.prompt')}</p>
+      <SegmentPlayer
+        src={`/${clip.audio}`}
+        t0={line.t0}
+        t1={line.t1}
+        label={t('practice.listen')}
+      />
+      <textarea
+        aria-label={t('practice.input')}
+        value={typed}
+        onChange={(e) => setTyped(e.target.value)}
+        rows={3}
+        style={{ display: 'block', width: '100%', marginTop: '0.5rem' }}
+      />
+      <div style={{ display: 'flex', gap: '0.5rem', marginTop: '0.5rem' }}>
+        <button
+          type="button"
+          onClick={() => setResult(scoreReadback(line.readbackItems ?? [], typed))}
+        >
+          {t('practice.check')}
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            setIndex(Math.floor(Math.random() * readbackPool.length));
+            setTyped('');
+            setResult(null);
+          }}
+        >
+          {t('practice.next')}
+        </button>
+      </div>
+      {result && (
+        <div>
+          <p>
+            {t('practice.score')}: {result.correct}/{result.total}{' '}
+            {result.passed ? `· ${t('practice.pass')}` : ''}
+          </p>
+          <ul>
+            {result.results.map((r) => (
+              <li key={`${r.type}-${r.value}`}>
+                {r.ok ? '✓' : '✗'} {r.type}: {r.value}
+              </li>
+            ))}
+          </ul>
+          <p>
+            {t('practice.expected')}: {line.text}
+          </p>
+        </div>
+      )}
+    </section>
+  );
+}
