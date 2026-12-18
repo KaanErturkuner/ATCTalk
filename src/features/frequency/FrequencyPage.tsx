@@ -1,15 +1,25 @@
 import { useState } from 'react';
 import { audioUrl } from '../../lib/audioUrl';
+import type { Clip } from '../../schemas/clip';
 import { frequencyClips } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreAnswer } from './score';
 
-const pick = () => Math.floor(Math.random() * Math.max(1, frequencyClips.length));
+type Question = Clip['questions'][number];
+
+/** Yeni tur: rastgele kesit, kesitin soru havuzundan karışık 3–4 soru. */
+function newRound(): { index: number; qs: Question[] } {
+  const index = Math.floor(Math.random() * Math.max(1, frequencyClips.length));
+  const pool = frequencyClips[index]?.questions ?? [];
+  const k = Math.min(pool.length, 3 + Math.floor(Math.random() * 2));
+  const shuffled = [...pool].sort(() => Math.random() - 0.5);
+  return { index, qs: shuffled.slice(0, k) };
+}
 
 export function FrequencyPage() {
   const { t, lang } = useI18n();
-  const [index, setIndex] = useState(pick);
+  const [round, setRound] = useState(newRound);
   const [answers, setAnswers] = useState<string[]>([]);
   const [checked, setChecked] = useState(false);
 
@@ -22,11 +32,12 @@ export function FrequencyPage() {
     );
   }
 
-  const clip = frequencyClips[index % frequencyClips.length]!;
-  const results = clip.questions.map((q, i) => scoreAnswer(q.answer, answers[i] ?? ''));
+  const clip = frequencyClips[round.index]!;
+  const qs = round.qs;
+  const results = qs.map((q, i) => scoreAnswer(q.answer, answers[i] ?? ''));
 
   const next = () => {
-    setIndex(pick());
+    setRound(newRound());
     setAnswers([]);
     setChecked(false);
   };
@@ -35,15 +46,17 @@ export function FrequencyPage() {
     <section>
       <h1>{t('nav.frequency')}</h1>
       <p>{t('frequency.hint')}</p>
-      <SegmentPlayer
-        src={audioUrl(clip.audio)}
-        t0={0}
-        t1={clip.durationSec}
-        label={t('practice.listen')}
-      />
+      {!checked && (
+        <SegmentPlayer
+          src={audioUrl(clip.audio)}
+          t0={0}
+          t1={clip.durationSec}
+          label={t('practice.listen')}
+        />
+      )}
       <h2>{t('frequency.questions')}</h2>
       <ol>
-        {clip.questions.map((q, i) => (
+        {qs.map((q, i) => (
           <li key={q.id} style={{ marginBottom: '0.5rem' }}>
             <label style={{ display: 'block' }}>
               {q.q[lang]}
