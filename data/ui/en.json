@@ -48,5 +48,12 @@
   "frequency.expected": "Correct answer",
   "frequency.yours": "Your answer",
   "frequency.transcript": "Transcript (shown after answering)",
-  "frequency.hint": "Answer the questions first; the transcript appears after you answer."
+  "frequency.hint": "Answer the questions first; the transcript appears after you answer.",
+  "details.hint": "The clip plays once. Then you have 15 seconds per question.",
+  "details.start": "Go to questions",
+  "details.question": "Question",
+  "details.timeLeft": "Time left",
+  "details.submit": "Submit",
+  "details.result": "Result",
+  "details.playLine": "Play the relevant line"
 }

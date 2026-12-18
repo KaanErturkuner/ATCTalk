@@ -48,5 +48,12 @@
   "frequency.expected": "Doğru cevap",
   "frequency.yours": "Senin cevabın",
   "frequency.transcript": "Transkript (cevaplardan sonra açılır)",
-  "frequency.hint": "Önce sorulara cevap ver; transkript cevaplardan sonra görünür."
+  "frequency.hint": "Önce sorulara cevap ver; transkript cevaplardan sonra görünür.",
+  "details.hint": "Kesit bir kez çalar. Ardından her soru için 15 saniyen var.",
+  "details.start": "Sorulara geç",
+  "details.question": "Soru",
+  "details.timeLeft": "Kalan süre",
+  "details.submit": "Gönder",
+  "details.result": "Sonuç",
+  "details.playLine": "İlgili satırı çal"
 }

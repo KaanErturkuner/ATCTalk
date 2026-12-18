@@ -7,6 +7,7 @@ import { LibraryPage } from './features/library/LibraryPage';
 import { ReadbackPage } from './features/readback/ReadbackPage';
 import { DictationPage } from './features/dictation/DictationPage';
 import { FrequencyPage } from './features/frequency/FrequencyPage';
+import { DetailsPage } from './features/details/DetailsPage';
 
 export function App() {
   return (
@@ -33,6 +34,8 @@ function renderRoute(route: ReturnType<typeof useRoute>) {
       return <DictationPage />;
     case 'frequency':
       return <FrequencyPage />;
+    case 'catch-the-details':
+      return <DetailsPage />;
     default:
       return <ModulePage route={route} />;
   }
