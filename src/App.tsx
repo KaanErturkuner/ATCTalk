@@ -9,6 +9,7 @@ import { DictationPage } from './features/dictation/DictationPage';
 import { FrequencyPage } from './features/frequency/FrequencyPage';
 import { DetailsPage } from './features/details/DetailsPage';
 import { PhraseologyPage } from './features/phraseology/PhraseologyPage';
+import { FlightPlanPage } from './features/flightplan/FlightPlanPage';
 import { FullFlightPage } from './features/fullflight/FullFlightPage';
 import { AccentSetsPage } from './features/accent/AccentSetsPage';
 import { LogbookPage } from './features/logbook/LogbookPage';
@@ -45,6 +46,8 @@ function renderRoute(route: ReturnType<typeof useRoute>) {
       return <PhraseologyPage />;
     case 'full-flight':
       return <FullFlightPage />;
+    case 'flight-plan':
+      return <FlightPlanPage />;
     case 'accent-sets':
       return <AccentSetsPage />;
     case 'logbook':

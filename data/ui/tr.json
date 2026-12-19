@@ -157,5 +157,15 @@
   "review.title": "Bugünün tekrarı",
   "review.reveal": "Cevabı göster",
   "review.known": "Bildim",
-  "review.unknown": "Bilmedim"
+  "review.unknown": "Bilmedim",
+  "nav.flight-plan": "Uçuş planı",
+  "plan.title": "Uçuş planı",
+  "plan.from": "Kalkış",
+  "plan.to": "Varış",
+  "plan.start": "Başlat",
+  "plan.stop": "Durdur",
+  "plan.next": "Sonraki kesit",
+  "plan.synthetic": "Sentetik, eğitim amaçlı",
+  "plan.none": "Bu seçim için plan yok",
+  "plan.skipped": "Onaylanmamış kesitler atlanır"
 }

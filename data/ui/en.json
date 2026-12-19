@@ -157,5 +157,15 @@
   "review.title": "Today's review",
   "review.reveal": "Show answer",
   "review.known": "Got it",
-  "review.unknown": "Missed it"
+  "review.unknown": "Missed it",
+  "nav.flight-plan": "Flight plan",
+  "plan.title": "Flight plan",
+  "plan.from": "From",
+  "plan.to": "To",
+  "plan.start": "Start",
+  "plan.stop": "Stop",
+  "plan.next": "Next clip",
+  "plan.synthetic": "Synthetic, for training",
+  "plan.none": "No plan for this selection",
+  "plan.skipped": "Unapproved clips are skipped"
 }

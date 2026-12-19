@@ -9,6 +9,7 @@ export const ROUTES = [
   'readback',
   'phraseology',
   'full-flight',
+  'flight-plan',
   'mayday-files',
   'accent-sets',
   'logbook',
