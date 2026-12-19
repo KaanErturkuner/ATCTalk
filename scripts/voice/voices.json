@@ -1,62 +1,22 @@
 {
   "north-america": {
-    "ATC": [
-      "XrExE9yKIg1WjnnlVkGX",
-      "cjVigY5qzO86Huf0OWal",
-      "hpp4J3VqNfWAUOO0d1Us"
-    ],
-    "PILOT": [
-      "bIHbv24MWmeRgasZH58o",
-      "cgSgspJ2msm6clMCkdW9",
-      "CwhRBWXzGAHq8TQ4Fs17"
-    ]
+    "ATC": ["XrExE9yKIg1WjnnlVkGX", "cjVigY5qzO86Huf0OWal", "hpp4J3VqNfWAUOO0d1Us"],
+    "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
   },
   "east-asia": {
-    "ATC": [
-      "XrExE9yKIg1WjnnlVkGX",
-      "cjVigY5qzO86Huf0OWal",
-      "hpp4J3VqNfWAUOO0d1Us"
-    ],
-    "PILOT": [
-      "bIHbv24MWmeRgasZH58o",
-      "cgSgspJ2msm6clMCkdW9",
-      "CwhRBWXzGAHq8TQ4Fs17"
-    ]
+    "ATC": ["XrExE9yKIg1WjnnlVkGX", "cjVigY5qzO86Huf0OWal", "hpp4J3VqNfWAUOO0d1Us"],
+    "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
   },
   "middle-east": {
-    "ATC": [
-      "XrExE9yKIg1WjnnlVkGX",
-      "cjVigY5qzO86Huf0OWal",
-      "hpp4J3VqNfWAUOO0d1Us"
-    ],
-    "PILOT": [
-      "bIHbv24MWmeRgasZH58o",
-      "cgSgspJ2msm6clMCkdW9",
-      "CwhRBWXzGAHq8TQ4Fs17"
-    ]
+    "ATC": ["XrExE9yKIg1WjnnlVkGX", "cjVigY5qzO86Huf0OWal", "hpp4J3VqNfWAUOO0d1Us"],
+    "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
   },
   "turkiye": {
-    "ATC": [
-      "XrExE9yKIg1WjnnlVkGX",
-      "cjVigY5qzO86Huf0OWal",
-      "hpp4J3VqNfWAUOO0d1Us"
-    ],
-    "PILOT": [
-      "bIHbv24MWmeRgasZH58o",
-      "cgSgspJ2msm6clMCkdW9",
-      "CwhRBWXzGAHq8TQ4Fs17"
-    ]
+    "ATC": ["XrExE9yKIg1WjnnlVkGX", "cjVigY5qzO86Huf0OWal", "hpp4J3VqNfWAUOO0d1Us"],
+    "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
   },
   "other": {
-    "ATC": [
-      "XrExE9yKIg1WjnnlVkGX",
-      "cjVigY5qzO86Huf0OWal",
-      "hpp4J3VqNfWAUOO0d1Us"
-    ],
-    "PILOT": [
-      "bIHbv24MWmeRgasZH58o",
-      "cgSgspJ2msm6clMCkdW9",
-      "CwhRBWXzGAHq8TQ4Fs17"
-    ]
+    "ATC": ["XrExE9yKIg1WjnnlVkGX", "cjVigY5qzO86Huf0OWal", "hpp4J3VqNfWAUOO0d1Us"],
+    "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
   }
 }
