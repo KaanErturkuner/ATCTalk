@@ -18,6 +18,6 @@ test('Tam uçuş: rastgele uçuş başlar ve adım sayısı görünür', async (
 test('Sesli readback: mod düğmesi ve model seçimi görünür', async ({ page }) => {
   await page.goto('/#/readback');
   await page.getByRole('button', { name: 'Sesli moda geç' }).click();
-  await expect(page.getByRole('combobox')).toBeVisible();
+  await expect(page.getByRole('combobox', { name: /Model/ })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Kayda başla' })).toBeVisible();
 });

@@ -1,26 +1,35 @@
 import { useState } from 'react';
 import { audioUrl } from '../../lib/audioUrl';
 import type { Clip } from '../../schemas/clip';
-import { frequencyClips } from '../../lib/content';
+import { frequencyClips as allFrequency } from '../../lib/content';
+import { useLevel, useLevelPool } from '../../lib/level';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
+import { RadioFeed } from '../../ui/RadioFeed';
 import { scoreAnswer } from './score';
 import { logAttempt } from '../../lib/attempts';
 
 type Question = Clip['questions'][number];
 
 /** Yeni tur: rastgele kesit, kesitin soru havuzundan karışık 3–4 soru. */
-function newRound(): { index: number; qs: Question[] } {
-  const index = Math.floor(Math.random() * Math.max(1, frequencyClips.length));
-  const pool = frequencyClips[index]?.questions ?? [];
-  const k = Math.min(pool.length, 3 + Math.floor(Math.random() * 2));
-  const shuffled = [...pool].sort(() => Math.random() - 0.5);
+function newRound(list: Clip[]): { index: number; qs: Question[] } {
+  const index = Math.floor(Math.random() * Math.max(1, list.length));
+  const questions = list[index]?.questions ?? [];
+  const k = Math.min(questions.length, 3 + Math.floor(Math.random() * 2));
+  const shuffled = [...questions].sort(() => Math.random() - 0.5);
   return { index, qs: shuffled.slice(0, k) };
 }
 
+/** Zorluk değişince tur baştan kurulur (key ile yeniden bağlanır). */
 export function FrequencyPage() {
+  const level = useLevel();
+  return <FrequencyRound key={level} />;
+}
+
+function FrequencyRound() {
   const { t, lang } = useI18n();
-  const [round, setRound] = useState(newRound);
+  const frequencyClips = useLevelPool(allFrequency, (c) => c.difficulty);
+  const [round, setRound] = useState(() => newRound(frequencyClips));
   const [answers, setAnswers] = useState<string[]>([]);
   const [checked, setChecked] = useState(false);
   const [prev, setPrev] = useState<{ round: typeof round; answers: string[]; checked: boolean }[]>(
@@ -50,7 +59,7 @@ export function FrequencyPage() {
 
   const next = () => {
     setPrev([...prev, { round, answers, checked }]);
-    setRound(newRound());
+    setRound(newRound(frequencyClips));
     setAnswers([]);
     setChecked(false);
   };
@@ -125,19 +134,19 @@ export function FrequencyPage() {
       {checked && (
         <section>
           <h2>{t('frequency.transcript')}</h2>
-          <ul style={{ listStyle: 'none', padding: 0 }}>
-            {clip.lines.map((line) => (
-              <li key={line.id} style={{ marginBottom: '0.5rem' }}>
-                <SegmentPlayer
-                  src={audioUrl(clip.audio)}
-                  t0={line.t0}
-                  t1={line.t1}
-                  label={t('practice.listen')}
-                />{' '}
-                <strong>{line.speaker}:</strong> {line.text}
-              </li>
-            ))}
-          </ul>
+          <RadioFeed
+            lines={clip.lines}
+            atcLabel={t('radio.atc')}
+            pilotLabel={t('radio.pilot')}
+            action={(line) => (
+              <SegmentPlayer
+                src={audioUrl(clip.audio)}
+                t0={line.t0}
+                t1={line.t1}
+                label={t('practice.listen')}
+              />
+            )}
+          />
           {clip.notes && <p>{clip.notes[lang]}</p>}
         </section>
       )}

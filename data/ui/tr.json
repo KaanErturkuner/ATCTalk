@@ -145,5 +145,11 @@
   "fullflight.history": "Geçmiş uçuşlar",
   "fullflight.noHistory": "Henüz uçuş yok.",
   "fullflight.replay": "Tekrar et",
-  "fullflight.expectedPilot": "Beklenen pilot cevabı"
+  "fullflight.expectedPilot": "Beklenen pilot cevabı",
+  "level.label": "Zorluk",
+  "level.all": "Hepsi",
+  "level.easy": "Kolay",
+  "level.hard": "Zor",
+  "radio.atc": "Kule",
+  "radio.pilot": "Pilot"
 }

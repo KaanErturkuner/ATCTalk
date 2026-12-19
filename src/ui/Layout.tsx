@@ -1,9 +1,11 @@
 import type { ReactNode } from 'react';
 import { ROUTES, type RouteId } from '../lib/router';
 import { useI18n } from '../lib/i18n';
+import { setLevel, useLevel, type Level } from '../lib/level';
 
 export function Layout({ active, children }: { active: RouteId; children: ReactNode }) {
   const { t, lang, setLang } = useI18n();
+  const level = useLevel();
   return (
     <>
       <header>
@@ -24,6 +26,15 @@ export function Layout({ active, children }: { active: RouteId; children: ReactN
             ))}
           </ul>
         </nav>
+        <select
+          aria-label={t('level.label')}
+          value={level}
+          onChange={(e) => setLevel(e.target.value as Level)}
+        >
+          <option value="all">{t('level.all')}</option>
+          <option value="easy">{t('level.easy')}</option>
+          <option value="hard">{t('level.hard')}</option>
+        </select>
         <button
           type="button"
           aria-label={t('common.language')}

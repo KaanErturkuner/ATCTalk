@@ -1,6 +1,7 @@
 import { audioUrl } from '../../lib/audioUrl';
 import { useState } from 'react';
-import { readbackPool } from '../../lib/content';
+import { readbackPool as allReadback } from '../../lib/content';
+import { useLevelPool } from '../../lib/level';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreReadback } from './score';
@@ -26,6 +27,7 @@ export function ReadbackPage() {
 
 function TypedReadback({ onVoice }: { onVoice: () => void }) {
   const { t } = useI18n();
+  const readbackPool = useLevelPool(allReadback, (p) => p.clip.difficulty);
   const [index, setIndex] = useState(() =>
     Math.floor(Math.random() * Math.max(1, readbackPool.length)),
   );

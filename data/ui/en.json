@@ -145,5 +145,11 @@
   "fullflight.history": "Past flights",
   "fullflight.noHistory": "No flights yet.",
   "fullflight.replay": "Replay",
-  "fullflight.expectedPilot": "Expected pilot reply"
+  "fullflight.expectedPilot": "Expected pilot reply",
+  "level.label": "Level",
+  "level.all": "All",
+  "level.easy": "Easy",
+  "level.hard": "Hard",
+  "radio.atc": "ATC",
+  "radio.pilot": "Pilot"
 }

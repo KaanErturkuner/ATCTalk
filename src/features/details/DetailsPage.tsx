@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { audioUrl } from '../../lib/audioUrl';
 import { approvedClips } from '../../lib/content';
+import { useLevel, useLevelPool } from '../../lib/level';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreAnswer } from '../frequency/score';
@@ -19,13 +20,13 @@ interface Round {
   order: DetailQuestion[];
 }
 
-const detailClips = approvedClips.filter(
+const detailClipsAll = approvedClips.filter(
   (c) => buildDetailQuestions(c).length >= MIN_DETAIL_QUESTIONS,
 );
 
-function newRound(): Round | null {
-  if (detailClips.length === 0) return null;
-  const clip = detailClips[Math.floor(Math.random() * detailClips.length)]!;
+function newRound(list: Clip[]): Round | null {
+  if (list.length === 0) return null;
+  const clip = list[Math.floor(Math.random() * list.length)]!;
   const pool = buildDetailQuestions(clip).sort(() => Math.random() - 0.5);
   const k = Math.min(pool.length, 3 + Math.floor(Math.random() * 3));
   const qs = pool.slice(0, k);
@@ -39,9 +40,16 @@ interface Answered {
   ok: boolean;
 }
 
+/** Zorluk değişince tur baştan kurulur (key ile yeniden bağlanır). */
 export function DetailsPage() {
+  const level = useLevel();
+  return <DetailsRound key={level} />;
+}
+
+function DetailsRound() {
   const { t, lang } = useI18n();
-  const [round, setRound] = useState<Round | null>(newRound);
+  const detailClips = useLevelPool(detailClipsAll, (c) => c.difficulty);
+  const [round, setRound] = useState<Round | null>(() => newRound(detailClips));
   const [phase, setPhase] = useState<'listen' | 'questions' | 'result'>('listen');
   const [qi, setQi] = useState(0);
   const [input, setInput] = useState('');
@@ -107,7 +115,7 @@ export function DetailsPage() {
   };
 
   const restart = () => {
-    setRound(newRound());
+    setRound(newRound(detailClips));
     setPhase('listen');
     setQi(0);
     setInput('');
