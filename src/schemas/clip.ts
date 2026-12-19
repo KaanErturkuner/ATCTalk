@@ -55,7 +55,7 @@ export const clipSchema = z
       .string()
       .regex(/^audio\/[A-Z]{4}\/[a-z0-9-]+\.mp3$/, 'Ses yolu audio/<ICAO>/<id>.mp3 olmalı'),
     durationSec: z.number().positive(),
-    difficulty: z.number().int().min(1).max(5),
+    difficulty: z.number().int().min(1).max(10),
     transcriptStatus: contentStatus,
     status: contentStatus,
     lines: z.array(clipLineSchema).min(1),

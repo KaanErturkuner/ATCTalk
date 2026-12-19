@@ -6654,7 +6654,7 @@
     "synthetic": true,
     "audio": "audio/KATL/katl-syn-app-01.mp3",
     "durationSec": 44.84,
-    "difficulty": 3,
+    "difficulty": 8,
     "transcriptStatus": "approved",
     "status": "approved",
     "lines": [
@@ -6780,7 +6780,7 @@
     "synthetic": true,
     "audio": "audio/KORD/kord-syn-app-01.mp3",
     "durationSec": 42.28,
-    "difficulty": 4,
+    "difficulty": 9,
     "transcriptStatus": "approved",
     "status": "approved",
     "lines": [
@@ -6910,7 +6910,7 @@
     "synthetic": true,
     "audio": "audio/KDEN/kden-syn-app-01.mp3",
     "durationSec": 41.05,
-    "difficulty": 4,
+    "difficulty": 9,
     "transcriptStatus": "approved",
     "status": "approved",
     "lines": [
@@ -7036,7 +7036,7 @@
     "synthetic": true,
     "audio": "audio/KJFK/kjfk-syn-app-01.mp3",
     "durationSec": 39.56,
-    "difficulty": 3,
+    "difficulty": 8,
     "transcriptStatus": "approved",
     "status": "approved",
     "lines": [
@@ -7158,7 +7158,7 @@
     "synthetic": true,
     "audio": "audio/LTFM/ltfm-syn-app-01.mp3",
     "durationSec": 44.03,
-    "difficulty": 3,
+    "difficulty": 8,
     "transcriptStatus": "approved",
     "status": "approved",
     "lines": [
@@ -7288,7 +7288,7 @@
     "synthetic": true,
     "audio": "audio/OMDB/omdb-syn-app-01.mp3",
     "durationSec": 42.59,
-    "difficulty": 4,
+    "difficulty": 9,
     "transcriptStatus": "approved",
     "status": "approved",
     "lines": [
@@ -7418,7 +7418,7 @@
     "synthetic": true,
     "audio": "audio/RJTT/rjtt-syn-app-01.mp3",
     "durationSec": 39.69,
-    "difficulty": 4,
+    "difficulty": 8,
     "transcriptStatus": "approved",
     "status": "approved",
     "lines": [
@@ -7548,7 +7548,7 @@
     "synthetic": true,
     "audio": "audio/FACT/fact-syn-app-01.mp3",
     "durationSec": 45.44,
-    "difficulty": 3,
+    "difficulty": 9,
     "transcriptStatus": "approved",
     "status": "approved",
     "lines": [
