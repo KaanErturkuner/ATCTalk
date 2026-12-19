@@ -56,7 +56,81 @@
         "Do not omit the runway number or hold-short phrase."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-01-s1",
+        "prompt": {
+          "en": "Tower: taxi to runway three five left via Charlie, hold short. Write your readback.",
+          "tr": "Kule: pist 35L'ye Charlie üzerinden taksi, dur. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "35",
+            "three five",
+            "runway",
+            "pist"
+          ],
+          [
+            "hold short",
+            "dur",
+            "bekle"
+          ]
+        ],
+        "model": "Taxi to runway three five left via Charlie, hold short of runway three five left.",
+        "why": {
+          "en": "Pist ve dur talimatı okunmadan uygulanmaz.",
+          "tr": "Runway and hold-short must be read back before moving."
+        }
+      },
+      {
+        "id": "mf-syn-01-s2",
+        "prompt": {
+          "en": "Readback was accepted. You reach the runway edge. What do you do?",
+          "tr": "Readback kabul edildi, pist kenarına geldin. Ne yaparsın?"
+        },
+        "concepts": [
+          [
+            "stop",
+            "hold",
+            "dur",
+            "bekle",
+            "durdur"
+          ]
+        ],
+        "model": "Hold short; no entry without a clearance.",
+        "why": {
+          "en": "Pist girişi açık izin gerektirir.",
+          "tr": "Runway entry requires an explicit clearance."
+        }
+      },
+      {
+        "id": "mf-syn-01-s3",
+        "prompt": {
+          "en": "ATC asks you to confirm the runway. You realise you read back a different runway. What do you say?",
+          "tr": "Kontrol pisti teyit etmeni ister, yanlış pist okuduğunu fark ettin. Ne dersin?"
+        },
+        "concepts": [
+          [
+            "correction",
+            "negative",
+            "düzelt",
+            "düzeltme",
+            "hayır",
+            "yanlış"
+          ]
+        ],
+        "model": "Correction, runway three five left.",
+        "why": {
+          "en": "Yanlış readback hemen düzeltilir.",
+          "tr": "Correct a wrong readback immediately."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: yanlış pist readback'i. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: wrong runway readback. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-02",
@@ -115,7 +189,86 @@
         "Controllers verify with 'confirm'."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-02-s1",
+        "prompt": {
+          "en": "Tower: descend and maintain four thousand. Write your readback.",
+          "tr": "Kule: dört bin fite alçal ve koru. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "four thousand",
+            "4000",
+            "4 000",
+            "dört bin",
+            "4000 feet"
+          ],
+          [
+            "descend",
+            "alçal",
+            "descending"
+          ]
+        ],
+        "model": "Descending and maintaining four thousand, Two Four Eight.",
+        "why": {
+          "en": "İrtifa talimatı readback'te zorunludur.",
+          "tr": "Altitude instructions must be read back."
+        }
+      },
+      {
+        "id": "mf-syn-02-s2",
+        "prompt": {
+          "en": "ATC: confirm altitude. You are still descending. What is your reply?",
+          "tr": "Kontrol irtifayı teyit etmeni istiyor, hâlâ alçalıyorsun. Cevabın?"
+        },
+        "concepts": [
+          [
+            "confirm",
+            "teyit",
+            "doğru",
+            "evet",
+            "affirm"
+          ],
+          [
+            "four thousand",
+            "4000",
+            "dört bin"
+          ]
+        ],
+        "model": "Confirm, descending four thousand.",
+        "why": {
+          "en": "Teyitte talimatın değerini söyle.",
+          "tr": "State the instructed value when confirming."
+        }
+      },
+      {
+        "id": "mf-syn-02-s3",
+        "prompt": {
+          "en": "What was the root cause of this deviation?",
+          "tr": "Bu sapmanın kök nedeni neydi?"
+        },
+        "concepts": [
+          [
+            "readback",
+            "okumadı",
+            "okumamak",
+            "eksik",
+            "okuma"
+          ]
+        ],
+        "model": "The altitude instruction was not read back.",
+        "why": {
+          "en": "Verilen irtifa okunmadığı için pilot yanlış seviyeye alçaldı.",
+          "tr": "The pilot descended without confirming the instructed level."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: yükseklik sapması. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: altitude deviation. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-03",
@@ -174,7 +327,80 @@
         "Check the frequency after tuning."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-03-s1",
+        "prompt": {
+          "en": "Departure: contact departure one two one decimal niner. Write your readback.",
+          "tr": "Kalkış: kalkış kontrolüne 121.9 frekansından geç. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "121.9",
+            "one two one",
+            "121 9",
+            "12 1 9",
+            "121"
+          ],
+          [
+            "contact",
+            "geç",
+            "frekans"
+          ]
+        ],
+        "model": "Contact departure one two one decimal niner.",
+        "why": {
+          "en": "Frekans değişimi okunur ve doğrulanır.",
+          "tr": "Frequency changes are read back and verified."
+        }
+      },
+      {
+        "id": "mf-syn-03-s2",
+        "prompt": {
+          "en": "You cannot reach departure. The controller says 'check frequency'. What do you check first?",
+          "tr": "Kalkış kontrolüne ulaşamıyorsun, 'frekansı kontrol et' deniyor. İlk ne kontrol edersin?"
+        },
+        "concepts": [
+          [
+            "frequency",
+            "frekans",
+            "121.9",
+            "121.9"
+          ]
+        ],
+        "model": "The tuned frequency against the assigned one.",
+        "why": {
+          "en": "Önce atanan frekansla radyonun ayarını karşılaştır.",
+          "tr": "Compare the radio's tuned frequency with the assigned one."
+        }
+      },
+      {
+        "id": "mf-syn-03-s3",
+        "prompt": {
+          "en": "What should you do after you fix the frequency?",
+          "tr": "Frekansı düzelttikten sonra ne yaparsın?"
+        },
+        "concepts": [
+          [
+            "call",
+            "contact",
+            "bildir",
+            "tekrar",
+            "yeniden"
+          ]
+        ],
+        "model": "Call departure on the correct frequency and identify yourself.",
+        "why": {
+          "en": "Doğru frekansta kendini bildir.",
+          "tr": "Call on the correct frequency and identify."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: frekans karışıklığı. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: frequency confusion. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-04",
@@ -233,7 +459,78 @@
         "A hold-short violation is a serious risk."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-04-s1",
+        "prompt": {
+          "en": "Ground: hold short of runway two seven left. You see the hold-short line. What do you do?",
+          "tr": "Yer kontrol: pist 27L önünde dur. Dur çizgisini gördün. Ne yaparsın?"
+        },
+        "concepts": [
+          [
+            "stop",
+            "hold",
+            "dur",
+            "bekle",
+            "durdur"
+          ]
+        ],
+        "model": "Stop at the hold-short line and read back.",
+        "why": {
+          "en": "Dur talimatı pist girişinden önce uygulanır.",
+          "tr": "Hold-short is obeyed before the runway."
+        }
+      },
+      {
+        "id": "mf-syn-04-s2",
+        "prompt": {
+          "en": "The controller says 'stop, you are crossing the line'. Your reply?",
+          "tr": "Kontrolör 'dur, çizgiyi geçiyorsun' diyor. Cevabın?"
+        },
+        "concepts": [
+          [
+            "stopping",
+            "stopped",
+            "durdum",
+            "durduk",
+            "duruyorum",
+            "stop"
+          ]
+        ],
+        "model": "Stopping, sorry, Seven Seven Two.",
+        "why": {
+          "en": "Hatayı kabul et ve hemen dur.",
+          "tr": "Acknowledge the error and stop immediately."
+        }
+      },
+      {
+        "id": "mf-syn-04-s3",
+        "prompt": {
+          "en": "Why is a hold-short violation serious?",
+          "tr": "Dur talimatı ihlali neden ciddidir?"
+        },
+        "concepts": [
+          [
+            "runway",
+            "pist",
+            "çarpış",
+            "incursion",
+            "kaza",
+            "collision"
+          ]
+        ],
+        "model": "It can cause a runway incursion or collision.",
+        "why": {
+          "en": "Pist ihlali çarpışma riskini artırır.",
+          "tr": "A runway incursion increases collision risk."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: dur talimatı ihlali. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: hold-short violation. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-05",
@@ -292,7 +589,77 @@
         "Correct a wrong readback with 'negative'."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-05-s1",
+        "prompt": {
+          "en": "Controller: turn left heading two one zero. Write your readback.",
+          "tr": "Kontrolör: sola dön heading 210. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "left",
+            "sol"
+          ],
+          [
+            "210",
+            "two one zero",
+            "210 degrees",
+            "heading"
+          ]
+        ],
+        "model": "Turning left heading two one zero.",
+        "why": {
+          "en": "Yön ve heading birlikte okunur.",
+          "tr": "Direction and heading are read back together."
+        }
+      },
+      {
+        "id": "mf-syn-05-s2",
+        "prompt": {
+          "en": "You heard 'right' and flew 120. The controller says 'negative'. What do you do?",
+          "tr": "'Sağa' duyup 120 uyguladın, kontrolör 'negatif' diyor. Ne yaparsın?"
+        },
+        "concepts": [
+          [
+            "left",
+            "sol",
+            "210",
+            "two one zero"
+          ]
+        ],
+        "model": "Turn left heading two one zero immediately.",
+        "why": {
+          "en": "Yanlış heading'i hemen düzelt.",
+          "tr": "Correct the wrong heading immediately."
+        }
+      },
+      {
+        "id": "mf-syn-05-s3",
+        "prompt": {
+          "en": "What word did the pilot mishear?",
+          "tr": "Pilot hangi kelimeyi yanlış duydu?"
+        },
+        "concepts": [
+          [
+            "right",
+            "sağ",
+            "left",
+            "sol"
+          ]
+        ],
+        "model": "Right was heard instead of left.",
+        "why": {
+          "en": "Sol ve sağ karışıklığı ciddi bir hatadır.",
+          "tr": "Left/right confusion is a serious error."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: heading yanlış duyuldu. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: heading misheard. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-06",
@@ -351,7 +718,78 @@
         "Do not enter the runway on a hold-position instruction."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-06-s1",
+        "prompt": {
+          "en": "Tower: hold position, traffic on final. Your reply?",
+          "tr": "Kule: pozisyonda bekle, final'de trafik var. Cevabın?"
+        },
+        "concepts": [
+          [
+            "holding",
+            "hold",
+            "bekle",
+            "bekliyorum",
+            "pozisyon"
+          ]
+        ],
+        "model": "Holding position, Three Six Two.",
+        "why": {
+          "en": "Bekleme talimatı okunur.",
+          "tr": "Hold-position instructions are read back."
+        }
+      },
+      {
+        "id": "mf-syn-06-s2",
+        "prompt": {
+          "en": "Tower: cleared to line up runway three five left. You are now lined up. What is the mistake?",
+          "tr": "Kule 35L'de pist girişi izni verdi. Şimdi pistteyken hatanın ne olduğunu söyle."
+        },
+        "concepts": [
+          [
+            "izin",
+            "clearance",
+            "cleared",
+            "yok",
+            "önce",
+            "beklemeden"
+          ]
+        ],
+        "model": "The pilot entered before the clearance was given.",
+        "why": {
+          "en": "Pist girişi açık izin gerektirir.",
+          "tr": "Runway entry requires an explicit clearance."
+        }
+      },
+      {
+        "id": "mf-syn-06-s3",
+        "prompt": {
+          "en": "What is the correct action if you were already on the runway without clearance?",
+          "tr": "İzinsiz pistteysen doğru hareket nedir?"
+        },
+        "concepts": [
+          [
+            "vacate",
+            "çık",
+            "ayrıl",
+            "inform",
+            "bildir",
+            "tower"
+          ]
+        ],
+        "model": "Inform the tower and vacate the runway when possible.",
+        "why": {
+          "en": "Kuleye bildir ve pisti güvenle terk et.",
+          "tr": "Notify the tower and leave the runway safely."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: pist girişi izni eksik. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: runway entry without clearance. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-07",
@@ -410,7 +848,76 @@
         "The controller confirms the code with 'verify'."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-07-s1",
+        "prompt": {
+          "en": "Tower: squawk four two one one. Write your readback.",
+          "tr": "Kule: transponderi 4211'e getir. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "4211",
+            "four two one one",
+            "4 2 1 1",
+            "42 11"
+          ]
+        ],
+        "model": "Squawking four two one one, Nine Zero One.",
+        "why": {
+          "en": "Squawk kodu rakam rakam okunur.",
+          "tr": "Squawk codes are read back digit by digit."
+        }
+      },
+      {
+        "id": "mf-syn-07-s2",
+        "prompt": {
+          "en": "You set 4212. Controller: verify squawk. Your reply?",
+          "tr": "4212 ayarladın, kontrolör kodu doğrula diyor. Cevabın?"
+        },
+        "concepts": [
+          [
+            "correcting",
+            "correction",
+            "düzelt",
+            "düzeltiyorum",
+            "negative",
+            "4211"
+          ]
+        ],
+        "model": "Correcting, squawk four two one one.",
+        "why": {
+          "en": "Yanlış kodu hemen düzelt.",
+          "tr": "Correct the wrong code immediately."
+        }
+      },
+      {
+        "id": "mf-syn-07-s3",
+        "prompt": {
+          "en": "Why is verifying digits important?",
+          "tr": "Rakamları doğrulamak neden önemli?"
+        },
+        "concepts": [
+          [
+            "radar",
+            "takip",
+            "tracking",
+            "kimlik",
+            "identify"
+          ]
+        ],
+        "model": "Radar identification and tracking depend on the correct code.",
+        "why": {
+          "en": "Radar takibi doğru koda dayanır.",
+          "tr": "Radar tracking depends on the correct code."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: squawk kodu kayması. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: squawk code mismatch. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-08",
@@ -469,7 +976,74 @@
         "Correct a wrong readback with 'negative'."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-08-s1",
+        "prompt": {
+          "en": "Ground: taxi via Delta, hold short of Golf. Write your readback.",
+          "tr": "Yer kontrol: Delta üzerinden taksi, Golf önünde dur. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "delta",
+            "d"
+          ],
+          [
+            "golf",
+            "hold short",
+            "dur"
+          ]
+        ],
+        "model": "Taxi via Delta, hold short of Golf.",
+        "why": {
+          "en": "Taksi yolu harf harf okunur.",
+          "tr": "Taxiways are read back letter by letter."
+        }
+      },
+      {
+        "id": "mf-syn-08-s2",
+        "prompt": {
+          "en": "You taxied via Echo. Controller: negative, via Delta. Your reply?",
+          "tr": "Echo üzerinden gittin, kontrolör 'hayır, Delta' diyor. Cevabın?"
+        },
+        "concepts": [
+          [
+            "delta",
+            "via delta",
+            "correcting",
+            "düzelt"
+          ]
+        ],
+        "model": "Correcting, via Delta.",
+        "why": {
+          "en": "Yanlış taksi yolunu hemen düzelt.",
+          "tr": "Correct the wrong taxi route immediately."
+        }
+      },
+      {
+        "id": "mf-syn-08-s3",
+        "prompt": {
+          "en": "Which taxiway did the pilot confuse?",
+          "tr": "Pilot hangi taksi yolunu karıştırdı?"
+        },
+        "concepts": [
+          [
+            "echo",
+            "delta"
+          ]
+        ],
+        "model": "Echo was used instead of Delta.",
+        "why": {
+          "en": "Benzer harfler karıştırılabilir; harf harf doğrula.",
+          "tr": "Similar letters can be confused; verify letter by letter."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: taksi rotası karışıklığı. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: taxi route confusion. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-09",
@@ -528,7 +1102,82 @@
         "Read back stop instructions clearly."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-09-s1",
+        "prompt": {
+          "en": "Tower: cleared for takeoff runway two seven left. Write your readback.",
+          "tr": "Kule: 27L'den kalkış izni. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "cleared",
+            "izin",
+            "kalkış",
+            "takeoff",
+            "clear"
+          ],
+          [
+            "27",
+            "two seven",
+            "27l",
+            "two seven left"
+          ]
+        ],
+        "model": "Cleared for takeoff two seven left, Six Six One.",
+        "why": {
+          "en": "Kalkış izni okunur.",
+          "tr": "Takeoff clearance is read back."
+        }
+      },
+      {
+        "id": "mf-syn-09-s2",
+        "prompt": {
+          "en": "Tower: hold, traffic on final. What is your reply?",
+          "tr": "Kule: dur, final'de trafik var. Cevabın?"
+        },
+        "concepts": [
+          [
+            "stopping",
+            "hold",
+            "dur",
+            "durduğumu",
+            "durduruyorum"
+          ]
+        ],
+        "model": "Stopping, Six Six One.",
+        "why": {
+          "en": "Durdurma talimatı hemen uygulanır.",
+          "tr": "Stop instructions are applied immediately."
+        }
+      },
+      {
+        "id": "mf-syn-09-s3",
+        "prompt": {
+          "en": "Why did the controller stop the departure?",
+          "tr": "Kontrolör kalkışı neden durdurdu?"
+        },
+        "concepts": [
+          [
+            "final",
+            "trafik",
+            "traffic",
+            "iniş",
+            "landing"
+          ]
+        ],
+        "model": "Traffic was on final, so the runway had to be kept clear.",
+        "why": {
+          "en": "Final'deki trafik nedeniyle pist boş tutulmalı.",
+          "tr": "Traffic on final requires keeping the runway clear."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: kalkış izni çakışması. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: departure clearance conflict. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-10",
@@ -587,7 +1236,80 @@
         "Confirm the instruction by reading it back."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-10-s1",
+        "prompt": {
+          "en": "You missed part of the instruction. Your reply?",
+          "tr": "Talimatın bir kısmını kaçırdın. Cevabın?"
+        },
+        "concepts": [
+          [
+            "say again",
+            "tekrar",
+            "again",
+            "repeat"
+          ]
+        ],
+        "model": "Say again.",
+        "why": {
+          "en": "Eksik talimatta 'say again' kullanılır.",
+          "tr": "Use 'say again' for missing instructions."
+        }
+      },
+      {
+        "id": "mf-syn-10-s2",
+        "prompt": {
+          "en": "You heard 'expect ILS runway three zero'. Write your readback.",
+          "tr": "'Pist 30 ILS bekleyin' duydun. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "expect",
+            "bekle",
+            "bekliyorum",
+            "beklenen"
+          ],
+          [
+            "ils",
+            "30",
+            "three zero"
+          ]
+        ],
+        "model": "Expect ILS runway three zero, Two Two Two.",
+        "why": {
+          "en": "Yaklaşma talimatı okunur.",
+          "tr": "Approach instructions are read back."
+        }
+      },
+      {
+        "id": "mf-syn-10-s3",
+        "prompt": {
+          "en": "What should be confirmed after a radio break?",
+          "tr": "Telsiz kesintisinden sonra ne teyit edilmeli?"
+        },
+        "concepts": [
+          [
+            "instruction",
+            "talimat",
+            "son",
+            "last",
+            "intention",
+            "niyet"
+          ]
+        ],
+        "model": "The last instruction and the intentions must be confirmed.",
+        "why": {
+          "en": "Kesintiden sonra son talimat teyit edilir.",
+          "tr": "After a break, the last instruction is confirmed."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: ses kesintisi. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: radio breakup. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-11",
@@ -646,7 +1368,78 @@
         "Correct a wrong code immediately after verification."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-11-s1",
+        "prompt": {
+          "en": "ATC: squawk status? Write your reply.",
+          "tr": "Kontrol: transponder durumun nedir? Cevabını yaz."
+        },
+        "concepts": [
+          [
+            "squawk",
+            "kod",
+            "transponder",
+            "status"
+          ]
+        ],
+        "model": "Squawking, status normal.",
+        "why": {
+          "en": "Durum sorusuna net yanıt ver.",
+          "tr": "Answer the status question clearly."
+        }
+      },
+      {
+        "id": "mf-syn-11-s2",
+        "prompt": {
+          "en": "You set 7700 by mistake. ATC asks you to confirm an emergency. Your reply?",
+          "tr": "Yanlışlıkla 7700 girdin, kontrol acil durum teyidi istiyor. Cevabın?"
+        },
+        "concepts": [
+          [
+            "negative",
+            "hayır",
+            "error",
+            "hata",
+            "correcting",
+            "düzelt"
+          ]
+        ],
+        "model": "Negative, squawk error, correcting to four two one one.",
+        "why": {
+          "en": "Yanlış acil kod hemen düzeltilir.",
+          "tr": "Wrong emergency codes are corrected immediately."
+        }
+      },
+      {
+        "id": "mf-syn-11-s3",
+        "prompt": {
+          "en": "Why must emergency codes be used only in a real emergency?",
+          "tr": "Acil kodlar neden yalnızca gerçek acil durumda kullanılır?"
+        },
+        "concepts": [
+          [
+            "gerçek",
+            "real",
+            "kaynak",
+            "resources",
+            "kaynakları",
+            "gereksiz",
+            "unnecessary"
+          ]
+        ],
+        "model": "Emergency codes trigger resource allocation and must reflect a real emergency.",
+        "why": {
+          "en": "Acil kodlar kaynak tahsisini başlatır.",
+          "tr": "Emergency codes trigger resource allocation."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: acil durum sinyali yanlış. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: emergency squawk misuse. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-12",
@@ -705,7 +1498,79 @@
         "Controllers state stop instructions clearly."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-12-s1",
+        "prompt": {
+          "en": "Ground: continue taxi via Alpha, hold short of runway one six. Write your readback.",
+          "tr": "Yer kontrol: Alpha üzerinden devam, 16 önünde dur. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "alpha",
+            "hold short",
+            "dur"
+          ],
+          [
+            "16",
+            "one six"
+          ]
+        ],
+        "model": "Continue via Alpha, hold short of runway one six, Seven Three Nine.",
+        "why": {
+          "en": "Düşük görüşte dur talimatı önceliklidir.",
+          "tr": "In low visibility the hold-short instruction takes priority."
+        }
+      },
+      {
+        "id": "mf-syn-12-s2",
+        "prompt": {
+          "en": "Visibility drops. You continue without stopping. Controller: stop. Your reply?",
+          "tr": "Görüş düştü, durmadan ilerledin. Kontrol: dur. Cevabın?"
+        },
+        "concepts": [
+          [
+            "stopped",
+            "stopping",
+            "durdum",
+            "durdu",
+            "duruyorum",
+            "stop"
+          ]
+        ],
+        "model": "Stopped, Seven Three Nine.",
+        "why": {
+          "en": "Dur talimatını hemen uygula.",
+          "tr": "Apply the stop instruction immediately."
+        }
+      },
+      {
+        "id": "mf-syn-12-s3",
+        "prompt": {
+          "en": "What should you do in low visibility before moving?",
+          "tr": "Düşük görüşte harekete başlamadan önce ne yapılmalı?"
+        },
+        "concepts": [
+          [
+            "readback",
+            "oku",
+            "okuma",
+            "teyit",
+            "confirm"
+          ]
+        ],
+        "model": "Read back the taxi instruction and confirm the hold-short point.",
+        "why": {
+          "en": "Taksi talimatı okunur ve dur noktası teyit edilir.",
+          "tr": "Read back the taxi instruction and confirm the hold point."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: görüş azaldı, taksi. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: low visibility taxi. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-13",
@@ -764,7 +1629,78 @@
         "Level instructions are read back."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-13-s1",
+        "prompt": {
+          "en": "Controller: maintain flight level three three zero. Write your readback.",
+          "tr": "Kontrol: uçuş seviyesi 330'u koru. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "330",
+            "three three zero",
+            "flight level"
+          ],
+          [
+            "maintain",
+            "koru"
+          ]
+        ],
+        "model": "Maintaining flight level three three zero, Eight Eight Zero.",
+        "why": {
+          "en": "Seviye talimatı okunur.",
+          "tr": "Level instructions are read back."
+        }
+      },
+      {
+        "id": "mf-syn-13-s2",
+        "prompt": {
+          "en": "You descended without a clearance. ATC: descend and maintain four thousand. Your reply?",
+          "tr": "İzin almadan alçaldın. Kontrol: 4000 feet'e alçal ve koru. Cevabın?"
+        },
+        "concepts": [
+          [
+            "descending",
+            "alçalıyorum",
+            "four thousand",
+            "4000",
+            "dört bin"
+          ]
+        ],
+        "model": "Descending and maintaining four thousand, Eight Eight Zero.",
+        "why": {
+          "en": "Yeni irtifa talimatını oku ve uygula.",
+          "tr": "Read back and apply the new altitude instruction."
+        }
+      },
+      {
+        "id": "mf-syn-13-s3",
+        "prompt": {
+          "en": "What was the error?",
+          "tr": "Hata neydi?"
+        },
+        "concepts": [
+          [
+            "izin",
+            "clearance",
+            "önce",
+            "beklemeden",
+            "without"
+          ]
+        ],
+        "model": "Descent was started without a clearance.",
+        "why": {
+          "en": "İrtifa değişikliği yalnızca izinle yapılır.",
+          "tr": "Altitude changes are made only with clearance."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: alçalma izni erken. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: premature descent. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-14",
@@ -823,7 +1759,83 @@
         "Acknowledge advisories even when short."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-14-s1",
+        "prompt": {
+          "en": "Tower: traffic two miles final, report in sight. Write your reply.",
+          "tr": "Kule: final'de iki mil trafik, görünce bildir. Cevabını yaz."
+        },
+        "concepts": [
+          [
+            "traffic",
+            "trafik"
+          ],
+          [
+            "in sight",
+            "görüyorum",
+            "gördüm",
+            "görüş",
+            "sight"
+          ]
+        ],
+        "model": "Traffic in sight, Five Two Eight.",
+        "why": {
+          "en": "Trafik bilgisi okunur ve doğrulanır.",
+          "tr": "Traffic advisories are acknowledged and confirmed."
+        }
+      },
+      {
+        "id": "mf-syn-14-s2",
+        "prompt": {
+          "en": "You received landing clearance without confirming the traffic. What is the risk?",
+          "tr": "Trafiği teyit etmeden iniş izni aldın. Risk nedir?"
+        },
+        "concepts": [
+          [
+            "çarpış",
+            "collision",
+            "trafik",
+            "traffic",
+            "wake",
+            "çakış"
+          ]
+        ],
+        "model": "Possible conflict with the traffic on final.",
+        "why": {
+          "en": "Final'deki trafik ile çakışma riski oluşur.",
+          "tr": "A conflict with traffic on final becomes possible."
+        }
+      },
+      {
+        "id": "mf-syn-14-s3",
+        "prompt": {
+          "en": "What should you do if you still do not see the traffic?",
+          "tr": "Trafiği hâlâ görmüyorsan ne yapmalısın?"
+        },
+        "concepts": [
+          [
+            "inform",
+            "bildir",
+            "say",
+            "söyle",
+            "report",
+            "go around",
+            "pas"
+          ]
+        ],
+        "model": "Inform the tower that you do not have the traffic in sight.",
+        "why": {
+          "en": "Trafiği görmediğini kuleye bildir.",
+          "tr": "Tell the tower you do not have the traffic in sight."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: trafik bilgisi eksik. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: traffic not acknowledged. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-15",
@@ -882,7 +1894,72 @@
         "Correct a wrong value with 'negative'."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-15-s1",
+        "prompt": {
+          "en": "Controller: QNH one zero one three. Write your readback.",
+          "tr": "Kontrol: QNH 1013. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "1013",
+            "one zero one three",
+            "qnh"
+          ]
+        ],
+        "model": "QNH one zero one three, Three Three Six.",
+        "why": {
+          "en": "QNH okunur ve geri doğrulanır.",
+          "tr": "QNH is read back and verified."
+        }
+      },
+      {
+        "id": "mf-syn-15-s2",
+        "prompt": {
+          "en": "You read back QNH 1018. Controller: negative. Your reply?",
+          "tr": "QNH 1018 okudun, kontrol 'hayır' diyor. Cevabın?"
+        },
+        "concepts": [
+          [
+            "1013",
+            "one zero one three",
+            "correcting",
+            "düzelt"
+          ]
+        ],
+        "model": "Correcting, QNH one zero one three.",
+        "why": {
+          "en": "Yanlış QNH'yi hemen düzelt.",
+          "tr": "Correct the wrong QNH immediately."
+        }
+      },
+      {
+        "id": "mf-syn-15-s3",
+        "prompt": {
+          "en": "What was the consequence of the wrong QNH?",
+          "tr": "Yanlış QNH'nin sonucu neydi?"
+        },
+        "concepts": [
+          [
+            "irtifa",
+            "altitude",
+            "yükseklik",
+            "height"
+          ]
+        ],
+        "model": "An altitude error because the altimeter read incorrectly.",
+        "why": {
+          "en": "Altimetre yanlış okuyunca irtifa hatası oluşur.",
+          "tr": "A wrong altimeter setting causes an altitude error."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: qNH yanlış okundu. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: qNH misread. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-16",
@@ -941,7 +2018,78 @@
         "Correct a wrong waypoint with 'negative'."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-16-s1",
+        "prompt": {
+          "en": "Tower: proceed direct waypoint Bravo, climb and maintain six thousand. Write your readback.",
+          "tr": "Kule: Bravo noktasına direkt git, 6000'e tırman. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "bravo"
+          ],
+          [
+            "six thousand",
+            "6000",
+            "altı bin",
+            "climb"
+          ]
+        ],
+        "model": "Proceed direct Bravo, climbing six thousand, Four Six Seven.",
+        "why": {
+          "en": "Nokta adı okunur ve doğrulanır.",
+          "tr": "Waypoint names are read back and verified."
+        }
+      },
+      {
+        "id": "mf-syn-16-s2",
+        "prompt": {
+          "en": "You read back Charlie. Controller: negative, direct Bravo. Your reply?",
+          "tr": "Charlie okudun, kontrol 'hayır, Bravo' diyor. Cevabın?"
+        },
+        "concepts": [
+          [
+            "bravo",
+            "direct bravo",
+            "correcting",
+            "düzelt"
+          ]
+        ],
+        "model": "Correcting, direct Bravo.",
+        "why": {
+          "en": "Yanlış nokta hemen düzeltilir.",
+          "tr": "A wrong waypoint is corrected immediately."
+        }
+      },
+      {
+        "id": "mf-syn-16-s3",
+        "prompt": {
+          "en": "Why must the waypoint be read back exactly?",
+          "tr": "Nokta adı neden birebir okunmalı?"
+        },
+        "concepts": [
+          [
+            "rota",
+            "route",
+            "yanlış",
+            "wrong",
+            "sapma",
+            "deviation"
+          ]
+        ],
+        "model": "A wrong waypoint sends the aircraft off the cleared route.",
+        "why": {
+          "en": "Yanlış nokta uçağı izinli rotadan çıkarır.",
+          "tr": "A wrong waypoint takes the aircraft off the cleared route."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: rota değişikliği anlaşılmadı. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: route change misunderstood. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-17",
@@ -1000,7 +2148,78 @@
         "Read back the new instruction to confirm it."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-17-s1",
+        "prompt": {
+          "en": "Tower: turn right heading three six zero. Write your readback.",
+          "tr": "Kule: sağa dön heading 360. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "right",
+            "sağ"
+          ],
+          [
+            "360",
+            "three six zero"
+          ]
+        ],
+        "model": "Turning right three six zero, One Nine Four.",
+        "why": {
+          "en": "Yön ve heading okunur.",
+          "tr": "Direction and heading are read back."
+        }
+      },
+      {
+        "id": "mf-syn-17-s2",
+        "prompt": {
+          "en": "Tower: disregard, turn left heading two seven zero. Your reply?",
+          "tr": "Kule: önceki talimatı yok say, sola dön heading 270. Cevabın?"
+        },
+        "concepts": [
+          [
+            "left",
+            "sol",
+            "270",
+            "two seven zero",
+            "disregard"
+          ]
+        ],
+        "model": "Turning left two seven zero, One Nine Four.",
+        "why": {
+          "en": "İptal talimatını oku ve yeni talimatı uygula.",
+          "tr": "Read back the new instruction after a cancellation."
+        }
+      },
+      {
+        "id": "mf-syn-17-s3",
+        "prompt": {
+          "en": "What was the problem?",
+          "tr": "Sorun neydi?"
+        },
+        "concepts": [
+          [
+            "iptal",
+            "cancel",
+            "disregard",
+            "önceki",
+            "previous",
+            "yok say"
+          ]
+        ],
+        "model": "The pilot did not follow the cancellation before the new heading.",
+        "why": {
+          "en": "İptal ('disregard') talimatına dikkat et.",
+          "tr": "Pay attention to the 'disregard' cancellation."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: çift talimat çakışması. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: conflicting instructions. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-18",
@@ -1059,7 +2278,77 @@
         "Correct a callsign error immediately."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-18-s1",
+        "prompt": {
+          "en": "Ground: push back approved, Two One Five. Write your readback.",
+          "tr": "Yer kontrol: geri itme onaylandı, 215. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "two one five",
+            "215",
+            "2115",
+            "21 5"
+          ]
+        ],
+        "model": "Push back approved, Two One Five.",
+        "why": {
+          "en": "Callsign her readback'te okunur.",
+          "tr": "The callsign appears in every readback."
+        }
+      },
+      {
+        "id": "mf-syn-18-s2",
+        "prompt": {
+          "en": "Controller: negative, you are Two One Five. You said Two One Six. Your reply?",
+          "tr": "Kontrol: hayır, siz 215'siniz. Sen 216 dedin. Cevabın?"
+        },
+        "concepts": [
+          [
+            "two one five",
+            "215",
+            "sorry",
+            "özür",
+            "correcting",
+            "düzelt"
+          ]
+        ],
+        "model": "Sorry, Two One Five.",
+        "why": {
+          "en": "Callsign hatasını hemen düzelt.",
+          "tr": "Correct a callsign error immediately."
+        }
+      },
+      {
+        "id": "mf-syn-18-s3",
+        "prompt": {
+          "en": "Why does the callsign matter in a readback?",
+          "tr": "Readback'te callsign neden önemli?"
+        },
+        "concepts": [
+          [
+            "doğru uçak",
+            "right aircraft",
+            "hangi uçak",
+            "which aircraft",
+            "karıştır",
+            "confuse"
+          ]
+        ],
+        "model": "It confirms the instruction belongs to your aircraft.",
+        "why": {
+          "en": "Talimatın kendi uçağına ait olduğunu teyit eder.",
+          "tr": "It confirms the instruction is for your aircraft."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: yanlış callsign. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: wrong callsign. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-19",
@@ -1118,7 +2407,75 @@
         "Report a position error immediately."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-19-s1",
+        "prompt": {
+          "en": "Ground: hold position at Bravo. Write your readback.",
+          "tr": "Yer kontrol: Bravo'da pozisyonda bekle. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "bravo"
+          ],
+          [
+            "hold",
+            "bekle",
+            "holding",
+            "pozisyon"
+          ]
+        ],
+        "model": "Holding Bravo, Six Five Zero.",
+        "why": {
+          "en": "Bekleme noktası adıyla okunur.",
+          "tr": "Holding points are read back by name."
+        }
+      },
+      {
+        "id": "mf-syn-19-s2",
+        "prompt": {
+          "en": "Controller: you are past Bravo. Your reply?",
+          "tr": "Kontrol: Bravo'yu geçtin. Cevabın?"
+        },
+        "concepts": [
+          [
+            "stopping",
+            "stop",
+            "durdum",
+            "durduruyorum",
+            "sorry",
+            "özür"
+          ]
+        ],
+        "model": "Sorry, stopping now.",
+        "why": {
+          "en": "Pozisyon hatasını hemen bildir ve dur.",
+          "tr": "Report the position error and stop."
+        }
+      },
+      {
+        "id": "mf-syn-19-s3",
+        "prompt": {
+          "en": "Where should the aircraft have stopped?",
+          "tr": "Uçak nerede durmalıydı?"
+        },
+        "concepts": [
+          [
+            "bravo"
+          ]
+        ],
+        "model": "At Bravo.",
+        "why": {
+          "en": "Bekleme noktasını takip et.",
+          "tr": "Follow the holding point instruction exactly."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: pist önünde bekleme ihlali. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: holding point incursion. Listen to the radio and decide."
+    }
   },
   {
     "id": "mf-syn-20",
@@ -1177,6 +2534,79 @@
         "A short 'roger' is not a readback."
       ]
     },
-    "status": "draft"
+    "status": "draft",
+    "steps": [
+      {
+        "id": "mf-syn-20-s1",
+        "prompt": {
+          "en": "Controller: reduce speed two five zero knots, expect vectors. Write your readback.",
+          "tr": "Kontrol: hızı 250 knot'a düşür, vektör bekle. Readback'ini yaz."
+        },
+        "concepts": [
+          [
+            "250",
+            "two five zero",
+            "250 knots"
+          ],
+          [
+            "speed",
+            "hız",
+            "knot"
+          ]
+        ],
+        "model": "Reducing speed two five zero knots, expect vectors, Two Eight Four.",
+        "why": {
+          "en": "Hız talimatı okunur.",
+          "tr": "Speed instructions are read back."
+        }
+      },
+      {
+        "id": "mf-syn-20-s2",
+        "prompt": {
+          "en": "Controller asks to confirm speed. Your reply?",
+          "tr": "Kontrol hızı teyit etmeni istiyor. Cevabın?"
+        },
+        "concepts": [
+          [
+            "confirm",
+            "teyit",
+            "two five zero",
+            "250",
+            "doğru"
+          ]
+        ],
+        "model": "Confirm, two five zero, Two Eight Four.",
+        "why": {
+          "en": "Teyitte değeri söyle.",
+          "tr": "State the value when confirming."
+        }
+      },
+      {
+        "id": "mf-syn-20-s3",
+        "prompt": {
+          "en": "Why is 'roger' not a readback?",
+          "tr": "'Roger' neden readback yerine geçmez?"
+        },
+        "concepts": [
+          [
+            "readback",
+            "okuma",
+            "talimat",
+            "instruction",
+            "içer",
+            "content"
+          ]
+        ],
+        "model": "Roger only acknowledges receipt; the instruction content must be read back.",
+        "why": {
+          "en": "Roger yalnızca alındığını bildirir; içeriği okunmalıdır.",
+          "tr": "Roger acknowledges receipt only; the content must be read back."
+        }
+      }
+    ],
+    "briefing": {
+      "tr": "Pilotsun. Durum: son talimat tekrarlanmadı. Telsizi dinle ve karar ver.",
+      "en": "You are the pilot. Situation: last instruction not repeated. Listen to the radio and decide."
+    }
   }
 ]

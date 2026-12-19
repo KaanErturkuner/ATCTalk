@@ -112,5 +112,157 @@
       }
     ],
     "status": "draft"
+  },
+  {
+    "id": "full-rjtt",
+    "title": {
+      "tr": "Tokyo kalkış akışı (taksi → kule → kalkış)",
+      "en": "Tokyo departure flow (taxi → tower → departure)"
+    },
+    "airport": "RJTT",
+    "pilotCallsign": "N789C",
+    "synthetic": true,
+    "steps": [
+      {
+        "clip": "rjtt-syn-dep-03",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "rjtt-syn-gnd-01",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "rjtt-syn-gnd-04",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "rjtt-syn-twr-02",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "rjtt-syn-twr-05",
+        "line": "l1",
+        "task": "readback"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "full-ltfm",
+    "title": {
+      "tr": "İstanbul kalkış akışı (taksi → kule → kalkış)",
+      "en": "Istanbul departure flow (taxi → tower → departure)"
+    },
+    "airport": "LTFM",
+    "pilotCallsign": "N789C",
+    "synthetic": true,
+    "steps": [
+      {
+        "clip": "ltfm-syn-dep-03",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "ltfm-syn-gnd-01",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "ltfm-syn-gnd-04",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "ltfm-syn-twr-02",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "ltfm-syn-twr-05",
+        "line": "l1",
+        "task": "readback"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "full-omdb",
+    "title": {
+      "tr": "Dubai kalkış akışı (taksi → kule → kalkış)",
+      "en": "Dubai departure flow (taxi → tower → departure)"
+    },
+    "airport": "OMDB",
+    "pilotCallsign": "N789C",
+    "synthetic": true,
+    "steps": [
+      {
+        "clip": "omdb-syn-dep-03",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "omdb-syn-gnd-01",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "omdb-syn-gnd-04",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "omdb-syn-twr-02",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "omdb-syn-twr-05",
+        "line": "l1",
+        "task": "readback"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "full-fact",
+    "title": {
+      "tr": "Cape Town kalkış akışı (taksi → kule → kalkış)",
+      "en": "Cape Town departure flow (taxi → tower → departure)"
+    },
+    "airport": "FACT",
+    "pilotCallsign": "N789C",
+    "synthetic": true,
+    "steps": [
+      {
+        "clip": "fact-syn-dep-03",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "fact-syn-gnd-01",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "fact-syn-gnd-04",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "fact-syn-twr-02",
+        "line": "l1",
+        "task": "readback"
+      },
+      {
+        "clip": "fact-syn-twr-05",
+        "line": "l1",
+        "task": "readback"
+      }
+    ],
+    "status": "draft"
   }
 ]

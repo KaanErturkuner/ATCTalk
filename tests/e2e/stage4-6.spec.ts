@@ -1,11 +1,16 @@
 import { expect, test } from '@playwright/test';
 
-test('Mayday Files: vaka listesi açılır ve kırılma sorusu görünür', async ({ page }) => {
+test('Mayday Files: onay bekleyen vakalar açıklanır', async ({ page }) => {
   await page.goto('/#/mayday-files');
   await expect(page.locator('h1')).toHaveText(/Mayday/);
-  await page.getByRole('button', { name: 'Vakayı aç' }).first().click();
-  await expect(page.getByText('Sentetik, eğitim amaçlı')).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Kontrol et' })).toBeVisible();
+  await expect(page.getByText('Mayday vakaları henüz onaylanmadı', { exact: false })).toBeVisible();
+});
+
+test('Tam uçuş: rastgele uçuş başlar ve adım sayısı görünür', async ({ page }) => {
+  await page.goto('/#/full-flight');
+  await page.getByRole('button', { name: 'Tam uçuşa başla' }).click();
+  await expect(page.getByText(/adım 1 \/ 5/)).toBeVisible();
+  await expect(page.getByText('Beklenen pilot cevabı', { exact: false })).toHaveCount(0);
 });
 
 test('Sesli readback: mod düğmesi ve model seçimi görünür', async ({ page }) => {

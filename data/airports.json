@@ -54,5 +54,12 @@
     "region": "north-america",
     "phraseology": "faa",
     "positions": []
+  },
+  {
+    "icao": "FACT",
+    "name": "Cape Town International",
+    "region": "other",
+    "phraseology": "icao",
+    "positions": []
   }
 ]

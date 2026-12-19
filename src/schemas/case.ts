@@ -24,6 +24,19 @@ export const caseSchema = z.object({
   breakdownLineId: z.string().min(1),
   questions: z.array(question),
   lessons: z.object({ tr: z.array(z.string()), en: z.array(z.string()) }),
+  briefing: bilingual.optional(),
+  /** Karar adımları: kullanıcının yanıtı her kavram grubundan en az bir terim içermeli. */
+  steps: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        prompt: bilingual,
+        concepts: z.array(z.array(z.string().min(1)).min(1)).min(1),
+        model: z.string().min(1),
+        why: bilingual,
+      }),
+    )
+    .default([]),
   status: contentStatus,
 });
 export type Case = z.infer<typeof caseSchema>;

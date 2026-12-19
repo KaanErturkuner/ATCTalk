@@ -20,6 +20,8 @@ export const attemptSchema = z.object({
   score: z.number().min(0).max(1),
   clipId: z.string().optional(),
   region: z.string().optional(),
+  /** Senaryo, vaka veya kesit kimliği (tekrar için) */
+  ref: z.string().optional(),
 });
 export type Attempt = z.infer<typeof attemptSchema>;
 
@@ -28,6 +30,7 @@ export async function logAttempt(a: {
   score: number;
   clipId?: string;
   region?: string;
+  ref?: string;
 }) {
   const d = await getDb();
   const attempt: Attempt = {

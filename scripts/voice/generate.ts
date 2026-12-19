@@ -217,6 +217,15 @@ async function main() {
 
   const silence = ensureSilence();
   const clips: unknown[] = [];
+  // Onay durumu korunur: Kaan'ın onayladığı kesitler üretimde 'draft'a dönmez.
+  const previous = new Map<
+    string,
+    { status?: string; transcriptStatus?: string; questions?: unknown }
+  >(
+    (JSON.parse(readFileSync(join(root, 'data/clips.json'), 'utf8')) as { id: string }[]).map(
+      (c) => [c.id, c as never],
+    ),
+  );
 
   for (const [index, s] of scripts.entries()) {
     const pool = voices[s.region];
@@ -277,8 +286,8 @@ async function main() {
       audio: outRel,
       durationSec: total,
       difficulty: s.difficulty,
-      transcriptStatus: 'draft',
-      status: 'draft',
+      transcriptStatus: previous.get(s.id)?.transcriptStatus ?? 'draft',
+      status: previous.get(s.id)?.status ?? 'draft',
       lines: s.lines.map((l, i) => ({
         id: `l${i + 1}`,
         t0: times[i]!.t0,
@@ -288,7 +297,7 @@ async function main() {
         ...(l.readbackItems ? { readbackItems: l.readbackItems } : {}),
         ...(l.details ? { details: l.details } : {}),
       })),
-      questions: [],
+      questions: previous.get(s.id)?.questions ?? [],
       notes: s.notes,
       tags: s.tags,
     });

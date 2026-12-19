@@ -15,6 +15,7 @@ const regionOf = new Map<string, Region>(
 
 /** Bölge seti: havalimanı bölgesine göre gruplanmış onaylı satırlar (ad bölgeden gelir). */
 const sets = regions
+  .filter((r) => r === 'north-america') // Şimdilik yalnızca Kuzey Amerika
   .map((region) => ({
     region,
     lines: approvedClips

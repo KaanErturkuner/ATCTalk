@@ -1,97 +1,105 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import scenariosData from '../../../data/scenarios.json';
 import { audioUrl } from '../../lib/audioUrl';
+import { logAttempt, listAttempts, type Attempt } from '../../lib/attempts';
 import { clips } from '../../lib/content';
-import { logAttempt } from '../../lib/attempts';
-import { getDb, STORE } from '../../lib/db';
 import { useI18n } from '../../lib/i18n';
 import { scenarioSchema, type Scenario } from '../../schemas/scenario';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreReadback } from '../readback/score';
 
 const scenarios: Scenario[] = scenariosData.map((s) => scenarioSchema.parse(s));
-const progressKey = (id: string) => `scenario:${id}`;
+
+/** Yalnızca tüm kesitleri onaylı senaryolar oynanır (transkript onayı kuralı). */
+const playable = scenarios.filter((s) =>
+  s.steps.every((st) => clips.find((c) => c.id === st.clip)?.transcriptStatus === 'approved'),
+);
+
+const pickRandom = (list: Scenario[]) => list[Math.floor(Math.random() * list.length)];
 
 export function FullFlightPage() {
   const { t, lang } = useI18n();
   const [active, setActive] = useState<Scenario | null>(null);
-  const [saved, setSaved] = useState<Record<string, number>>({});
   const [step, setStep] = useState(0);
   const [typed, setTyped] = useState('');
   const [checked, setChecked] = useState<ReturnType<typeof scoreReadback> | null>(null);
   const [scores, setScores] = useState<number[]>([]);
+  const [history, setHistory] = useState<Attempt[]>([]);
 
   useEffect(() => {
-    getDb().then(async (d) => {
-      const keys = (await d.getAllKeys(STORE.progress)).map(String);
-      const vals = await d.getAll(STORE.progress);
-      setSaved(
-        Object.fromEntries(keys.map((k, i) => [k.replace('scenario:', ''), vals[i] as number])),
-      );
-    });
-  }, []);
+    void listAttempts().then((all) => setHistory(all.filter((a) => a.module === 'scenario')));
+  }, [active]);
 
-  const persist = async (id: string, index: number) => {
-    const d = await getDb();
-    await d.put(STORE.progress, index, progressKey(id));
-    setSaved((s) => ({ ...s, [id]: index }));
+  const start = (s: Scenario) => {
+    setActive(s);
+    setStep(0);
+    setTyped('');
+    setChecked(null);
+    setScores([]);
   };
 
+  const current = active?.steps[step];
+  const clip = current ? clips.find((c) => c.id === current.clip) : undefined;
+  const line = clip?.lines.find((l) => l.id === current?.line);
+  // Beklenen cevap: aynı kesitte bu ATC satırından sonraki PILOT satırı
+  const expectedPilot = useMemo(() => {
+    if (!clip || !line) return '';
+    const idx = clip.lines.indexOf(line);
+    return clip.lines.slice(idx + 1).find((l) => l.speaker === 'PILOT')?.text ?? '';
+  }, [clip, line]);
+
   if (!active) {
+    if (playable.length === 0) return <p>{t('practice.empty')}</p>;
+    const mine = history.slice().reverse();
     return (
       <section>
         <h1>{t('nav.full-flight')}</h1>
         <p>{t('fullflight.hint')}</p>
-        <ul>
-          {scenarios.map((s) => {
-            const at = saved[s.id] ?? 0;
-            return (
-              <li key={s.id} style={{ marginBottom: '0.5rem' }}>
-                <strong>{s.title[lang]}</strong> · {s.pilotCallsign} · {s.steps.length}{' '}
-                {t('fullflight.step')}
-                <div>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setActive(s);
-                      setStep(at >= s.steps.length ? 0 : at);
-                      setScores([]);
-                      setTyped('');
-                      setChecked(null);
-                    }}
-                  >
-                    {at > 0 && at < s.steps.length ? t('fullflight.resume') : t('fullflight.start')}
-                  </button>
-                </div>
-              </li>
-            );
-          })}
-        </ul>
+        <button type="button" onClick={() => start(pickRandom(playable)!)}>
+          {t('fullflight.startFlight')}
+        </button>
+
+        <h2>{t('fullflight.history')}</h2>
+        {mine.length === 0 ? (
+          <p>{t('fullflight.noHistory')}</p>
+        ) : (
+          <ul>
+            {mine.slice(0, 30).map((a, i) => {
+              const sc = scenarios.find((s) => s.id === a.ref);
+              return (
+                <li key={`${a.at}-${i}`} style={{ marginBottom: '0.4rem' }}>
+                  {a.at.slice(0, 16).replace('T', ' ')} · {sc ? sc.title[lang] : a.ref} ·{' '}
+                  {Math.round(a.score * 100)}%{' '}
+                  {sc && playable.includes(sc) && (
+                    <button type="button" onClick={() => start(sc)}>
+                      {t('fullflight.replay')}
+                    </button>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        )}
       </section>
     );
   }
 
-  const current = active.steps[step];
-  if (!current) {
-    return null;
-  }
-  const clip = clips.find((c) => c.id === current.clip);
-  const line = clip?.lines.find((l) => l.id === current.line);
-  const finished = step >= active.steps.length;
-
-  const finishScenario = async (all: number[]) => {
+  const finish = async (all: number[]) => {
     const avg = all.reduce((a, b) => a + b, 0) / Math.max(1, all.length);
-    await logAttempt({ module: 'scenario', score: avg });
-    await persist(active.id, active.steps.length);
+    await logAttempt({ module: 'scenario', score: avg, ref: active.id });
   };
 
-  if (finished) {
+  if (step >= active.steps.length) {
+    const avg = scores.reduce((a, b) => a + b, 0) / Math.max(1, scores.length);
     return (
       <section>
         <h1>{t('fullflight.done')}</h1>
         <p>
-          {t('fullflight.score')}: {Math.round(avg(scores) * 100)}%
+          {active.title[lang]} · {t('fullflight.score')}: {Math.round(avg * 100)}%
         </p>
+        <button type="button" onClick={() => start(pickRandom(playable)!)}>
+          {t('fullflight.startFlight')}
+        </button>{' '}
         <button type="button" onClick={() => setActive(null)}>
           {t('fullflight.back')}
         </button>
@@ -99,15 +107,23 @@ export function FullFlightPage() {
     );
   }
 
-  if (!clip || !line || !clip.lines.length) {
-    return <p>{t('fullflight.missing')}</p>;
+  if (!clip || !line) {
+    return (
+      <section>
+        <p>{t('fullflight.missing')}</p>
+        <button type="button" onClick={() => setActive(null)}>
+          {t('fullflight.back')}
+        </button>
+      </section>
+    );
   }
 
   return (
     <section>
       <h1>{active.title[lang]}</h1>
       <p>
-        {t('fullflight.step')} {step + 1} / {active.steps.length} · {clip.position} · {clip.phase}
+        {t('fullflight.step')} {step + 1} / {active.steps.length} · {clip.position} · {clip.phase} ·{' '}
+        {active.pilotCallsign}
       </p>
       <SegmentPlayer
         src={audioUrl(clip.audio)}
@@ -120,6 +136,7 @@ export function FullFlightPage() {
         value={typed}
         onChange={(e) => setTyped(e.target.value)}
         rows={3}
+        disabled={checked !== null}
         style={{ display: 'block', width: '100%', marginTop: '0.5rem' }}
       />
       {!checked ? (
@@ -135,7 +152,7 @@ export function FullFlightPage() {
             {t('practice.score')}: {checked.correct}/{checked.total}
           </p>
           <p>
-            {t('practice.expected')}: {line.text}
+            {t('fullflight.expectedPilot')}: {expectedPilot}
           </p>
           <button
             type="button"
@@ -147,11 +164,7 @@ export function FullFlightPage() {
               setChecked(null);
               const next = step + 1;
               setStep(next);
-              if (next >= active.steps.length) {
-                await finishScenario(all);
-              } else {
-                await persist(active.id, next);
-              }
+              if (next >= active.steps.length) await finish(all);
             }}
           >
             {step + 1 >= active.steps.length ? t('fullflight.finish') : t('practice.next')}
@@ -165,8 +178,4 @@ export function FullFlightPage() {
       </p>
     </section>
   );
-}
-
-function avg(xs: number[]) {
-  return xs.length === 0 ? 0 : xs.reduce((a, b) => a + b, 0) / xs.length;
 }

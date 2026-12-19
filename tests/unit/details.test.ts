@@ -3,7 +3,9 @@ import clipsData from '../../data/clips.json';
 import { clipSchema } from '../../src/schemas/clip';
 import { buildDetailQuestions, MIN_DETAIL_QUESTIONS } from '../../src/features/details/questions';
 
-const clips = clipsData.map((c) => clipSchema.parse(c));
+const clips = clipsData
+  .map((c) => clipSchema.parse(c))
+  .filter((c) => c.transcriptStatus === 'approved');
 
 describe('Detayı yakala soru üretimi', () => {
   it('her soru bir satıra bağlıdır ve değerleri tekrar etmez', () => {

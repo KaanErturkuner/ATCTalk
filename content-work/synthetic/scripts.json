@@ -2068,5 +2068,1085 @@
       "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
       "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
     }
+  },
+  {
+    "id": "rjtt-syn-gnd-01",
+    "airport": "RJTT",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, Tokyo Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N123A"
+          },
+          {
+            "type": "runway",
+            "value": "16R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, November one two three Alpha."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, readback correct."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Roger, taxiing."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November one two three Alpha."
+      }
+    ]
+  },
+  {
+    "id": "rjtt-syn-twr-02",
+    "airport": "RJTT",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, Tokyo Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N456B"
+          },
+          {
+            "type": "runway",
+            "value": "16R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway one six right, November four five six Bravo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, contact departure."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, November four five six Bravo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November four five six Bravo."
+      }
+    ]
+  },
+  {
+    "id": "rjtt-syn-dep-03",
+    "airport": "RJTT",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 2,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, Tokyo Departure, turn left heading two one zero, climb and maintain five thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N789C"
+          },
+          {
+            "type": "heading",
+            "value": "210"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two one zero, climb and maintain five thousand, November seven eight nine Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, radar contact."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Radar contact, November seven eight nine Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November seven eight nine Charlie."
+      }
+    ]
+  },
+  {
+    "id": "rjtt-syn-gnd-04",
+    "airport": "RJTT",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, Tokyo Ground, taxi to runway two eight via Delta, hold short of Echo.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N221D"
+          },
+          {
+            "type": "runway",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two eight via Delta, hold short of Echo, November two two one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, readback correct."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Roger, November two two one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November two two one Delta."
+      }
+    ]
+  },
+  {
+    "id": "rjtt-syn-twr-05",
+    "airport": "RJTT",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, Tokyo Tower, runway two eight, cleared to land, wind two six zero at eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N317E"
+          },
+          {
+            "type": "runway",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway two eight, November three one seven Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, go around, traffic on runway."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Going around, November three one seven Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November three one seven Echo."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-gnd-01",
+    "airport": "LTFM",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "turkiye",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, Istanbul Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N123A"
+          },
+          {
+            "type": "runway",
+            "value": "16R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, November one two three Alpha."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, readback correct."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Roger, taxiing."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November one two three Alpha."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-twr-02",
+    "airport": "LTFM",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "turkiye",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, Istanbul Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N456B"
+          },
+          {
+            "type": "runway",
+            "value": "16R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway one six right, November four five six Bravo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, contact departure."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, November four five six Bravo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November four five six Bravo."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-dep-03",
+    "airport": "LTFM",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 2,
+    "region": "turkiye",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, Istanbul Departure, turn left heading two one zero, climb and maintain five thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N789C"
+          },
+          {
+            "type": "heading",
+            "value": "210"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two one zero, climb and maintain five thousand, November seven eight nine Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, radar contact."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Radar contact, November seven eight nine Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November seven eight nine Charlie."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-gnd-04",
+    "airport": "LTFM",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "turkiye",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, Istanbul Ground, taxi to runway two eight via Delta, hold short of Echo.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N221D"
+          },
+          {
+            "type": "runway",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two eight via Delta, hold short of Echo, November two two one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, readback correct."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Roger, November two two one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November two two one Delta."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-twr-05",
+    "airport": "LTFM",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "turkiye",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, Istanbul Tower, runway two eight, cleared to land, wind two six zero at eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N317E"
+          },
+          {
+            "type": "runway",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway two eight, November three one seven Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, go around, traffic on runway."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Going around, November three one seven Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November three one seven Echo."
+      }
+    ]
+  },
+  {
+    "id": "omdb-syn-gnd-01",
+    "airport": "OMDB",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "middle-east",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, Dubai Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N123A"
+          },
+          {
+            "type": "runway",
+            "value": "16R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, November one two three Alpha."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, readback correct."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Roger, taxiing."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November one two three Alpha."
+      }
+    ]
+  },
+  {
+    "id": "omdb-syn-twr-02",
+    "airport": "OMDB",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "middle-east",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, Dubai Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N456B"
+          },
+          {
+            "type": "runway",
+            "value": "16R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway one six right, November four five six Bravo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, contact departure."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, November four five six Bravo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November four five six Bravo."
+      }
+    ]
+  },
+  {
+    "id": "omdb-syn-dep-03",
+    "airport": "OMDB",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 2,
+    "region": "middle-east",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, Dubai Departure, turn left heading two one zero, climb and maintain five thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N789C"
+          },
+          {
+            "type": "heading",
+            "value": "210"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two one zero, climb and maintain five thousand, November seven eight nine Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, radar contact."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Radar contact, November seven eight nine Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November seven eight nine Charlie."
+      }
+    ]
+  },
+  {
+    "id": "omdb-syn-gnd-04",
+    "airport": "OMDB",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "middle-east",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, Dubai Ground, taxi to runway two eight via Delta, hold short of Echo.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N221D"
+          },
+          {
+            "type": "runway",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two eight via Delta, hold short of Echo, November two two one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, readback correct."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Roger, November two two one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November two two one Delta."
+      }
+    ]
+  },
+  {
+    "id": "omdb-syn-twr-05",
+    "airport": "OMDB",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "middle-east",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, Dubai Tower, runway two eight, cleared to land, wind two six zero at eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N317E"
+          },
+          {
+            "type": "runway",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway two eight, November three one seven Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, go around, traffic on runway."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Going around, November three one seven Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November three one seven Echo."
+      }
+    ]
+  },
+  {
+    "id": "fact-syn-gnd-01",
+    "airport": "FACT",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "other",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, Cape Town Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N123A"
+          },
+          {
+            "type": "runway",
+            "value": "16R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, November one two three Alpha."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, readback correct."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Roger, taxiing."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November one two three Alpha, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November one two three Alpha."
+      }
+    ]
+  },
+  {
+    "id": "fact-syn-twr-02",
+    "airport": "FACT",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "other",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, Cape Town Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N456B"
+          },
+          {
+            "type": "runway",
+            "value": "16R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway one six right, November four five six Bravo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, contact departure."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, November four five six Bravo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November four five six Bravo, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November four five six Bravo."
+      }
+    ]
+  },
+  {
+    "id": "fact-syn-dep-03",
+    "airport": "FACT",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 2,
+    "region": "other",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, Cape Town Departure, turn left heading two one zero, climb and maintain five thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N789C"
+          },
+          {
+            "type": "heading",
+            "value": "210"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two one zero, climb and maintain five thousand, November seven eight nine Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, radar contact."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Radar contact, November seven eight nine Charlie."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November seven eight nine Charlie, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November seven eight nine Charlie."
+      }
+    ]
+  },
+  {
+    "id": "fact-syn-gnd-04",
+    "airport": "FACT",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 2,
+    "region": "other",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, Cape Town Ground, taxi to runway two eight via Delta, hold short of Echo.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N221D"
+          },
+          {
+            "type": "runway",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two eight via Delta, hold short of Echo, November two two one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, readback correct."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Roger, November two two one Delta."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two two one Delta, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November two two one Delta."
+      }
+    ]
+  },
+  {
+    "id": "fact-syn-twr-05",
+    "airport": "FACT",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 2,
+    "region": "other",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "scenario"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Havalimanı ayrıntıları gerçek kaynak doğrulaması bekliyor.",
+      "en": "Synthetic, training only. Airport details await source verification."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, Cape Town Tower, runway two eight, cleared to land, wind two six zero at eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "N317E"
+          },
+          {
+            "type": "runway",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway two eight, November three one seven Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, go around, traffic on runway."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Going around, November three one seven Echo."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November three one seven Echo, monitor frequency, report when ready."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wilco, November three one seven Echo."
+      }
+    ]
   }
 ]

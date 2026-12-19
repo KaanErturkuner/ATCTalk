@@ -60,6 +60,8 @@ export function normalizeTokens(text: string): string[] {
   // Noktalama ayırıcıdır ('|'); yalnızca sayı içindeki nokta (121.9) korunur.
   const cleaned = text
     .toLowerCase()
+    // "take off" ve "takeoff" aynı kabul edilir
+    .replace(/\btake[\s-]+off\b/g, 'takeoff')
     .replace(/-/g, '')
     .replace(/[^a-z0-9.\s]/g, ' | ')
     .replace(/\.(?!\d)/g, ' | ');
