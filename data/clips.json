@@ -937,7 +937,7 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KORD/kord-syn-gnd-01.mp3",
-    "durationSec": 53.83,
+    "durationSec": 55.47,
     "difficulty": 1,
     "transcriptStatus": "approved",
     "status": "approved",
@@ -945,9 +945,9 @@
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.16,
+        "t1": 7.39,
         "speaker": "ATC",
-        "text": "Delta niner four eight seven, Chicago Ground, taxi to runway two via Alpha, hold short of runway two.",
+        "text": "Delta niner four eight seven, Chicago Ground, taxi to runway zero two via Alpha, hold short of runway zero two.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -969,15 +969,15 @@
       },
       {
         "id": "l2",
-        "t0": 7.96,
-        "t1": 13.31,
+        "t0": 8.19,
+        "t1": 14.8,
         "speaker": "PILOT",
-        "text": "Taxi to runway two via Alpha, hold short of runway two, Delta niner four eight seven."
+        "text": "Taxi to runway zero two via Alpha, hold short of runway zero two, Delta niner four eight seven."
       },
       {
         "id": "l3",
-        "t0": 14.11,
-        "t1": 19,
+        "t0": 15.6,
+        "t1": 20.49,
         "speaker": "ATC",
         "text": "Delta niner four eight seven, contact tower one one eight point three.",
         "readbackItems": [
@@ -993,17 +993,17 @@
       },
       {
         "id": "l4",
-        "t0": 19.8,
-        "t1": 24.08,
+        "t0": 21.29,
+        "t1": 25.57,
         "speaker": "PILOT",
         "text": "Contact tower one one eight point three, Delta niner four eight seven."
       },
       {
         "id": "l5",
-        "t0": 24.88,
-        "t1": 29.74,
+        "t0": 26.37,
+        "t1": 30.99,
         "speaker": "ATC",
-        "text": "Delta niner four eight seven, hold position, traffic on final runway two.",
+        "text": "Delta niner four eight seven, hold position, traffic on final runway zero two.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -1017,36 +1017,36 @@
       },
       {
         "id": "l6",
-        "t0": 30.54,
-        "t1": 33.31,
+        "t0": 31.79,
+        "t1": 34.56,
         "speaker": "PILOT",
         "text": "Hold position, Delta niner four eight seven."
       },
       {
         "id": "l7",
-        "t0": 34.11,
-        "t1": 38.34,
+        "t0": 35.36,
+        "t1": 39.7,
         "speaker": "ATC",
-        "text": "Delta niner four eight seven, cross runway two, then hold position."
+        "text": "Delta niner four eight seven, cross runway zero two, then hold position."
       },
       {
         "id": "l8",
-        "t0": 39.14,
-        "t1": 43.01,
+        "t0": 40.5,
+        "t1": 44.65,
         "speaker": "PILOT",
-        "text": "Cross runway two, hold position, Delta niner four eight seven."
+        "text": "Cross runway zero two, hold position, Delta niner four eight seven."
       },
       {
         "id": "l9",
-        "t0": 43.81,
-        "t1": 48.51,
+        "t0": 45.45,
+        "t1": 50.16,
         "speaker": "ATC",
         "text": "Delta niner four eight seven, expect further clearance, hold position."
       },
       {
         "id": "l10",
-        "t0": 49.31,
-        "t1": 53.83,
+        "t0": 50.96,
+        "t1": 55.47,
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, Delta niner four eight seven."
       }
@@ -3348,7 +3348,7 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDFW/kdfw-syn-gnd-04.mp3",
-    "durationSec": 55.4,
+    "durationSec": 57.85,
     "difficulty": 1,
     "transcriptStatus": "approved",
     "status": "approved",
@@ -3356,9 +3356,9 @@
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.92,
+        "t1": 8.33,
         "speaker": "ATC",
-        "text": "JetBlue six niner five six, Dallas Fort Worth Ground, taxi to runway two via Alpha, hold short of runway two.",
+        "text": "JetBlue six niner five six, Dallas Fort Worth Ground, taxi to runway zero two via Alpha, hold short of runway zero two.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -3380,15 +3380,15 @@
       },
       {
         "id": "l2",
-        "t0": 8.72,
-        "t1": 14.44,
+        "t0": 9.13,
+        "t1": 16.03,
         "speaker": "PILOT",
-        "text": "Taxi to runway two via Alpha, hold short of runway two, JetBlue six niner five six."
+        "text": "Taxi to runway zero two via Alpha, hold short of runway zero two, JetBlue six niner five six."
       },
       {
         "id": "l3",
-        "t0": 15.24,
-        "t1": 19.57,
+        "t0": 16.83,
+        "t1": 21.17,
         "speaker": "ATC",
         "text": "JetBlue six niner five six, contact tower one one niner point seven.",
         "readbackItems": [
@@ -3404,17 +3404,17 @@
       },
       {
         "id": "l4",
-        "t0": 20.37,
-        "t1": 24.94,
+        "t0": 21.97,
+        "t1": 26.54,
         "speaker": "PILOT",
         "text": "Contact tower one one niner point seven, JetBlue six niner five six."
       },
       {
         "id": "l5",
-        "t0": 25.74,
-        "t1": 30.79,
+        "t0": 27.34,
+        "t1": 32.74,
         "speaker": "ATC",
-        "text": "JetBlue six niner five six, hold position, traffic on final runway two.",
+        "text": "JetBlue six niner five six, hold position, traffic on final runway zero two.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -3428,36 +3428,36 @@
       },
       {
         "id": "l6",
-        "t0": 31.59,
-        "t1": 34.25,
+        "t0": 33.54,
+        "t1": 36.21,
         "speaker": "PILOT",
         "text": "Hold position, JetBlue six niner five six."
       },
       {
         "id": "l7",
-        "t0": 35.05,
-        "t1": 39.75,
+        "t0": 37.01,
+        "t1": 42.08,
         "speaker": "ATC",
-        "text": "JetBlue six niner five six, cross runway two, then hold position."
+        "text": "JetBlue six niner five six, cross runway zero two, then hold position."
       },
       {
         "id": "l8",
-        "t0": 40.55,
-        "t1": 44.71,
+        "t0": 42.88,
+        "t1": 47.16,
         "speaker": "PILOT",
-        "text": "Cross runway two, hold position, JetBlue six niner five six."
+        "text": "Cross runway zero two, hold position, JetBlue six niner five six."
       },
       {
         "id": "l9",
-        "t0": 45.51,
-        "t1": 49.89,
+        "t0": 47.96,
+        "t1": 52.35,
         "speaker": "ATC",
         "text": "JetBlue six niner five six, expect further clearance, hold position."
       },
       {
         "id": "l10",
-        "t0": 50.69,
-        "t1": 55.4,
+        "t0": 53.15,
+        "t1": 57.85,
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, JetBlue six niner five six."
       }
@@ -3900,7 +3900,7 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KJFK/kjfk-syn-twr-02.mp3",
-    "durationSec": 56.88,
+    "durationSec": 58.32,
     "difficulty": 2,
     "transcriptStatus": "approved",
     "status": "approved",
@@ -3908,9 +3908,9 @@
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.86,
+        "t1": 7.78,
         "speaker": "ATC",
-        "text": "United niner seven eight zero, Kennedy Tower, runway two, cleared for takeoff, wind one eight zero at one zero.",
+        "text": "United niner seven eight zero, Kennedy Tower, runway zero two, cleared for takeoff, wind one eight zero at one zero.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -3934,15 +3934,15 @@
       },
       {
         "id": "l2",
-        "t0": 8.66,
-        "t1": 12.71,
+        "t0": 8.58,
+        "t1": 13.16,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway two, United niner seven eight zero."
+        "text": "Cleared for takeoff runway zero two, United niner seven eight zero."
       },
       {
         "id": "l3",
-        "t0": 13.51,
-        "t1": 20.83,
+        "t0": 13.96,
+        "t1": 21.27,
         "speaker": "ATC",
         "text": "United niner seven eight zero, turn left heading three zero zero, contact departure one two one point niner.",
         "readbackItems": [
@@ -3962,15 +3962,15 @@
       },
       {
         "id": "l4",
-        "t0": 21.63,
-        "t1": 28.71,
+        "t0": 22.07,
+        "t1": 29.15,
         "speaker": "PILOT",
         "text": "Left heading three zero zero, contact departure one two one point niner, United niner seven eight zero."
       },
       {
         "id": "l5",
-        "t0": 29.51,
-        "t1": 33.74,
+        "t0": 29.95,
+        "t1": 34.18,
         "speaker": "ATC",
         "text": "United niner seven eight zero, climb and maintain four thousand feet.",
         "readbackItems": [
@@ -3986,36 +3986,36 @@
       },
       {
         "id": "l6",
-        "t0": 34.54,
-        "t1": 38.98,
+        "t0": 34.98,
+        "t1": 39.42,
         "speaker": "PILOT",
         "text": "Climb and maintain four thousand feet, United niner seven eight zero."
       },
       {
         "id": "l7",
-        "t0": 39.78,
-        "t1": 43.46,
+        "t0": 40.22,
+        "t1": 44.24,
         "speaker": "ATC",
-        "text": "United niner seven eight zero, line up and wait runway two."
+        "text": "United niner seven eight zero, line up and wait runway zero two."
       },
       {
         "id": "l8",
-        "t0": 44.26,
-        "t1": 48.05,
+        "t0": 45.04,
+        "t1": 49.49,
         "speaker": "PILOT",
-        "text": "Line up and wait runway two, United niner seven eight zero."
+        "text": "Line up and wait runway zero two, United niner seven eight zero."
       },
       {
         "id": "l9",
-        "t0": 48.85,
-        "t1": 52.48,
+        "t0": 50.29,
+        "t1": 53.92,
         "speaker": "ATC",
         "text": "United niner seven eight zero, report airport in sight."
       },
       {
         "id": "l10",
-        "t0": 53.28,
-        "t1": 56.88,
+        "t0": 54.72,
+        "t1": 58.32,
         "speaker": "PILOT",
         "text": "Report airport in sight, United niner seven eight zero."
       }

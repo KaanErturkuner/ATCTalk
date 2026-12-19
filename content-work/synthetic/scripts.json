@@ -503,7 +503,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Delta niner four eight seven, Chicago Ground, taxi to runway two via Alpha, hold short of runway two.",
+        "text": "Delta niner four eight seven, Chicago Ground, taxi to runway zero two via Alpha, hold short of runway zero two.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -525,7 +525,7 @@
       },
       {
         "speaker": "PILOT",
-        "text": "Taxi to runway two via Alpha, hold short of runway two, Delta niner four eight seven."
+        "text": "Taxi to runway zero two via Alpha, hold short of runway zero two, Delta niner four eight seven."
       },
       {
         "speaker": "ATC",
@@ -547,7 +547,7 @@
       },
       {
         "speaker": "ATC",
-        "text": "Delta niner four eight seven, hold position, traffic on final runway two.",
+        "text": "Delta niner four eight seven, hold position, traffic on final runway zero two.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -565,11 +565,11 @@
       },
       {
         "speaker": "ATC",
-        "text": "Delta niner four eight seven, cross runway two, then hold position."
+        "text": "Delta niner four eight seven, cross runway zero two, then hold position."
       },
       {
         "speaker": "PILOT",
-        "text": "Cross runway two, hold position, Delta niner four eight seven."
+        "text": "Cross runway zero two, hold position, Delta niner four eight seven."
       },
       {
         "speaker": "ATC",
@@ -1783,7 +1783,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "JetBlue six niner five six, Dallas Fort Worth Ground, taxi to runway two via Alpha, hold short of runway two.",
+        "text": "JetBlue six niner five six, Dallas Fort Worth Ground, taxi to runway zero two via Alpha, hold short of runway zero two.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -1805,7 +1805,7 @@
       },
       {
         "speaker": "PILOT",
-        "text": "Taxi to runway two via Alpha, hold short of runway two, JetBlue six niner five six."
+        "text": "Taxi to runway zero two via Alpha, hold short of runway zero two, JetBlue six niner five six."
       },
       {
         "speaker": "ATC",
@@ -1827,7 +1827,7 @@
       },
       {
         "speaker": "ATC",
-        "text": "JetBlue six niner five six, hold position, traffic on final runway two.",
+        "text": "JetBlue six niner five six, hold position, traffic on final runway zero two.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -1845,11 +1845,11 @@
       },
       {
         "speaker": "ATC",
-        "text": "JetBlue six niner five six, cross runway two, then hold position."
+        "text": "JetBlue six niner five six, cross runway zero two, then hold position."
       },
       {
         "speaker": "PILOT",
-        "text": "Cross runway two, hold position, JetBlue six niner five six."
+        "text": "Cross runway zero two, hold position, JetBlue six niner five six."
       },
       {
         "speaker": "ATC",
@@ -2083,7 +2083,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "United niner seven eight zero, Kennedy Tower, runway two, cleared for takeoff, wind one eight zero at one zero.",
+        "text": "United niner seven eight zero, Kennedy Tower, runway zero two, cleared for takeoff, wind one eight zero at one zero.",
         "readbackItems": [
           {
             "type": "callsign",
@@ -2107,7 +2107,7 @@
       },
       {
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway two, United niner seven eight zero."
+        "text": "Cleared for takeoff runway zero two, United niner seven eight zero."
       },
       {
         "speaker": "ATC",
@@ -2151,11 +2151,11 @@
       },
       {
         "speaker": "ATC",
-        "text": "United niner seven eight zero, line up and wait runway two."
+        "text": "United niner seven eight zero, line up and wait runway zero two."
       },
       {
         "speaker": "PILOT",
-        "text": "Line up and wait runway two, United niner seven eight zero."
+        "text": "Line up and wait runway zero two, United niner seven eight zero."
       },
       {
         "speaker": "ATC",
