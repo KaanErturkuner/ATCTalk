@@ -292,7 +292,7 @@
     "airport": "KATL",
     "position": "GND",
     "phase": "taxi",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "north-america",
     "lines": [
       {
@@ -368,6 +368,22 @@
       {
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, JetBlue three two seven niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue three two seven niner, taxi via Bravo, Charlie, hold short of runway one eight left, expect further clearance."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi via Bravo, Charlie, hold short of runway one eight left, expect further clearance, JetBlue three two seven niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue three two seven niner, wait for the crossing traffic, then cross runway one eight left at Delta."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wait for crossing traffic, cross runway one eight left at Delta, JetBlue three two seven niner."
       }
     ],
     "recordedAt": "2026-12-18T00:00:00Z",
@@ -386,7 +402,7 @@
     "airport": "KATL",
     "position": "TWR",
     "phase": "takeoff",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "north-america",
     "lines": [
       {
@@ -464,6 +480,22 @@
       {
         "speaker": "PILOT",
         "text": "Line up and wait runway zero, Southwest one one five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest one one five four, report airport in sight."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Southwest one one five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest one one five four, traffic on final, line up and wait runway zero, behind the landing aircraft."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway zero, behind the landing aircraft, Southwest one one five four."
       },
       {
         "speaker": "ATC",
@@ -778,7 +810,7 @@
     "airport": "KORD",
     "position": "GND",
     "phase": "taxi",
-    "difficulty": 1,
+    "difficulty": 8,
     "region": "north-america",
     "lines": [
       {
@@ -854,6 +886,22 @@
       {
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, JetBlue eight zero niner niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue eight zero niner niner, hold position, I will call you back."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, JetBlue eight zero niner niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue eight zero niner niner, taxi via Bravo, Charlie, hold short of runway two six right, expect further clearance."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi via Bravo, Charlie, hold short of runway two six right, expect further clearance, JetBlue eight zero niner niner."
       }
     ],
     "recordedAt": "2026-12-18T00:00:00Z",
@@ -872,7 +920,7 @@
     "airport": "KORD",
     "position": "TWR",
     "phase": "takeoff",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "north-america",
     "lines": [
       {
@@ -958,6 +1006,22 @@
       {
         "speaker": "PILOT",
         "text": "Report airport in sight, Southwest two niner five zero."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest two niner five zero, wind two seven zero at one two, runway two six right, cleared for takeoff."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two six right, Southwest two niner five zero."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest two niner five zero, traffic on final, line up and wait runway two six right, behind the landing aircraft."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two six right, behind the landing aircraft, Southwest two niner five zero."
       }
     ],
     "recordedAt": "2026-12-18T00:00:00Z",
@@ -1264,7 +1328,7 @@
     "airport": "KDEN",
     "position": "GND",
     "phase": "taxi",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "north-america",
     "lines": [
       {
@@ -1340,6 +1404,22 @@
       {
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, JetBlue five four two eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue five four two eight, wait for the crossing traffic, then cross runway zero eight right at Delta."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wait for crossing traffic, cross runway zero eight right at Delta, JetBlue five four two eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue five four two eight, hold position, I will call you back."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, JetBlue five four two eight."
       }
     ],
     "recordedAt": "2026-12-18T00:00:00Z",
@@ -1358,7 +1438,7 @@
     "airport": "KDEN",
     "position": "TWR",
     "phase": "takeoff",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "north-america",
     "lines": [
       {
@@ -1444,6 +1524,22 @@
       {
         "speaker": "PILOT",
         "text": "Report airport in sight, Southwest one four six three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest one four six three, report airport in sight."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Southwest one four six three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest one four six three, wind two seven zero at one two, runway zero eight right, cleared for takeoff."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway zero eight right, Southwest one four six three."
       }
     ],
     "recordedAt": "2026-12-18T00:00:00Z",
@@ -1750,7 +1846,7 @@
     "airport": "KDFW",
     "position": "GND",
     "phase": "taxi",
-    "difficulty": 1,
+    "difficulty": 8,
     "region": "north-america",
     "lines": [
       {
@@ -1826,6 +1922,22 @@
       {
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, JetBlue six niner five six."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue six niner five six, taxi via Bravo, Charlie, hold short of runway zero two, expect further clearance."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi via Bravo, Charlie, hold short of runway zero two, expect further clearance, JetBlue six niner five six."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue six niner five six, wait for the crossing traffic, then cross runway zero two at Delta."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wait for crossing traffic, cross runway zero two at Delta, JetBlue six niner five six."
       }
     ],
     "recordedAt": "2026-12-18T00:00:00Z",
@@ -1844,7 +1956,7 @@
     "airport": "KDFW",
     "position": "TWR",
     "phase": "takeoff",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "north-america",
     "lines": [
       {
@@ -1922,6 +2034,22 @@
       {
         "speaker": "PILOT",
         "text": "Line up and wait runway one eight left, Southwest seven four niner five."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest seven four niner five, report airport in sight."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Southwest seven four niner five."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest seven four niner five, traffic on final, line up and wait runway one eight left, behind the landing aircraft."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway one eight left, behind the landing aircraft, Southwest seven four niner five."
       },
       {
         "speaker": "ATC",
@@ -2146,7 +2274,7 @@
     "airport": "KJFK",
     "position": "DEP",
     "phase": "departure",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "north-america",
     "lines": [
       {
@@ -2218,6 +2346,22 @@
       {
         "speaker": "PILOT",
         "text": "Contact departure, American seven eight zero eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "American seven eight zero eight, reduce speed two one zero knots, expect further clearance in two miles."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two one zero knots, expect further clearance, American seven eight zero eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "American seven eight zero eight, turn left heading two four zero, maintain six thousand."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two four zero, maintain six thousand, American seven eight zero eight."
       }
     ],
     "recordedAt": "2026-12-18T00:00:00Z",
@@ -2236,7 +2380,7 @@
     "airport": "KJFK",
     "position": "GND",
     "phase": "taxi",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "north-america",
     "lines": [
       {
@@ -2312,6 +2456,22 @@
       {
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, JetBlue eight zero six eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue eight zero six eight, hold position, I will call you back."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, JetBlue eight zero six eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue eight zero six eight, taxi via Bravo, Charlie, hold short of runway three five left, expect further clearance."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi via Bravo, Charlie, hold short of runway three five left, expect further clearance, JetBlue eight zero six eight."
       }
     ],
     "recordedAt": "2026-12-18T00:00:00Z",
@@ -2330,7 +2490,7 @@
     "airport": "KJFK",
     "position": "TWR",
     "phase": "takeoff",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "north-america",
     "lines": [
       {
@@ -2416,6 +2576,22 @@
       {
         "speaker": "PILOT",
         "text": "Report airport in sight, November two six niner zero Juliett."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two six niner zero Juliett, wind two seven zero at one two, runway three five left, cleared for takeoff."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway three five left, November two six niner zero Juliett."
+      },
+      {
+        "speaker": "ATC",
+        "text": "November two six niner zero Juliett, traffic on final, line up and wait runway three five left, behind the landing aircraft."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway three five left, behind the landing aircraft, November two six niner zero Juliett."
       }
     ],
     "recordedAt": "2026-12-18T00:00:00Z",
@@ -2574,7 +2750,7 @@
     "airport": "RJTT",
     "position": "DEP",
     "phase": "departure",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "east-asia",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -2636,6 +2812,22 @@
       {
         "speaker": "PILOT",
         "text": "Contact departure, Japan seven eight nine."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan seven eight nine, turn right heading three six zero, climb and maintain six thousand."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three six zero, climb and maintain six thousand, Japan seven eight nine."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan seven eight nine, reduce speed two one zero knots, expect further clearance in two miles."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two one zero knots, expect further clearance, Japan seven eight nine."
       }
     ]
   },
@@ -2644,7 +2836,7 @@
     "airport": "RJTT",
     "position": "GND",
     "phase": "taxi",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "east-asia",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -2706,6 +2898,22 @@
       {
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, Japan two two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan two two one, wait for the crossing traffic, then cross runway two eight at Delta."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wait for crossing traffic, cross runway two eight at Delta, Japan two two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan two two one, hold position, I will call you back."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, Japan two two one."
       }
     ]
   },
@@ -2714,7 +2922,7 @@
     "airport": "RJTT",
     "position": "TWR",
     "phase": "takeoff",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "east-asia",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -2776,6 +2984,22 @@
       {
         "speaker": "PILOT",
         "text": "Report airport in sight, Japan three one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan three one seven, report airport in sight."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Japan three one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan three one seven, wind two seven zero at one two, runway two eight, cleared for takeoff."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two eight, Japan three one seven."
       }
     ]
   },
@@ -2924,7 +3148,7 @@
     "airport": "LTFM",
     "position": "DEP",
     "phase": "departure",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "turkiye",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -2986,6 +3210,22 @@
       {
         "speaker": "PILOT",
         "text": "Contact departure, Turkish seven eight nine."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish seven eight nine, turn left heading two four zero, maintain six thousand."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two four zero, maintain six thousand, Turkish seven eight nine."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish seven eight nine, turn right heading three six zero, climb and maintain six thousand."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three six zero, climb and maintain six thousand, Turkish seven eight nine."
       }
     ]
   },
@@ -2994,7 +3234,7 @@
     "airport": "LTFM",
     "position": "GND",
     "phase": "taxi",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "turkiye",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -3056,6 +3296,22 @@
       {
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, Turkish two two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish two two one, taxi via Bravo, Charlie, hold short of runway two eight, expect further clearance."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi via Bravo, Charlie, hold short of runway two eight, expect further clearance, Turkish two two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish two two one, wait for the crossing traffic, then cross runway two eight at Delta."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wait for crossing traffic, cross runway two eight at Delta, Turkish two two one."
       }
     ]
   },
@@ -3064,7 +3320,7 @@
     "airport": "LTFM",
     "position": "TWR",
     "phase": "takeoff",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "turkiye",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -3118,6 +3374,22 @@
       {
         "speaker": "PILOT",
         "text": "Line up and wait runway two eight, Turkish three one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish three one seven, report airport in sight."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Turkish three one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish three one seven, traffic on final, line up and wait runway two eight, behind the landing aircraft."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two eight, behind the landing aircraft, Turkish three one seven."
       },
       {
         "speaker": "ATC",
@@ -3274,7 +3546,7 @@
     "airport": "OMDB",
     "position": "DEP",
     "phase": "departure",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "middle-east",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -3336,6 +3608,22 @@
       {
         "speaker": "PILOT",
         "text": "Contact departure, Emirates seven eight nine."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Emirates seven eight nine, reduce speed two one zero knots, expect further clearance in two miles."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two one zero knots, expect further clearance, Emirates seven eight nine."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Emirates seven eight nine, turn left heading two four zero, maintain six thousand."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two four zero, maintain six thousand, Emirates seven eight nine."
       }
     ]
   },
@@ -3344,7 +3632,7 @@
     "airport": "OMDB",
     "position": "GND",
     "phase": "taxi",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "middle-east",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -3406,6 +3694,22 @@
       {
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, Emirates two two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Emirates two two one, hold position, I will call you back."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, Emirates two two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Emirates two two one, taxi via Bravo, Charlie, hold short of runway two eight, expect further clearance."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi via Bravo, Charlie, hold short of runway two eight, expect further clearance, Emirates two two one."
       }
     ]
   },
@@ -3414,7 +3718,7 @@
     "airport": "OMDB",
     "position": "TWR",
     "phase": "takeoff",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "middle-east",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -3476,6 +3780,22 @@
       {
         "speaker": "PILOT",
         "text": "Report airport in sight, Emirates three one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Emirates three one seven, wind two seven zero at one two, runway two eight, cleared for takeoff."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two eight, Emirates three one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Emirates three one seven, traffic on final, line up and wait runway two eight, behind the landing aircraft."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two eight, behind the landing aircraft, Emirates three one seven."
       }
     ]
   },
@@ -3624,7 +3944,7 @@
     "airport": "FACT",
     "position": "DEP",
     "phase": "departure",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "other",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -3686,6 +4006,22 @@
       {
         "speaker": "PILOT",
         "text": "Contact departure, South African seven eight nine."
+      },
+      {
+        "speaker": "ATC",
+        "text": "South African seven eight nine, turn right heading three six zero, climb and maintain six thousand."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three six zero, climb and maintain six thousand, South African seven eight nine."
+      },
+      {
+        "speaker": "ATC",
+        "text": "South African seven eight nine, reduce speed two one zero knots, expect further clearance in two miles."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two one zero knots, expect further clearance, South African seven eight nine."
       }
     ]
   },
@@ -3694,7 +4030,7 @@
     "airport": "FACT",
     "position": "GND",
     "phase": "taxi",
-    "difficulty": 2,
+    "difficulty": 9,
     "region": "other",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -3756,6 +4092,22 @@
       {
         "speaker": "PILOT",
         "text": "Expect further clearance, hold position, South African two two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "South African two two one, wait for the crossing traffic, then cross runway two eight at Delta."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Wait for crossing traffic, cross runway two eight at Delta, South African two two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "South African two two one, hold position, I will call you back."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, South African two two one."
       }
     ]
   },
@@ -3764,7 +4116,7 @@
     "airport": "FACT",
     "position": "TWR",
     "phase": "takeoff",
-    "difficulty": 2,
+    "difficulty": 8,
     "region": "other",
     "recordedAt": "2026-12-19T00:00:00Z",
     "status": "draft",
@@ -3826,6 +4178,22 @@
       {
         "speaker": "PILOT",
         "text": "Report airport in sight, South African three one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "South African three one seven, report airport in sight."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Report airport in sight, South African three one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "South African three one seven, wind two seven zero at one two, runway two eight, cleared for takeoff."
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two eight, South African three one seven."
       }
     ]
   },
