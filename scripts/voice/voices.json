@@ -4,19 +4,19 @@
     "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
   },
   "east-asia": {
-    "ATC": ["XrExE9yKIg1WjnnlVkGX", "cjVigY5qzO86Huf0OWal", "hpp4J3VqNfWAUOO0d1Us"],
-    "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
+    "ATC": ["onwK4e9ZLuTAKqWW03F9"],
+    "PILOT": ["Xb7hH8MSUJpSbSDYk0k2"]
   },
   "middle-east": {
-    "ATC": ["XrExE9yKIg1WjnnlVkGX", "cjVigY5qzO86Huf0OWal", "hpp4J3VqNfWAUOO0d1Us"],
-    "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
+    "ATC": ["JBFqnCBsd6RMkjVDRZzb"],
+    "PILOT": ["pFZP5JQG7iQjIQuC4Bku"]
   },
   "turkiye": {
-    "ATC": ["XrExE9yKIg1WjnnlVkGX", "cjVigY5qzO86Huf0OWal", "hpp4J3VqNfWAUOO0d1Us"],
-    "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
+    "ATC": ["IKne3meq5aSn9XLyUdCD"],
+    "PILOT": ["onwK4e9ZLuTAKqWW03F9"]
   },
   "other": {
-    "ATC": ["XrExE9yKIg1WjnnlVkGX", "cjVigY5qzO86Huf0OWal", "hpp4J3VqNfWAUOO0d1Us"],
-    "PILOT": ["bIHbv24MWmeRgasZH58o", "cgSgspJ2msm6clMCkdW9", "CwhRBWXzGAHq8TQ4Fs17"]
+    "ATC": ["Xb7hH8MSUJpSbSDYk0k2"],
+    "PILOT": ["JBFqnCBsd6RMkjVDRZzb"]
   }
 }
