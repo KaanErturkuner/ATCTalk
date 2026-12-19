@@ -38,7 +38,7 @@
   {
     "id": "num-fower",
     "category": "numbers",
-    "phrase": "fower",
+    "phrase": "fower (FOW-ER)",
     "meaning": {
       "tr": "dört (4)",
       "en": "four (4)"
@@ -188,14 +188,14 @@
     "status": "draft"
   },
   {
-    "id": "sw-say-again",
+    "id": "sw-repeat",
     "category": "standard-words",
-    "phrase": "SAY AGAIN",
+    "phrase": "REPEAT",
     "meaning": {
       "tr": "tekrar edin",
       "en": "repeat your transmission"
     },
-    "example": "Say again your last.",
+    "example": "Repeat your last instruction.",
     "sourceId": "faa-jo-7110-65",
     "status": "draft"
   },
@@ -232,18 +232,6 @@
       "en": "cannot comply"
     },
     "example": "Unable, traffic.",
-    "sourceId": "faa-jo-7110-65",
-    "status": "draft"
-  },
-  {
-    "id": "sw-i-say-again",
-    "category": "standard-words",
-    "phrase": "I SAY AGAIN",
-    "meaning": {
-      "tr": "tekrarlıyorum",
-      "en": "I repeat"
-    },
-    "example": "I say again, hold position.",
     "sourceId": "faa-jo-7110-65",
     "status": "draft"
   },
@@ -498,12 +486,12 @@
   {
     "id": "td-taxi-holding",
     "category": "taxi",
-    "phrase": "taxi to holding point",
+    "phrase": "taxi via",
     "meaning": {
-      "tr": "bekleme noktasına taksi",
-      "en": "taxi to the holding point"
+      "tr": "belirtilen yol üzerinden taksi yap",
+      "en": "taxi via the specified route"
     },
-    "example": "Taxi to holding point runway three five left via Charlie.",
+    "example": "Taxi via Charlie.",
     "sourceId": "faa-jo-7110-65",
     "status": "draft"
   },
@@ -630,29 +618,29 @@
   {
     "id": "td-report-field",
     "category": "approach",
-    "phrase": "report field in sight",
+    "phrase": "report airport in sight",
     "meaning": {
-      "tr": "pisti görünce bildir",
+      "tr": "havalimanını görünce bildir",
       "en": "report when the airport is in sight"
     },
-    "example": "Report field in sight.",
+    "example": "Report airport in sight.",
     "sourceId": "faa-jo-7110-65",
     "status": "draft"
   },
   {
-    "id": "fd-position-hold",
+    "id": "fd-hold-position",
     "category": "faa-differences",
-    "phrase": "position and hold",
+    "phrase": "hold position",
     "meaning": {
-      "tr": "pozisyona gir ve bekle (FAA)",
-      "en": "position on runway and hold (FAA)"
+      "tr": "pozisyonda bekle",
+      "en": "hold your position"
     },
-    "example": "Position and hold runway three five left.",
+    "example": "Hold position, traffic on final.",
     "sourceId": "faa-jo-7110-65",
     "status": "draft",
     "icaoNote": {
-      "tr": "Taslak: DK, FAA JO 7110.65 ile karşılaştıracak.",
-      "en": "Draft: fact-checker to compare with FAA JO 7110.65."
+      "tr": "Taslak: DK, FAA JO 7110.65 bağlamıyla karşılaştıracak.",
+      "en": "Draft: fact-checker to compare with FAA JO 7110.65 context."
     }
   },
   {
@@ -690,10 +678,10 @@
   {
     "id": "fd-cleared-ils",
     "category": "faa-differences",
-    "phrase": "cleared ILS runway approach",
+    "phrase": "cleared ILS",
     "meaning": {
-      "tr": "ILS yaklaşma izni (pist belirtilir)",
-      "en": "cleared for ILS approach to the runway"
+      "tr": "ILS yaklaşma izni (pist ve yaklaşma eklenir)",
+      "en": "cleared for the ILS approach (runway and approach added)"
     },
     "example": "Cleared ILS runway three five left approach.",
     "sourceId": "faa-jo-7110-65",
@@ -788,6 +776,18 @@
       "en": "an ILS approach is expected"
     },
     "example": "Expect ILS runway three five left approach.",
+    "sourceId": "faa-jo-7110-65",
+    "status": "draft"
+  },
+  {
+    "id": "sw-disregard",
+    "category": "standard-words",
+    "phrase": "DISREGARD",
+    "meaning": {
+      "tr": "önceki talimatı yok say (iptal)",
+      "en": "ignore the previous instruction"
+    },
+    "example": "Disregard, turn left heading two seven zero.",
     "sourceId": "faa-jo-7110-65",
     "status": "draft"
   }
