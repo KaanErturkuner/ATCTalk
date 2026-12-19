@@ -76,7 +76,7 @@ Engelleyen: AK-05 (model ve barındırma), AK-06 (telefon).
 | A4-01 | Whisper Web Worker, model yükleme ve önbellek, ilerleme çubuğu                       | PLT   |
 | A4-02 | Kayıt → PCM 16 kHz → tanıma → normalleştirme → puan                                  | PLT   |
 | A4-03 | Sesli mod ekranı, kayıt karşılaştırma, elle düzeltme                                 | FE    |
-| A4-04 | Kaan 20 readback kaydı yapar (`tests/fixtures/readback/`, git dışı veya özel repoda) | Kaan  |
+| A4-04 | Kaan 20 readback kaydı yapar (BEKLİYOR — Kaan'ın işi) (`tests/fixtures/readback/`, git dışı veya özel repoda) | Kaan  |
 | A4-05 | Doğruluk testi ve rapor (otomatik vs Kaan)                                           | TEST  |
 | A4-06 | iOS Safari ve Android Chrome testi                                                   | TEST  |
 

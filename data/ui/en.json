@@ -102,5 +102,22 @@
   "region.east-asia": "East Asia",
   "region.europe": "Europe",
   "region.turkiye": "Türkiye",
-  "region.other": "Other"
+  "region.other": "Other",
+  "mayday.hint": "Synthetic cases not based on real accident stories. Listen, write the breakdown point, then see the transcript and lessons.",
+  "mayday.open": "Open case",
+  "mayday.synthetic": "Synthetic, training only",
+  "mayday.listenCase": "Listen to the whole case",
+  "mayday.breakdown": "breakdown point",
+  "mayday.lessons": "Lessons",
+  "mayday.back": "Case list",
+  "voice.hint": "Listen to the clip, then say the pilot readback aloud. Speech is recognised in your browser and never sent anywhere. Correct the text if recognition is wrong, then score it.",
+  "voice.model": "Model",
+  "voice.record": "Start recording",
+  "voice.stop": "Stop recording",
+  "voice.loading": "Loading model (downloads on first use)…",
+  "voice.busy": "Recognising…",
+  "voice.transcript": "Recognised text (you can correct it)",
+  "voice.score": "Score",
+  "voice.toVoice": "Switch to voice mode",
+  "voice.toText": "Back to typed mode"
 }

@@ -4,9 +4,27 @@ import { readbackPool } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreReadback } from './score';
+import { VoiceReadback } from '../voice/VoiceReadback';
 import { logAttempt } from '../../lib/attempts';
 
 export function ReadbackPage() {
+  const { t } = useI18n();
+  const [voice, setVoice] = useState(false);
+  if (voice) {
+    return (
+      <section>
+        <h1>{t('nav.readback')}</h1>
+        <button type="button" onClick={() => setVoice(false)}>
+          {t('voice.toText')}
+        </button>
+        <VoiceReadback />
+      </section>
+    );
+  }
+  return <TypedReadback onVoice={() => setVoice(true)} />;
+}
+
+function TypedReadback({ onVoice }: { onVoice: () => void }) {
   const { t } = useI18n();
   const [index, setIndex] = useState(() =>
     Math.floor(Math.random() * Math.max(1, readbackPool.length)),
@@ -30,6 +48,9 @@ export function ReadbackPage() {
     <section>
       <h1>{t('nav.readback')}</h1>
       <p>{t('readback.prompt')}</p>
+      <button type="button" onClick={onVoice}>
+        {t('voice.toVoice')}
+      </button>
       <SegmentPlayer
         src={audioUrl(clip.audio)}
         t0={line.t0}

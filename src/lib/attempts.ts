@@ -9,6 +9,7 @@ export const MODULES = [
   'phraseology',
   'scenario',
   'accent',
+  'mayday',
 ] as const;
 export type Module = (typeof MODULES)[number];
 

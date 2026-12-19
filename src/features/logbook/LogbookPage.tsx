@@ -18,6 +18,7 @@ const NAV_KEY = {
   phraseology: 'nav.phraseology',
   scenario: 'nav.full-flight',
   accent: 'nav.accent-sets',
+  mayday: 'nav.mayday-files',
 } as const;
 
 export function LogbookPage() {

@@ -102,5 +102,22 @@
   "region.east-asia": "Doğu Asya",
   "region.europe": "Avrupa",
   "region.turkiye": "Türkiye",
-  "region.other": "Diğer"
+  "region.other": "Diğer",
+  "mayday.hint": "Gerçek kaza hikâyelerine dayanmayan sentetik vakalar. Vakayı dinle, kırılma noktasını yaz, sonra konuşmayı ve dersleri gör.",
+  "mayday.open": "Vakayı aç",
+  "mayday.synthetic": "Sentetik, eğitim amaçlı",
+  "mayday.listenCase": "Tüm vakayı dinle",
+  "mayday.breakdown": "kırılma noktası",
+  "mayday.lessons": "Dersler",
+  "mayday.back": "Vaka listesi",
+  "voice.hint": "Kesiti dinle, pilot readback'ini sesli söyle. Ses tarayıcında tanınır, hiçbir yere gönderilmez. Tanıma hatalıysa metni düzelt ve puanla.",
+  "voice.model": "Model",
+  "voice.record": "Kayda başla",
+  "voice.stop": "Kaydı durdur",
+  "voice.loading": "Model yükleniyor (ilk seferde iner)…",
+  "voice.busy": "Tanınıyor…",
+  "voice.transcript": "Tanınan metin (düzeltebilirsin)",
+  "voice.score": "Puanla",
+  "voice.toVoice": "Sesli moda geç",
+  "voice.toText": "Yazılı moda dön"
 }

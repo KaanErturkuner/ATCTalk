@@ -15,9 +15,11 @@
     "validate": "tsx scripts/validate-content.ts",
     "content:report": "tsx scripts/content-report.ts",
     "preview": "vite preview",
-    "voice:generate": "tsx scripts/voice/generate.ts"
+    "voice:generate": "tsx scripts/voice/generate.ts",
+    "voice:cases": "tsx scripts/voice/generate.ts --cases"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
     "idb": "^8.0.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

@@ -12,6 +12,7 @@ import { PhraseologyPage } from './features/phraseology/PhraseologyPage';
 import { FullFlightPage } from './features/fullflight/FullFlightPage';
 import { AccentSetsPage } from './features/accent/AccentSetsPage';
 import { LogbookPage } from './features/logbook/LogbookPage';
+import { MaydayPage } from './features/mayday/MaydayPage';
 
 export function App() {
   return (
@@ -48,6 +49,8 @@ function renderRoute(route: ReturnType<typeof useRoute>) {
       return <AccentSetsPage />;
     case 'logbook':
       return <LogbookPage />;
+    case 'mayday-files':
+      return <MaydayPage />;
     default:
       return <ModulePage route={route} />;
   }

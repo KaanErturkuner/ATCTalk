@@ -116,7 +116,97 @@ function ensureSilence(): string {
   return f;
 }
 
+interface CaseScript {
+  id: string;
+  title: { tr: string; en: string };
+  date: string;
+  location: string;
+  sourceId: string;
+  summary: { tr: string; en: string };
+  lines: { speaker: 'ATC' | 'PILOT'; text: string; time?: string }[];
+  breakdownLineId: string;
+  questions: unknown[];
+  lessons: { tr: string[]; en: string[] };
+  status: string;
+}
+
+/** Mayday Files vakaları: `--cases` ile content-work/synthetic/cases.json → data/cases.json, public/audio/cases/. */
+async function generateCases() {
+  const cases = JSON.parse(
+    readFileSync(join(root, 'content-work/synthetic/cases.json'), 'utf8'),
+  ) as CaseScript[];
+  const pool = voices['north-america']!;
+  const silence = ensureSilence();
+  const outCases: unknown[] = [];
+  for (const [index, c] of cases.entries()) {
+    const parts: string[] = [];
+    const times: { t0: number; t1: number }[] = [];
+    let cursor = 0;
+    for (const line of c.lines) {
+      const voiceId = pool[line.speaker]![index % pool[line.speaker]!.length] as string;
+      const file = join(ttsDir, `${voiceId}-${sha(line.text)}.mp3`);
+      await tts(line.text, voiceId, file);
+      const d = duration(file);
+      times.push({ t0: round(cursor), t1: round(cursor + d) });
+      parts.push(file, silence);
+      cursor += d + GAP;
+    }
+    const total = round(cursor - GAP);
+    const listFile = join(ttsDir, `${c.id}.txt`);
+    writeFileSync(listFile, parts.map((p) => `file '${p}'`).join('\n'));
+    const outRel = `audio/cases/${c.id}.mp3`;
+    const out = join(root, 'public', outRel);
+    mkdirSync(dirname(out), { recursive: true });
+    execFileSync('ffmpeg', [
+      '-hide_banner',
+      '-loglevel',
+      'error',
+      '-y',
+      '-f',
+      'concat',
+      '-safe',
+      '0',
+      '-i',
+      listFile,
+      '-af',
+      'loudnorm',
+      '-ac',
+      '1',
+      '-ar',
+      '22050',
+      '-b:a',
+      '32k',
+      out,
+    ]);
+    rmSync(listFile);
+    outCases.push({
+      ...c,
+      synthetic: true,
+      audio: outRel,
+      durationSec: total,
+      lines: c.lines.map((l, i) => ({
+        id: `c${i + 1}`,
+        speaker: l.speaker,
+        text: l.text,
+        time: mmss(times[i]!.t0),
+        t0: times[i]!.t0,
+        t1: times[i]!.t1,
+      })),
+    });
+    console.log(`✓ ${c.id} (${total}s)`);
+  }
+  writeFileSync(join(root, 'data/cases.json'), JSON.stringify(outCases, null, 2) + '\n');
+  console.log(`data/cases.json: ${outCases.length} vaka yazıldı`);
+}
+
+function mmss(sec: number): string {
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+
 async function main() {
+  if (process.argv.includes('--cases')) return generateCases();
   const totalChars = scripts.reduce(
     (n, s) => n + s.lines.reduce((m, l) => m + l.text.length, 0),
     0,

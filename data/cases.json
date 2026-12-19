@@ -1,1 +1,1425 @@
-[]
+[
+  {
+    "id": "mf-syn-01",
+    "title": {
+      "tr": "Yanlış pist readback'i",
+      "en": "Wrong runway readback"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic airport, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot pist numarasını okumadı; talimat yanlış pistte uygulandı.",
+      "en": "[SYNTHETIC, TRAINING] Pilot did not read back the runway; instruction applied to the wrong runway."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Trainee one two three, taxi to runway three five left via Charlie, hold short of runway three five left.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 6.74
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Taxi to runway three five left via Charlie, Trainee one two three.",
+        "time": "00:07",
+        "t0": 7.54,
+        "t1": 11.28
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Trainee one two three, readback correct.",
+        "time": "00:12",
+        "t0": 12.08,
+        "t1": 14.43
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Roger, taxiing.",
+        "time": "00:15",
+        "t0": 15.23,
+        "t1": 16.69
+      }
+    ],
+    "breakdownLineId": "c2",
+    "questions": [
+      {
+        "id": "mf-syn-01-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi readback eksikti?",
+          "en": "Which part of the readback was missing?"
+        },
+        "answer": "Pist ve hold short ifadesi / Runway and hold-short phrase"
+      }
+    ],
+    "lessons": {
+      "tr": [
+        "Pist ve dur talimatı her zaman okunur.",
+        "Readback'te pist numarası ve dur talimatı eksik kalmamalı."
+      ],
+      "en": [
+        "Runway and hold-short instructions must always be read back.",
+        "Do not omit the runway number or hold-short phrase."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-01.mp3",
+    "durationSec": 16.69
+  },
+  {
+    "id": "mf-syn-02",
+    "title": {
+      "tr": "Yükseklik sapması",
+      "en": "Altitude deviation"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic approach, middle-east",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot verilen irtifayı okumadı, uçak alçalmaya devam etti.",
+      "en": "[SYNTHETIC, TRAINING] Pilot did not read back the altitude; aircraft continued descending."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Two Four Eight, descend and maintain four thousand.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.03
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Descending, Two Four Eight.",
+        "time": "00:03",
+        "t0": 3.83,
+        "t1": 5.53
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Two Four Eight, confirm altitude four thousand?",
+        "time": "00:06",
+        "t0": 6.33,
+        "t1": 8.99
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Confirm, descending four thousand.",
+        "time": "00:09",
+        "t0": 9.79,
+        "t1": 12.04
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-02-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Pilot irtifa talimatını neden okumalıydı?",
+          "en": "Why should the pilot have read back the altitude?"
+        },
+        "answer": "İrtifa talimatı readback zorunlu / Altitude instructions require readback"
+      }
+    ],
+    "lessons": {
+      "tr": ["İrtifa talimatları okunur.", "Kontrol 'confirm' ile doğrulanır."],
+      "en": ["Altitude instructions are read back.", "Controllers verify with 'confirm'."]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-02.mp3",
+    "durationSec": 12.04
+  },
+  {
+    "id": "mf-syn-03",
+    "title": {
+      "tr": "Frekans karışıklığı",
+      "en": "Frequency confusion"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic departure, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot yanlış frekansa geçti, kalkış kontrolü bağlantı kuramadı.",
+      "en": "[SYNTHETIC, TRAINING] Pilot tuned the wrong frequency; departure control could not establish contact."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Five Five Niner, contact departure one two one decimal niner.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 4.52
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Contact departure one two one decimal niner, Five Five Niner.",
+        "time": "00:05",
+        "t0": 5.32,
+        "t1": 8.82
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Five Five Niner, check frequency, I am not hearing you.",
+        "time": "00:09",
+        "t0": 9.62,
+        "t1": 12.88
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Sorry, switching now.",
+        "time": "00:13",
+        "t0": 13.68,
+        "t1": 15.1
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-03-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi frekans okunmalıydı?",
+          "en": "Which frequency should have been read back?"
+        },
+        "answer": "121.9"
+      }
+    ],
+    "lessons": {
+      "tr": ["Frekans değişimi okunur ve doğrulanır.", "Frekansı çevirdikten sonra kontrol et."],
+      "en": ["Frequency changes are read back and verified.", "Check the frequency after tuning."]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-03.mp3",
+    "durationSec": 15.1
+  },
+  {
+    "id": "mf-syn-04",
+    "title": {
+      "tr": "Dur talimatı ihlali",
+      "en": "Hold-short violation"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic taxi, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot pist önünde durmadı; kontrol uyarı verdi.",
+      "en": "[SYNTHETIC, TRAINING] Pilot did not stop at the hold-short line; controller issued a warning."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Seven Seven Two, hold short of runway two seven left.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.87
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Hold short two seven left, Seven Seven Two.",
+        "time": "00:04",
+        "t0": 4.67,
+        "t1": 7.23
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Seven Seven Two, stop, you are crossing the hold-short line.",
+        "time": "00:08",
+        "t0": 8.03,
+        "t1": 11.94
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Stopping, sorry.",
+        "time": "00:12",
+        "t0": 12.74,
+        "t1": 14.1
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-04-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi komut ihlal edildi?",
+          "en": "Which instruction was violated?"
+        },
+        "answer": "Pist önünde dur / Hold short of the runway"
+      }
+    ],
+    "lessons": {
+      "tr": [
+        "Dur talimatı pist girişinden önce uygulanır.",
+        "Hold-short ihlali ciddi bir risktir."
+      ],
+      "en": [
+        "Hold-short instructions are obeyed before the runway.",
+        "A hold-short violation is a serious risk."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-04.mp3",
+    "durationSec": 14.1
+  },
+  {
+    "id": "mf-syn-05",
+    "title": {
+      "tr": "Heading yanlış duyuldu",
+      "en": "Heading misheard"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic approach, east-asia",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot 210 yerine 120 heading'ini uyguladı.",
+      "en": "[SYNTHETIC, TRAINING] Pilot flew heading 120 instead of 210."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Eight Four Six, turn left heading two one zero.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.19
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Turn right heading one two zero, Eight Four Six.",
+        "time": "00:03",
+        "t0": 3.99,
+        "t1": 7.36
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Eight Four Six, negative, left heading two one zero.",
+        "time": "00:08",
+        "t0": 8.16,
+        "t1": 11.24
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Turning left heading two one zero.",
+        "time": "00:12",
+        "t0": 12.04,
+        "t1": 14.1
+      }
+    ],
+    "breakdownLineId": "c2",
+    "questions": [
+      {
+        "id": "mf-syn-05-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Pilot hangi kelimeyi yanlış okudu?",
+          "en": "Which word did the pilot read incorrectly?"
+        },
+        "answer": "Yön (left/right) ve heading / Direction (left/right) and heading"
+      }
+    ],
+    "lessons": {
+      "tr": [
+        "Yön ve heading birlikte okunur.",
+        "Yanlış readback'te kontrol 'negative' ile düzeltilir."
+      ],
+      "en": [
+        "Direction and heading are read back together.",
+        "Correct a wrong readback with 'negative'."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-05.mp3",
+    "durationSec": 14.1
+  },
+  {
+    "id": "mf-syn-06",
+    "title": {
+      "tr": "Pist girişi izni eksik",
+      "en": "Runway entry without clearance"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic tower, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot izin beklemeden pist girişi yaptı.",
+      "en": "[SYNTHETIC, TRAINING] Pilot entered the runway without a clearance."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Three Six Two, hold position, traffic on final.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.32
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Holding position, Three Six Two.",
+        "time": "00:04",
+        "t0": 4.12,
+        "t1": 6.42
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Three Six Two, cleared to line up runway three five left.",
+        "time": "00:07",
+        "t0": 7.22,
+        "t1": 10.61
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Lining up, runway three five left.",
+        "time": "00:11",
+        "t0": 11.41,
+        "t1": 13.48
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-06-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Pilot hangi izni beklemeliydi?",
+          "en": "Which clearance should the pilot have waited for?"
+        },
+        "answer": "Pist girişi izni / Runway entry clearance"
+      }
+    ],
+    "lessons": {
+      "tr": [
+        "Pist girişi için açık izin beklenir.",
+        "Trafik bekleme talimatında pistte pozisyon alınmaz."
+      ],
+      "en": [
+        "Wait for an explicit runway entry clearance.",
+        "Do not enter the runway on a hold-position instruction."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-06.mp3",
+    "durationSec": 13.48
+  },
+  {
+    "id": "mf-syn-07",
+    "title": {
+      "tr": "Squawk kodu kayması",
+      "en": "Squawk code mismatch"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic departure, middle-east",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot yanlış transponder kodunu girdi; radar takip zor oldu.",
+      "en": "[SYNTHETIC, TRAINING] Pilot set the wrong transponder code; radar tracking was difficult."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Nine Zero One, squawk four two one one.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.45
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Squawking four two one two, Nine Zero One.",
+        "time": "00:04",
+        "t0": 4.25,
+        "t1": 7.15
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Nine Zero One, verify squawk four two one one.",
+        "time": "00:07",
+        "t0": 7.95,
+        "t1": 11.34
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Correcting, four two one one.",
+        "time": "00:12",
+        "t0": 12.14,
+        "t1": 14.21
+      }
+    ],
+    "breakdownLineId": "c2",
+    "questions": [
+      {
+        "id": "mf-syn-07-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi kod yanlış okundu?",
+          "en": "Which code was read incorrectly?"
+        },
+        "answer": "4211 yerine 4212 / 4212 instead of 4211"
+      }
+    ],
+    "lessons": {
+      "tr": [
+        "Squawk kodları tek tek okunur ve doğrulanır.",
+        "Kontrolör 'verify' ile kodu teyit eder."
+      ],
+      "en": [
+        "Squawk codes are read back digit by digit.",
+        "The controller confirms the code with 'verify'."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-07.mp3",
+    "durationSec": 14.21
+  },
+  {
+    "id": "mf-syn-08",
+    "title": {
+      "tr": "Taksi rotası karışıklığı",
+      "en": "Taxi route confusion"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic ground, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot yanlış taksi yolunu takip etti.",
+      "en": "[SYNTHETIC, TRAINING] Pilot followed the wrong taxiway."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Four Four Zero, taxi to runway three five right via Delta, hold short of Golf.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 5.17
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Taxi runway three five right via Echo, Four Four Zero.",
+        "time": "00:05",
+        "t0": 5.97,
+        "t1": 10.36
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Four Four Zero, negative, via Delta.",
+        "time": "00:11",
+        "t0": 11.16,
+        "t1": 13.46
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Via Delta, Four Four Zero.",
+        "time": "00:14",
+        "t0": 14.26,
+        "t1": 15.91
+      }
+    ],
+    "breakdownLineId": "c2",
+    "questions": [
+      {
+        "id": "mf-syn-08-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Pilot hangi taksi yolunu yanlış okudu?",
+          "en": "Which taxiway did the pilot read incorrectly?"
+        },
+        "answer": "Delta yerine Echo / Echo instead of Delta"
+      }
+    ],
+    "lessons": {
+      "tr": ["Taksi rotası harf harf okunur.", "Yanlış readback 'negative' ile düzeltilir."],
+      "en": [
+        "Taxi routes are read back letter by letter.",
+        "Correct a wrong readback with 'negative'."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-08.mp3",
+    "durationSec": 15.91
+  },
+  {
+    "id": "mf-syn-09",
+    "title": {
+      "tr": "Kalkış izni çakışması",
+      "en": "Departure clearance conflict"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic tower, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] İki uçak aynı pistte kalkış izni bekledi; sıra karıştı.",
+      "en": "[SYNTHETIC, TRAINING] Two aircraft waited for departure on the same runway; order got confused."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Six Six One, cleared for takeoff runway two seven left.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.87
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff two seven left, Six Six One.",
+        "time": "00:04",
+        "t0": 4.67,
+        "t1": 7.88
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Six Six One, hold, traffic on final.",
+        "time": "00:08",
+        "t0": 8.68,
+        "t1": 11.16
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Stopping, Six Six One.",
+        "time": "00:11",
+        "t0": 11.96,
+        "t1": 13.66
+      }
+    ],
+    "breakdownLineId": "c3",
+    "questions": [
+      {
+        "id": "mf-syn-09-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Kontrol neden durdurma verdi?",
+          "en": "Why did the controller issue a hold?"
+        },
+        "answer": "Final'de trafik / Traffic on final"
+      }
+    ],
+    "lessons": {
+      "tr": [
+        "Kalkış izni verildikten sonra trafik durumu sürekli izlenir.",
+        "Durdurma talimatı net okunur."
+      ],
+      "en": ["Monitor traffic after a takeoff clearance.", "Read back stop instructions clearly."]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-09.mp3",
+    "durationSec": 13.66
+  },
+  {
+    "id": "mf-syn-10",
+    "title": {
+      "tr": "Ses kesintisi",
+      "en": "Radio breakup"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic approach, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Telsiz kesildi; pilot son talimatı tekrar etmeden uçtu.",
+      "en": "[SYNTHETIC, TRAINING] Radio broke up; pilot flew without repeating the last instruction."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Two Two Two, expect ILS approach runway three zero, say intentions.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 5.54
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Two Two Two, say again, you broke up.",
+        "time": "00:06",
+        "t0": 6.34,
+        "t1": 8.58
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Two Two Two, expect ILS runway three zero.",
+        "time": "00:09",
+        "t0": 9.38,
+        "t1": 12.52
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Expect ILS runway three zero, Two Two Two.",
+        "time": "00:13",
+        "t0": 13.32,
+        "t1": 16.53
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-10-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Pilot neden tekrar istedi?",
+          "en": "Why did the pilot ask for a repeat?"
+        },
+        "answer": "Telsiz kesildi / Radio broke up"
+      }
+    ],
+    "lessons": {
+      "tr": ["Eksik talimatta 'say again' kullanılır.", "Talimat tekrar okunarak doğrulanır."],
+      "en": [
+        "Use 'say again' for missing instructions.",
+        "Confirm the instruction by reading it back."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-10.mp3",
+    "durationSec": 16.53
+  },
+  {
+    "id": "mf-syn-11",
+    "title": {
+      "tr": "Acil durum sinyali yanlış",
+      "en": "Emergency squawk misuse"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic en-route, middle-east",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot yanlışlıkla acil kod girdi; kontrol doğrulama yaptı.",
+      "en": "[SYNTHETIC, TRAINING] Pilot mistakenly set an emergency code; the controller verified."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Six Two Four, squawk status?",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 2.3
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Squawking seven seven zero zero, Six Two Four.",
+        "time": "00:03",
+        "t0": 3.1,
+        "t1": 6.6
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Six Two Four, confirm emergency?",
+        "time": "00:07",
+        "t0": 7.4,
+        "t1": 9.33
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Negative, squawk error, correcting to two four one one.",
+        "time": "00:10",
+        "t0": 10.13,
+        "t1": 13.4
+      }
+    ],
+    "breakdownLineId": "c2",
+    "questions": [
+      {
+        "id": "mf-syn-11-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Yanlış kod hangisiydi?",
+          "en": "Which code was wrong?"
+        },
+        "answer": "7700"
+      }
+    ],
+    "lessons": {
+      "tr": [
+        "Acil kodlar (7700/7600/7500) yalnızca gerçek durumda kullanılır.",
+        "Yanlış kod kontrolle hemen düzeltilir."
+      ],
+      "en": [
+        "Emergency codes (7700/7600/7500) are used only in a real emergency.",
+        "Correct a wrong code immediately after verification."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-11.mp3",
+    "durationSec": 13.4
+  },
+  {
+    "id": "mf-syn-12",
+    "title": {
+      "tr": "Görüş azaldı, taksi",
+      "en": "Low visibility taxi"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic ground, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Görüş düştü; pilot dur talimatını uygulamadan ilerledi.",
+      "en": "[SYNTHETIC, TRAINING] Visibility dropped; pilot continued without stopping at the instruction."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Seven Three Nine, continue taxi via Alpha, hold short of runway one six.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 5.41
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Continue via Alpha, Seven Three Nine.",
+        "time": "00:06",
+        "t0": 6.21,
+        "t1": 8.77
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Seven Three Nine, stop, hold short of one six.",
+        "time": "00:09",
+        "t0": 9.57,
+        "t1": 12.34
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Stopped, Seven Three Nine.",
+        "time": "00:13",
+        "t0": 13.14,
+        "t1": 14.73
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-12-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi talimat geç uygulandı?",
+          "en": "Which instruction was applied late?"
+        },
+        "answer": "Dur talimatı / Hold-short instruction"
+      }
+    ],
+    "lessons": {
+      "tr": ["Düşük görüşte dur talimatı önceliklidir.", "Kontrolör durdurmayı açıkça söyler."],
+      "en": [
+        "In low visibility a hold-short instruction takes priority.",
+        "Controllers state stop instructions clearly."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-12.mp3",
+    "durationSec": 14.73
+  },
+  {
+    "id": "mf-syn-13",
+    "title": {
+      "tr": "Alçalma izni erken",
+      "en": "Premature descent"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic approach, europe",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot alçalma izni almadan alçaldı.",
+      "en": "[SYNTHETIC, TRAINING] Pilot descended without a descent clearance."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Eight Eight Zero, maintain flight level three three zero.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 4.39
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Maintain three three zero, Eight Eight Zero.",
+        "time": "00:05",
+        "t0": 5.19,
+        "t1": 8.04
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Eight Eight Zero, descend and maintain four thousand.",
+        "time": "00:08",
+        "t0": 8.84,
+        "t1": 12.62
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Descending four thousand, Eight Eight Zero.",
+        "time": "00:13",
+        "t0": 13.42,
+        "t1": 16.09
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-13-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi irtifa seviyesi okunmalıydı?",
+          "en": "Which altitude level should have been read back?"
+        },
+        "answer": "FL330 (üç üç sıfır) / FL330 (three three zero)"
+      }
+    ],
+    "lessons": {
+      "tr": ["İrtifa değişikliği yalnızca izinle yapılır.", "Seviye talimatı okunur."],
+      "en": ["Altitude changes are made only with clearance.", "Level instructions are read back."]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-13.mp3",
+    "durationSec": 16.09
+  },
+  {
+    "id": "mf-syn-14",
+    "title": {
+      "tr": "Trafik bilgisi eksik",
+      "en": "Traffic not acknowledged"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic tower, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Trafik uyarısı okunmadı, pilot iniş izni aldı.",
+      "en": "[SYNTHETIC, TRAINING] Traffic advisory was not acknowledged; pilot received landing clearance."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Five Two Eight, traffic two miles final, report in sight.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.63
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Five Two Eight.",
+        "time": "00:04",
+        "t0": 4.43,
+        "t1": 5.66
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Five Two Eight, cleared to land runway three zero.",
+        "time": "00:06",
+        "t0": 6.46,
+        "t1": 9.12
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Cleared to land three zero, Five Two Eight.",
+        "time": "00:09",
+        "t0": 9.92,
+        "t1": 12.88
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-14-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi uyarı okunmadı?",
+          "en": "Which advisory was not acknowledged?"
+        },
+        "answer": "Trafik, final'de iki mil / Traffic two miles final"
+      }
+    ],
+    "lessons": {
+      "tr": ["Trafik bilgisi 'in sight' ile doğrulanır.", "Uyarılar kısa da olsa okunur."],
+      "en": [
+        "Traffic information is confirmed with 'in sight'.",
+        "Acknowledge advisories even when short."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-14.mp3",
+    "durationSec": 12.88
+  },
+  {
+    "id": "mf-syn-15",
+    "title": {
+      "tr": "QNH yanlış okundu",
+      "en": "QNH misread"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic approach, middle-east",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot QNH değerini yanlış ayarladı; irtifa hatası oluştu.",
+      "en": "[SYNTHETIC, TRAINING] Pilot set the wrong QNH; an altitude error occurred."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Three Three Six, QNH one zero one three.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.55
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "QNH one zero one eight, Three Three Six.",
+        "time": "00:04",
+        "t0": 4.35,
+        "t1": 7.15
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Three Three Six, negative, QNH one zero one three.",
+        "time": "00:07",
+        "t0": 7.95,
+        "t1": 11.74
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "QNH one zero one three, Three Three Six.",
+        "time": "00:12",
+        "t0": 12.54,
+        "t1": 15.44
+      }
+    ],
+    "breakdownLineId": "c2",
+    "questions": [
+      {
+        "id": "mf-syn-15-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Pilot hangi değeri yanlış okudu?",
+          "en": "Which value did the pilot read incorrectly?"
+        },
+        "answer": "QNH 1013 yerine 1018 / QNH 1018 instead of 1013"
+      }
+    ],
+    "lessons": {
+      "tr": ["QNH okunur ve geri doğrulanır.", "Yanlış değer 'negative' ile düzeltilir."],
+      "en": ["QNH is read back and verified.", "Correct a wrong value with 'negative'."]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-15.mp3",
+    "durationSec": 15.44
+  },
+  {
+    "id": "mf-syn-16",
+    "title": {
+      "tr": "Rota değişikliği anlaşılmadı",
+      "en": "Route change misunderstood"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic departure, europe",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot direkt rota talimatını yanlış anladı.",
+      "en": "[SYNTHETIC, TRAINING] Pilot misunderstood a direct routing instruction."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Four Six Seven, proceed direct waypoint Bravo, then climb and maintain six thousand.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 5.9
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Proceed direct Charlie, climbing six thousand, Four Six Seven.",
+        "time": "00:06",
+        "t0": 6.7,
+        "t1": 9.92
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Four Six Seven, negative, proceed direct Bravo.",
+        "time": "00:10",
+        "t0": 10.72,
+        "t1": 14.09
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Direct Bravo, Four Six Seven.",
+        "time": "00:14",
+        "t0": 14.89,
+        "t1": 16.9
+      }
+    ],
+    "breakdownLineId": "c2",
+    "questions": [
+      {
+        "id": "mf-syn-16-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi nokta yanlış okundu?",
+          "en": "Which waypoint was read incorrectly?"
+        },
+        "answer": "Bravo yerine Charlie / Charlie instead of Bravo"
+      }
+    ],
+    "lessons": {
+      "tr": ["Nokta adları okunur ve doğrulanır.", "Yanlış nokta 'negative' ile düzeltilir."],
+      "en": [
+        "Waypoint names are read back and verified.",
+        "Correct a wrong waypoint with 'negative'."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-16.mp3",
+    "durationSec": 16.9
+  },
+  {
+    "id": "mf-syn-17",
+    "title": {
+      "tr": "Çift talimat çakışması",
+      "en": "Conflicting instructions"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic tower, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] İki farklı talimat aynı anda geldi; pilot birini uyguladı.",
+      "en": "[SYNTHETIC, TRAINING] Two conflicting instructions arrived at once; the pilot followed one."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic One Nine Four, turn right heading three six zero.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.13
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Turning right three six zero, One Nine Four.",
+        "time": "00:03",
+        "t0": 3.93,
+        "t1": 6.78
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "One Nine Four, disregard, turn left heading two seven zero.",
+        "time": "00:07",
+        "t0": 7.58,
+        "t1": 10.8
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Turning left two seven zero, One Nine Four.",
+        "time": "00:11",
+        "t0": 11.6,
+        "t1": 14.55
+      }
+    ],
+    "breakdownLineId": "c3",
+    "questions": [
+      {
+        "id": "mf-syn-17-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi talimat iptal edildi?",
+          "en": "Which instruction was cancelled?"
+        },
+        "answer": "Sağa dönüş (360) / Right turn (heading 360)"
+      }
+    ],
+    "lessons": {
+      "tr": ["İptal talimatı 'disregard' ile verilir.", "Yeni talimat okunarak teyit edilir."],
+      "en": [
+        "A cancellation is given with 'disregard'.",
+        "Read back the new instruction to confirm it."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-17.mp3",
+    "durationSec": 14.55
+  },
+  {
+    "id": "mf-syn-18",
+    "title": {
+      "tr": "Yanlış callsign",
+      "en": "Wrong callsign"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic ground, east-asia",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot başka bir uçağa ait talimatı uyguladı.",
+      "en": "[SYNTHETIC, TRAINING] Pilot followed an instruction meant for a different aircraft."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Two One Five, push back approved.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 2.72
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Push back approved, Two One Six.",
+        "time": "00:03",
+        "t0": 3.52,
+        "t1": 5.66
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Two One Five, negative, you are Two One Five.",
+        "time": "00:06",
+        "t0": 6.46,
+        "t1": 9.23
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Sorry, Two One Five.",
+        "time": "00:10",
+        "t0": 10.03,
+        "t1": 11.39
+      }
+    ],
+    "breakdownLineId": "c2",
+    "questions": [
+      {
+        "id": "mf-syn-18-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi callsign yanlış okundu?",
+          "en": "Which callsign was read incorrectly?"
+        },
+        "answer": "2116 yerine 2115 / 2116 instead of 2115"
+      }
+    ],
+    "lessons": {
+      "tr": ["Callsign her readback'te okunur.", "Callsign hatası hemen düzeltilir."],
+      "en": [
+        "The callsign is read back in every readback.",
+        "Correct a callsign error immediately."
+      ]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-18.mp3",
+    "durationSec": 11.39
+  },
+  {
+    "id": "mf-syn-19",
+    "title": {
+      "tr": "Pist önünde bekleme ihlali",
+      "en": "Holding point incursion"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic taxi, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot bekleme noktasını geçti, kontrol uyardı.",
+      "en": "[SYNTHETIC, TRAINING] Pilot passed the holding point; the controller issued a warning."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Six Five Zero, hold position at Bravo.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 3.19
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Holding Bravo, Six Five Zero.",
+        "time": "00:03",
+        "t0": 3.99,
+        "t1": 5.92
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Six Five Zero, continue to taxi, you are past Bravo.",
+        "time": "00:06",
+        "t0": 6.72,
+        "t1": 10.46
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Sorry, stopping now.",
+        "time": "00:11",
+        "t0": 11.26,
+        "t1": 12.9
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-19-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Hangi nokta da durulmalıydı?",
+          "en": "Where should the aircraft have stopped?"
+        },
+        "answer": "Bravo"
+      }
+    ],
+    "lessons": {
+      "tr": [
+        "Bekleme noktası yazılı talimat olarak takip edilir.",
+        "Pozisyon hatası hemen bildirilir."
+      ],
+      "en": ["Follow holding point instructions exactly.", "Report a position error immediately."]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-19.mp3",
+    "durationSec": 12.9
+  },
+  {
+    "id": "mf-syn-20",
+    "title": {
+      "tr": "Son talimat tekrarlanmadı",
+      "en": "Last instruction not repeated"
+    },
+    "date": "2026-12-19",
+    "location": "Synthetic approach, north-america",
+    "sourceId": "faa-jo-7110-65",
+    "summary": {
+      "tr": "[SENTETİK, EĞİTİM AMAÇLI] Pilot son talimatı tekrarlamadı; kontrol yeniden sordu.",
+      "en": "[SYNTHETIC, TRAINING] Pilot did not repeat the last instruction; the controller asked again."
+    },
+    "lines": [
+      {
+        "id": "c1",
+        "speaker": "ATC",
+        "text": "Synthetic Two Eight Four, reduce speed two five zero knots, expect vectors.",
+        "time": "00:00",
+        "t0": 0,
+        "t1": 4.7
+      },
+      {
+        "id": "c2",
+        "speaker": "PILOT",
+        "text": "Two Eight Four.",
+        "time": "00:05",
+        "t0": 5.5,
+        "t1": 6.63
+      },
+      {
+        "id": "c3",
+        "speaker": "ATC",
+        "text": "Two Eight Four, confirm speed two five zero?",
+        "time": "00:07",
+        "t0": 7.43,
+        "t1": 9.78
+      },
+      {
+        "id": "c4",
+        "speaker": "PILOT",
+        "text": "Confirm, two five zero, Two Eight Four.",
+        "time": "00:10",
+        "t0": 10.58,
+        "t1": 13.29
+      }
+    ],
+    "breakdownLineId": "c1",
+    "questions": [
+      {
+        "id": "mf-syn-20-q1",
+        "kind": "breakdown",
+        "q": {
+          "tr": "Pilot hangi talimatı okumadı?",
+          "en": "Which instruction was not read back?"
+        },
+        "answer": "Hız talimatı (250 knot) / Speed instruction (250 knots)"
+      }
+    ],
+    "lessons": {
+      "tr": ["Hız talimatları okunur.", "Kısa 'roger' okuma yerine geçmez."],
+      "en": ["Speed instructions are read back.", "A short 'roger' is not a readback."]
+    },
+    "status": "draft",
+    "synthetic": true,
+    "audio": "audio/cases/mf-syn-20.mp3",
+    "durationSec": 13.29
+  }
+]
