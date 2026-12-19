@@ -228,10 +228,14 @@ async function main() {
 
   const silence = ensureSilence();
   const clips: unknown[] = [];
+  // Metin değiştiyse onay sıfırlanır: onaylanmış transkript yeni metinle geçerli sayılmaz.
+  const textSame = (id: string, lines: { text: string }[]) =>
+    JSON.stringify(previous.get(id)?.lines?.map((l) => l.text)) ===
+    JSON.stringify(lines.map((l) => l.text));
   // Onay durumu korunur: Kaan'ın onayladığı kesitler üretimde 'draft'a dönmez.
   const previous = new Map<
     string,
-    { status?: string; transcriptStatus?: string; questions?: unknown }
+    { status?: string; transcriptStatus?: string; questions?: unknown; lines?: { text: string }[] }
   >(
     (JSON.parse(readFileSync(join(root, 'data/clips.json'), 'utf8')) as { id: string }[]).map(
       (c) => [c.id, c as never],
@@ -277,8 +281,10 @@ async function main() {
       audio: outRel,
       durationSec: total,
       difficulty: s.difficulty,
-      transcriptStatus: previous.get(s.id)?.transcriptStatus ?? 'draft',
-      status: previous.get(s.id)?.status ?? 'draft',
+      transcriptStatus: textSame(s.id, s.lines)
+        ? (previous.get(s.id)?.transcriptStatus ?? 'draft')
+        : 'draft',
+      status: textSame(s.id, s.lines) ? (previous.get(s.id)?.status ?? 'draft') : 'draft',
       lines: s.lines.map((l, i) => ({
         id: `l${i + 1}`,
         t0: times[i]!.t0,

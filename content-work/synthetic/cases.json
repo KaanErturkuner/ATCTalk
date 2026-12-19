@@ -15,17 +15,17 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Trainee one two three, taxi to runway three five left via Charlie, hold short of runway three five left.",
+        "text": "American one two three, taxi to runway three five left via Charlie, hold short of runway three five left.",
         "time": "--"
       },
       {
         "speaker": "PILOT",
-        "text": "Taxi to runway three five left via Charlie, Trainee one two three.",
+        "text": "Taxi to runway three five left via Charlie, American one two three.",
         "time": "--"
       },
       {
         "speaker": "ATC",
-        "text": "Trainee one two three, readback correct.",
+        "text": "American one two three, readback correct.",
         "time": "--"
       },
       {
@@ -56,7 +56,7 @@
         "Do not omit the runway number or hold-short phrase."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-01-s1",
@@ -148,7 +148,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Two Four Eight, descend and maintain four thousand.",
+        "text": "Two Four Eight, descend and maintain four thousand.",
         "time": "--"
       },
       {
@@ -189,7 +189,7 @@
         "Controllers verify with 'confirm'."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-02-s1",
@@ -286,7 +286,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Five Five Niner, contact departure one two one decimal niner.",
+        "text": "Five Five Niner, contact departure one two one decimal niner.",
         "time": "--"
       },
       {
@@ -327,7 +327,7 @@
         "Check the frequency after tuning."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-03-s1",
@@ -418,7 +418,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Seven Seven Two, hold short of runway two seven left.",
+        "text": "Seven Seven Two, hold short of runway two seven left.",
         "time": "--"
       },
       {
@@ -459,7 +459,7 @@
         "A hold-short violation is a serious risk."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-04-s1",
@@ -548,7 +548,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Eight Four Six, turn left heading two one zero.",
+        "text": "Eight Four Six, turn left heading two one zero.",
         "time": "--"
       },
       {
@@ -589,7 +589,7 @@
         "Correct a wrong readback with 'negative'."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-05-s1",
@@ -677,7 +677,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Three Six Two, hold position, traffic on final.",
+        "text": "Three Six Two, hold position, traffic on final.",
         "time": "--"
       },
       {
@@ -718,7 +718,7 @@
         "Do not enter the runway on a hold-position instruction."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-06-s1",
@@ -807,7 +807,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Nine Zero One, squawk four two one one.",
+        "text": "Nine Zero One, squawk four two one one.",
         "time": "--"
       },
       {
@@ -848,7 +848,7 @@
         "The controller confirms the code with 'verify'."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-07-s1",
@@ -935,7 +935,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Four Four Zero, taxi to runway three five right via Delta, hold short of Golf.",
+        "text": "Four Four Zero, taxi to runway three five right via Delta, hold short of Golf.",
         "time": "--"
       },
       {
@@ -976,7 +976,7 @@
         "Correct a wrong readback with 'negative'."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-08-s1",
@@ -1061,7 +1061,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Six Six One, cleared for takeoff runway two seven left.",
+        "text": "Six Six One, cleared for takeoff runway two seven left.",
         "time": "--"
       },
       {
@@ -1102,7 +1102,7 @@
         "Read back stop instructions clearly."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-09-s1",
@@ -1195,7 +1195,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Two Two Two, expect ILS approach runway three zero, say intentions.",
+        "text": "Two Two Two, expect ILS approach runway three zero, say intentions.",
         "time": "--"
       },
       {
@@ -1236,7 +1236,7 @@
         "Confirm the instruction by reading it back."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-10-s1",
@@ -1327,7 +1327,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Six Two Four, squawk status?",
+        "text": "Six Two Four, squawk status?",
         "time": "--"
       },
       {
@@ -1368,7 +1368,7 @@
         "Correct a wrong code immediately after verification."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-11-s1",
@@ -1457,7 +1457,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Seven Three Nine, continue taxi via Alpha, hold short of runway one six.",
+        "text": "Seven Three Nine, continue taxi via Alpha, hold short of runway one six.",
         "time": "--"
       },
       {
@@ -1498,7 +1498,7 @@
         "Controllers state stop instructions clearly."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-12-s1",
@@ -1588,7 +1588,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Eight Eight Zero, maintain flight level three three zero.",
+        "text": "Eight Eight Zero, maintain flight level three three zero.",
         "time": "--"
       },
       {
@@ -1629,7 +1629,7 @@
         "Level instructions are read back."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-13-s1",
@@ -1718,7 +1718,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Five Two Eight, traffic two miles final, report in sight.",
+        "text": "Five Two Eight, traffic two miles final, report in sight.",
         "time": "--"
       },
       {
@@ -1759,7 +1759,7 @@
         "Acknowledge advisories even when short."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-14-s1",
@@ -1853,7 +1853,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Three Three Six, QNH one zero one three.",
+        "text": "Three Three Six, QNH one zero one three.",
         "time": "--"
       },
       {
@@ -1894,7 +1894,7 @@
         "Correct a wrong value with 'negative'."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-15-s1",
@@ -1977,7 +1977,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Four Six Seven, proceed direct waypoint Bravo, then climb and maintain six thousand.",
+        "text": "Four Six Seven, proceed direct waypoint Bravo, then climb and maintain six thousand.",
         "time": "--"
       },
       {
@@ -2018,7 +2018,7 @@
         "Correct a wrong waypoint with 'negative'."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-16-s1",
@@ -2107,7 +2107,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic One Nine Four, turn right heading three six zero.",
+        "text": "One Nine Four, turn right heading three six zero.",
         "time": "--"
       },
       {
@@ -2148,7 +2148,7 @@
         "Read back the new instruction to confirm it."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-17-s1",
@@ -2237,7 +2237,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Two One Five, push back approved.",
+        "text": "Two One Five, push back approved.",
         "time": "--"
       },
       {
@@ -2278,7 +2278,7 @@
         "Correct a callsign error immediately."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-18-s1",
@@ -2366,7 +2366,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Six Five Zero, hold position at Bravo.",
+        "text": "Six Five Zero, hold position at Bravo.",
         "time": "--"
       },
       {
@@ -2407,7 +2407,7 @@
         "Report a position error immediately."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-19-s1",
@@ -2493,7 +2493,7 @@
     "lines": [
       {
         "speaker": "ATC",
-        "text": "Synthetic Two Eight Four, reduce speed two five zero knots, expect vectors.",
+        "text": "Two Eight Four, reduce speed two five zero knots, expect vectors.",
         "time": "--"
       },
       {
@@ -2534,7 +2534,7 @@
         "A short 'roger' is not a readback."
       ]
     },
-    "status": "approved",
+    "status": "draft",
     "steps": [
       {
         "id": "mf-syn-20-s1",

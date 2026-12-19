@@ -8,21 +8,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KATL/katl-syn-gnd-01.mp3",
-    "durationSec": 40.31,
+    "durationSec": 55.89,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.8,
+        "t1": 7.99,
         "speaker": "ATC",
-        "text": "November seven three one two Alpha, Atlanta Ground, taxi to runway three five left via Charlie, hold short of runway three five left.",
+        "text": "Delta seven three one two, Atlanta Ground, taxi to runway three five left via Charlie, hold short of runway three five left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7312A"
+            "value": "Delta 7312"
           },
           {
             "type": "runway",
@@ -40,21 +40,21 @@
       },
       {
         "id": "l2",
-        "t0": 9.6,
-        "t1": 16.87,
+        "t0": 8.79,
+        "t1": 15.82,
         "speaker": "PILOT",
-        "text": "Taxi to runway three five left via Charlie, hold short of runway three five left, November seven three one two Alpha."
+        "text": "Taxi to runway three five left via Charlie, hold short of runway three five left, Delta seven three one two."
       },
       {
         "id": "l3",
-        "t0": 17.67,
-        "t1": 23.15,
+        "t0": 16.62,
+        "t1": 20.72,
         "speaker": "ATC",
-        "text": "November seven three one two Alpha, contact tower one two four point five.",
+        "text": "Delta seven three one two, contact tower one two four point five.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7312A"
+            "value": "Delta 7312"
           },
           {
             "type": "frequency",
@@ -64,21 +64,21 @@
       },
       {
         "id": "l4",
-        "t0": 23.95,
-        "t1": 29.25,
+        "t0": 21.52,
+        "t1": 25.81,
         "speaker": "PILOT",
-        "text": "Contact tower one two four point five, November seven three one two Alpha."
+        "text": "Contact tower one two four point five, Delta seven three one two."
       },
       {
         "id": "l5",
-        "t0": 30.05,
-        "t1": 36.19,
+        "t0": 26.61,
+        "t1": 31.78,
         "speaker": "ATC",
-        "text": "November seven three one two Alpha, hold position, traffic on final runway three five left.",
+        "text": "Delta seven three one two, hold position, traffic on final runway three five left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7312A"
+            "value": "Delta 7312"
           },
           {
             "type": "holdShort",
@@ -88,10 +88,38 @@
       },
       {
         "id": "l6",
-        "t0": 36.99,
-        "t1": 40.31,
+        "t0": 32.58,
+        "t1": 35.35,
         "speaker": "PILOT",
-        "text": "Hold position, November seven three one two Alpha."
+        "text": "Hold position, Delta seven three one two."
+      },
+      {
+        "id": "l7",
+        "t0": 36.15,
+        "t1": 41.08,
+        "speaker": "ATC",
+        "text": "Delta seven three one two, cross runway three five left, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 41.88,
+        "t1": 46.17,
+        "speaker": "PILOT",
+        "text": "Cross runway three five left, hold position, Delta seven three one two."
+      },
+      {
+        "id": "l9",
+        "t0": 46.97,
+        "t1": 51.36,
+        "speaker": "ATC",
+        "text": "Delta seven three one two, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 52.16,
+        "t1": 55.89,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Delta seven three one two."
       }
     ],
     "questions": [
@@ -120,7 +148,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N7312A"
+        "answer": "Delta 7312"
       },
       {
         "id": "katl-syn-gnd-01-q4",
@@ -156,21 +184,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KATL/katl-syn-twr-02.mp3",
-    "durationSec": 38.01,
+    "durationSec": 55.29,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.13,
+        "t1": 7.03,
         "speaker": "ATC",
-        "text": "November four two seven eight Tango, Atlanta Tower, runway one eight left, cleared for takeoff, wind two seven zero at six.",
+        "text": "United four two seven eight, Atlanta Tower, runway one eight left, cleared for takeoff, wind two seven zero at six.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N4278T"
+            "value": "United 4278"
           },
           {
             "type": "runway",
@@ -190,21 +218,21 @@
       },
       {
         "id": "l2",
-        "t0": 7.93,
-        "t1": 12.82,
+        "t0": 7.83,
+        "t1": 12.71,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway one eight left, November four two seven eight Tango."
+        "text": "Cleared for takeoff runway one eight left, United four two seven eight."
       },
       {
         "id": "l3",
-        "t0": 13.62,
-        "t1": 19.94,
+        "t0": 13.51,
+        "t1": 20.07,
         "speaker": "ATC",
-        "text": "November four two seven eight Tango, turn left heading one eight zero, contact departure one two four point five.",
+        "text": "United four two seven eight, turn left heading one eight zero, contact departure one two four point five.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N4278T"
+            "value": "United 4278"
           },
           {
             "type": "heading",
@@ -218,21 +246,21 @@
       },
       {
         "id": "l4",
-        "t0": 20.74,
-        "t1": 27.87,
+        "t0": 20.87,
+        "t1": 27.29,
         "speaker": "PILOT",
-        "text": "Left heading one eight zero, contact departure one two four point five, November four two seven eight Tango."
+        "text": "Left heading one eight zero, contact departure one two four point five, United four two seven eight."
       },
       {
         "id": "l5",
-        "t0": 28.67,
-        "t1": 32.82,
+        "t0": 28.09,
+        "t1": 32.12,
         "speaker": "ATC",
-        "text": "November four two seven eight Tango, climb and maintain four thousand feet.",
+        "text": "United four two seven eight, climb and maintain four thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N4278T"
+            "value": "United 4278"
           },
           {
             "type": "altitude",
@@ -242,10 +270,38 @@
       },
       {
         "id": "l6",
-        "t0": 33.62,
-        "t1": 38.01,
+        "t0": 32.92,
+        "t1": 37.36,
         "speaker": "PILOT",
-        "text": "Climb and maintain four thousand feet, November four two seven eight Tango."
+        "text": "Climb and maintain four thousand feet, United four two seven eight."
+      },
+      {
+        "id": "l7",
+        "t0": 38.16,
+        "t1": 41.61,
+        "speaker": "ATC",
+        "text": "United four two seven eight, line up and wait runway one eight left."
+      },
+      {
+        "id": "l8",
+        "t0": 42.41,
+        "t1": 47.34,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway one eight left, United four two seven eight."
+      },
+      {
+        "id": "l9",
+        "t0": 48.14,
+        "t1": 50.94,
+        "speaker": "ATC",
+        "text": "United four two seven eight, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 51.74,
+        "t1": 55.29,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, United four two seven eight."
       }
     ],
     "questions": [
@@ -274,7 +330,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N4278T"
+        "answer": "United 4278"
       },
       {
         "id": "katl-syn-twr-02-q4",
@@ -328,21 +384,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KATL/katl-syn-dep-03.mp3",
-    "durationSec": 32.6,
+    "durationSec": 46.83,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.53,
+        "t1": 6.06,
         "speaker": "ATC",
-        "text": "November three two eight zero Sierra, Atlanta Departure, radar contact, climb and maintain six thousand feet.",
+        "text": "American three two eight zero, Atlanta Departure, radar contact, climb and maintain six thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N3280S"
+            "value": "American 3280"
           },
           {
             "type": "altitude",
@@ -352,21 +408,21 @@
       },
       {
         "id": "l2",
-        "t0": 7.33,
-        "t1": 12.27,
+        "t0": 6.86,
+        "t1": 11.01,
         "speaker": "PILOT",
-        "text": "Climb and maintain six thousand feet, November three two eight zero Sierra."
+        "text": "Climb and maintain six thousand feet, American three two eight zero."
       },
       {
         "id": "l3",
-        "t0": 13.07,
-        "t1": 17.77,
+        "t0": 11.81,
+        "t1": 15.63,
         "speaker": "ATC",
-        "text": "November three two eight zero Sierra, turn right heading two one zero.",
+        "text": "American three two eight zero, turn right heading two one zero.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N3280S"
+            "value": "American 3280"
           },
           {
             "type": "heading",
@@ -376,21 +432,21 @@
       },
       {
         "id": "l4",
-        "t0": 18.57,
-        "t1": 22.96,
+        "t0": 16.43,
+        "t1": 19.88,
         "speaker": "PILOT",
-        "text": "Right heading two one zero, November three two eight zero Sierra."
+        "text": "Right heading two one zero, American three two eight zero."
       },
       {
         "id": "l5",
-        "t0": 23.76,
-        "t1": 27.99,
+        "t0": 20.68,
+        "t1": 24.23,
         "speaker": "ATC",
-        "text": "November three two eight zero Sierra, squawk five five three six.",
+        "text": "American three two eight zero, squawk five five three six.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N3280S"
+            "value": "American 3280"
           },
           {
             "type": "squawk",
@@ -400,10 +456,38 @@
       },
       {
         "id": "l6",
-        "t0": 28.79,
-        "t1": 32.6,
+        "t0": 25.03,
+        "t1": 28.63,
         "speaker": "PILOT",
-        "text": "Squawk five five three six, November three two eight zero Sierra."
+        "text": "Squawk five five three six, American three two eight zero."
+      },
+      {
+        "id": "l7",
+        "t0": 29.43,
+        "t1": 33.53,
+        "speaker": "ATC",
+        "text": "American three two eight zero, reduce speed two five zero knots."
+      },
+      {
+        "id": "l8",
+        "t0": 34.33,
+        "t1": 38.49,
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, American three two eight zero."
+      },
+      {
+        "id": "l9",
+        "t0": 39.29,
+        "t1": 42.89,
+        "speaker": "ATC",
+        "text": "American three two eight zero, contact departure, good day."
+      },
+      {
+        "id": "l10",
+        "t0": 43.69,
+        "t1": 46.83,
+        "speaker": "PILOT",
+        "text": "Contact departure, American three two eight zero."
       }
     ],
     "questions": [
@@ -432,7 +516,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N3280S"
+        "answer": "American 3280"
       },
       {
         "id": "katl-syn-dep-03-q4",
@@ -477,21 +561,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KATL/katl-syn-gnd-04.mp3",
-    "durationSec": 41.49,
+    "durationSec": 59.58,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 9.25,
+        "t1": 8.33,
         "speaker": "ATC",
-        "text": "November three two seven niner Sierra, Atlanta Ground, taxi to runway one eight left via Alpha, hold short of runway one eight left.",
+        "text": "JetBlue three two seven niner, Atlanta Ground, taxi to runway one eight left via Alpha, hold short of runway one eight left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N3279S"
+            "value": "JetBlue 3279"
           },
           {
             "type": "runway",
@@ -509,21 +593,21 @@
       },
       {
         "id": "l2",
-        "t0": 10.05,
-        "t1": 17.83,
+        "t0": 9.13,
+        "t1": 16.68,
         "speaker": "PILOT",
-        "text": "Taxi to runway one eight left via Alpha, hold short of runway one eight left, November three two seven niner Sierra."
+        "text": "Taxi to runway one eight left via Alpha, hold short of runway one eight left, JetBlue three two seven niner."
       },
       {
         "id": "l3",
-        "t0": 18.63,
-        "t1": 23.8,
+        "t0": 17.48,
+        "t1": 22.05,
         "speaker": "ATC",
-        "text": "November three two seven niner Sierra, contact tower one one eight point three.",
+        "text": "JetBlue three two seven niner, contact tower one one eight point three.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N3279S"
+            "value": "JetBlue 3279"
           },
           {
             "type": "frequency",
@@ -533,21 +617,21 @@
       },
       {
         "id": "l4",
-        "t0": 24.6,
-        "t1": 29.59,
+        "t0": 22.85,
+        "t1": 27.74,
         "speaker": "PILOT",
-        "text": "Contact tower one one eight point three, November three two seven niner Sierra."
+        "text": "Contact tower one one eight point three, JetBlue three two seven niner."
       },
       {
         "id": "l5",
-        "t0": 30.39,
-        "t1": 37.24,
+        "t0": 28.54,
+        "t1": 34.02,
         "speaker": "ATC",
-        "text": "November three two seven niner Sierra, hold position, traffic on final runway one eight left.",
+        "text": "JetBlue three two seven niner, hold position, traffic on final runway one eight left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N3279S"
+            "value": "JetBlue 3279"
           },
           {
             "type": "holdShort",
@@ -557,10 +641,38 @@
       },
       {
         "id": "l6",
-        "t0": 38.04,
-        "t1": 41.49,
+        "t0": 34.82,
+        "t1": 37.54,
         "speaker": "PILOT",
-        "text": "Hold position, November three two seven niner Sierra."
+        "text": "Hold position, JetBlue three two seven niner."
+      },
+      {
+        "id": "l7",
+        "t0": 38.34,
+        "t1": 43.51,
+        "speaker": "ATC",
+        "text": "JetBlue three two seven niner, cross runway one eight left, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 44.31,
+        "t1": 48.78,
+        "speaker": "PILOT",
+        "text": "Cross runway one eight left, hold position, JetBlue three two seven niner."
+      },
+      {
+        "id": "l9",
+        "t0": 49.58,
+        "t1": 54.02,
+        "speaker": "ATC",
+        "text": "JetBlue three two seven niner, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 54.82,
+        "t1": 59.58,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, JetBlue three two seven niner."
       }
     ],
     "questions": [
@@ -589,7 +701,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N3279S"
+        "answer": "JetBlue 3279"
       },
       {
         "id": "katl-syn-gnd-04-q4",
@@ -625,21 +737,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KATL/katl-syn-twr-05.mp3",
-    "durationSec": 37.07,
+    "durationSec": 53.62,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.32,
+        "t1": 6.53,
         "speaker": "ATC",
-        "text": "November one one five four Echo, Atlanta Tower, runway zero, cleared for takeoff, wind three one zero at five.",
+        "text": "Southwest one one five four, Atlanta Tower, runway zero, cleared for takeoff, wind three one zero at five.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N1154E"
+            "value": "Southwest 1154"
           },
           {
             "type": "runway",
@@ -659,21 +771,21 @@
       },
       {
         "id": "l2",
-        "t0": 7.12,
-        "t1": 11.46,
+        "t0": 7.33,
+        "t1": 11.43,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway zero, November one one five four Echo."
+        "text": "Cleared for takeoff runway zero, Southwest one one five four."
       },
       {
         "id": "l3",
-        "t0": 12.26,
-        "t1": 18.4,
+        "t0": 12.23,
+        "t1": 19.21,
         "speaker": "ATC",
-        "text": "November one one five four Echo, turn left heading three zero zero, contact departure one one niner point seven.",
+        "text": "Southwest one one five four, turn left heading three zero zero, contact departure one one niner point seven.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N1154E"
+            "value": "Southwest 1154"
           },
           {
             "type": "heading",
@@ -687,21 +799,21 @@
       },
       {
         "id": "l4",
-        "t0": 19.2,
-        "t1": 26.56,
+        "t0": 20.01,
+        "t1": 26.98,
         "speaker": "PILOT",
-        "text": "Left heading three zero zero, contact departure one one niner point seven, November one one five four Echo."
+        "text": "Left heading three zero zero, contact departure one one niner point seven, Southwest one one five four."
       },
       {
         "id": "l5",
-        "t0": 27.36,
-        "t1": 32.12,
+        "t0": 27.78,
+        "t1": 31.6,
         "speaker": "ATC",
-        "text": "November one one five four Echo, climb and maintain five thousand feet.",
+        "text": "Southwest one one five four, climb and maintain five thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N1154E"
+            "value": "Southwest 1154"
           },
           {
             "type": "altitude",
@@ -711,10 +823,38 @@
       },
       {
         "id": "l6",
-        "t0": 32.92,
-        "t1": 37.07,
+        "t0": 32.4,
+        "t1": 36.44,
         "speaker": "PILOT",
-        "text": "Climb and maintain five thousand feet, November one one five four Echo."
+        "text": "Climb and maintain five thousand feet, Southwest one one five four."
+      },
+      {
+        "id": "l7",
+        "t0": 37.24,
+        "t1": 40.38,
+        "speaker": "ATC",
+        "text": "Southwest one one five four, line up and wait runway zero."
+      },
+      {
+        "id": "l8",
+        "t0": 41.18,
+        "t1": 44.97,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway zero, Southwest one one five four."
+      },
+      {
+        "id": "l9",
+        "t0": 45.77,
+        "t1": 48.9,
+        "speaker": "ATC",
+        "text": "Southwest one one five four, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 49.7,
+        "t1": 53.62,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Southwest one one five four."
       }
     ],
     "questions": [
@@ -743,7 +883,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N1154E"
+        "answer": "Southwest 1154"
       },
       {
         "id": "katl-syn-twr-05-q4",
@@ -797,21 +937,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KORD/kord-syn-gnd-01.mp3",
-    "durationSec": 35.11,
+    "durationSec": 53.83,
     "difficulty": 1,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.63,
+        "t1": 7.16,
         "speaker": "ATC",
-        "text": "November niner four eight seven Mike, Chicago Ground, taxi to runway two via Alpha, hold short of runway two.",
+        "text": "Delta niner four eight seven, Chicago Ground, taxi to runway two via Alpha, hold short of runway two.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9487M"
+            "value": "Delta 9487"
           },
           {
             "type": "runway",
@@ -829,21 +969,21 @@
       },
       {
         "id": "l2",
-        "t0": 8.43,
-        "t1": 14.31,
+        "t0": 7.96,
+        "t1": 13.31,
         "speaker": "PILOT",
-        "text": "Taxi to runway two via Alpha, hold short of runway two, November niner four eight seven Mike."
+        "text": "Taxi to runway two via Alpha, hold short of runway two, Delta niner four eight seven."
       },
       {
         "id": "l3",
-        "t0": 15.11,
-        "t1": 19.81,
+        "t0": 14.11,
+        "t1": 19,
         "speaker": "ATC",
-        "text": "November niner four eight seven Mike, contact tower one one eight point three.",
+        "text": "Delta niner four eight seven, contact tower one one eight point three.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9487M"
+            "value": "Delta 9487"
           },
           {
             "type": "frequency",
@@ -853,21 +993,21 @@
       },
       {
         "id": "l4",
-        "t0": 20.61,
-        "t1": 25.31,
+        "t0": 19.8,
+        "t1": 24.08,
         "speaker": "PILOT",
-        "text": "Contact tower one one eight point three, November niner four eight seven Mike."
+        "text": "Contact tower one one eight point three, Delta niner four eight seven."
       },
       {
         "id": "l5",
-        "t0": 26.11,
-        "t1": 31.18,
+        "t0": 24.88,
+        "t1": 29.74,
         "speaker": "ATC",
-        "text": "November niner four eight seven Mike, hold position, traffic on final runway two.",
+        "text": "Delta niner four eight seven, hold position, traffic on final runway two.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9487M"
+            "value": "Delta 9487"
           },
           {
             "type": "holdShort",
@@ -877,10 +1017,38 @@
       },
       {
         "id": "l6",
-        "t0": 31.98,
-        "t1": 35.11,
+        "t0": 30.54,
+        "t1": 33.31,
         "speaker": "PILOT",
-        "text": "Hold position, November niner four eight seven Mike."
+        "text": "Hold position, Delta niner four eight seven."
+      },
+      {
+        "id": "l7",
+        "t0": 34.11,
+        "t1": 38.34,
+        "speaker": "ATC",
+        "text": "Delta niner four eight seven, cross runway two, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 39.14,
+        "t1": 43.01,
+        "speaker": "PILOT",
+        "text": "Cross runway two, hold position, Delta niner four eight seven."
+      },
+      {
+        "id": "l9",
+        "t0": 43.81,
+        "t1": 48.51,
+        "speaker": "ATC",
+        "text": "Delta niner four eight seven, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 49.31,
+        "t1": 53.83,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Delta niner four eight seven."
       }
     ],
     "questions": [
@@ -909,7 +1077,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N9487M"
+        "answer": "Delta 9487"
       },
       {
         "id": "kord-syn-gnd-01-q4",
@@ -945,21 +1113,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KORD/kord-syn-twr-02.mp3",
-    "durationSec": 42.92,
+    "durationSec": 59,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.39,
+        "t1": 8.2,
         "speaker": "ATC",
-        "text": "November five niner niner one Delta, Chicago Tower, runway one eight left, cleared for takeoff, wind two zero zero at six.",
+        "text": "United five niner niner one, Chicago Tower, runway one eight left, cleared for takeoff, wind two zero zero at six.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5991D"
+            "value": "United 5991"
           },
           {
             "type": "runway",
@@ -979,21 +1147,21 @@
       },
       {
         "id": "l2",
-        "t0": 9.19,
-        "t1": 14.54,
+        "t0": 9,
+        "t1": 13.81,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway one eight left, November five niner niner one Delta."
+        "text": "Cleared for takeoff runway one eight left, United five niner niner one."
       },
       {
         "id": "l3",
-        "t0": 15.34,
-        "t1": 22.92,
+        "t0": 14.61,
+        "t1": 22.05,
         "speaker": "ATC",
-        "text": "November five niner niner one Delta, turn left heading two one zero, contact departure one one eight point three.",
+        "text": "United five niner niner one, turn left heading two one zero, contact departure one one eight point three.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5991D"
+            "value": "United 5991"
           },
           {
             "type": "heading",
@@ -1007,21 +1175,21 @@
       },
       {
         "id": "l4",
-        "t0": 23.72,
-        "t1": 30.93,
+        "t0": 22.85,
+        "t1": 30.01,
         "speaker": "PILOT",
-        "text": "Left heading two one zero, contact departure one one eight point three, November five niner niner one Delta."
+        "text": "Left heading two one zero, contact departure one one eight point three, United five niner niner one."
       },
       {
         "id": "l5",
-        "t0": 31.73,
-        "t1": 36.95,
+        "t0": 30.81,
+        "t1": 35.15,
         "speaker": "ATC",
-        "text": "November five niner niner one Delta, climb and maintain five thousand feet.",
+        "text": "United five niner niner one, climb and maintain five thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5991D"
+            "value": "United 5991"
           },
           {
             "type": "altitude",
@@ -1031,10 +1199,38 @@
       },
       {
         "id": "l6",
-        "t0": 37.75,
-        "t1": 42.92,
+        "t0": 35.95,
+        "t1": 40.15,
         "speaker": "PILOT",
-        "text": "Climb and maintain five thousand feet, November five niner niner one Delta."
+        "text": "Climb and maintain five thousand feet, United five niner niner one."
+      },
+      {
+        "id": "l7",
+        "t0": 40.95,
+        "t1": 45.39,
+        "speaker": "ATC",
+        "text": "United five niner niner one, line up and wait runway one eight left."
+      },
+      {
+        "id": "l8",
+        "t0": 46.19,
+        "t1": 50.3,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway one eight left, United five niner niner one."
+      },
+      {
+        "id": "l9",
+        "t0": 51.1,
+        "t1": 54.7,
+        "speaker": "ATC",
+        "text": "United five niner niner one, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 55.5,
+        "t1": 59,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, United five niner niner one."
       }
     ],
     "questions": [
@@ -1063,7 +1259,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N5991D"
+        "answer": "United 5991"
       },
       {
         "id": "kord-syn-twr-02-q4",
@@ -1117,21 +1313,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KORD/kord-syn-dep-03.mp3",
-    "durationSec": 33.99,
+    "durationSec": 49.31,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.56,
+        "t1": 5.9,
         "speaker": "ATC",
-        "text": "November seven seven six niner November, Chicago Departure, radar contact, climb and maintain three thousand feet.",
+        "text": "American seven seven six niner, Chicago Departure, radar contact, climb and maintain three thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7769N"
+            "value": "American 7769"
           },
           {
             "type": "altitude",
@@ -1141,21 +1337,21 @@
       },
       {
         "id": "l2",
-        "t0": 7.36,
-        "t1": 12.71,
+        "t0": 6.7,
+        "t1": 11.33,
         "speaker": "PILOT",
-        "text": "Climb and maintain three thousand feet, November seven seven six niner November."
+        "text": "Climb and maintain three thousand feet, American seven seven six niner."
       },
       {
         "id": "l3",
-        "t0": 13.51,
-        "t1": 17.85,
+        "t0": 12.13,
+        "t1": 15.99,
         "speaker": "ATC",
-        "text": "November seven seven six niner November, turn right heading three zero zero.",
+        "text": "American seven seven six niner, turn right heading three zero zero.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7769N"
+            "value": "American 7769"
           },
           {
             "type": "heading",
@@ -1165,21 +1361,21 @@
       },
       {
         "id": "l4",
-        "t0": 18.65,
-        "t1": 23.3,
+        "t0": 16.79,
+        "t1": 21.36,
         "speaker": "PILOT",
-        "text": "Right heading three zero zero, November seven seven six niner November."
+        "text": "Right heading three zero zero, American seven seven six niner."
       },
       {
         "id": "l5",
-        "t0": 24.1,
-        "t1": 27.89,
+        "t0": 22.16,
+        "t1": 25.3,
         "speaker": "ATC",
-        "text": "November seven seven six niner November, squawk six five seven four.",
+        "text": "American seven seven six niner, squawk six five seven four.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7769N"
+            "value": "American 7769"
           },
           {
             "type": "squawk",
@@ -1189,10 +1385,38 @@
       },
       {
         "id": "l6",
-        "t0": 28.69,
-        "t1": 33.99,
+        "t0": 26.1,
+        "t1": 30.62,
         "speaker": "PILOT",
-        "text": "Squawk six five seven four, November seven seven six niner November."
+        "text": "Squawk six five seven four, American seven seven six niner."
+      },
+      {
+        "id": "l7",
+        "t0": 31.42,
+        "t1": 35.15,
+        "speaker": "ATC",
+        "text": "American seven seven six niner, reduce speed two five zero knots."
+      },
+      {
+        "id": "l8",
+        "t0": 35.95,
+        "t1": 41.13,
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, American seven seven six niner."
+      },
+      {
+        "id": "l9",
+        "t0": 41.93,
+        "t1": 45.06,
+        "speaker": "ATC",
+        "text": "American seven seven six niner, contact departure, good day."
+      },
+      {
+        "id": "l10",
+        "t0": 45.86,
+        "t1": 49.31,
+        "speaker": "PILOT",
+        "text": "Contact departure, American seven seven six niner."
       }
     ],
     "questions": [
@@ -1221,7 +1445,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N7769N"
+        "answer": "American 7769"
       },
       {
         "id": "kord-syn-dep-03-q4",
@@ -1266,21 +1490,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KORD/kord-syn-gnd-04.mp3",
-    "durationSec": 40.31,
+    "durationSec": 58.01,
     "difficulty": 1,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 9.35,
+        "t1": 8.46,
         "speaker": "ATC",
-        "text": "November eight zero niner niner Papa, Chicago Ground, taxi to runway two six right via Charlie, hold short of runway two six right.",
+        "text": "JetBlue eight zero niner niner, Chicago Ground, taxi to runway two six right via Charlie, hold short of runway two six right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N8099P"
+            "value": "JetBlue 8099"
           },
           {
             "type": "runway",
@@ -1298,21 +1522,21 @@
       },
       {
         "id": "l2",
-        "t0": 10.15,
-        "t1": 18.07,
+        "t0": 9.26,
+        "t1": 15.69,
         "speaker": "PILOT",
-        "text": "Taxi to runway two six right via Charlie, hold short of runway two six right, November eight zero niner niner Papa."
+        "text": "Taxi to runway two six right via Charlie, hold short of runway two six right, JetBlue eight zero niner niner."
       },
       {
         "id": "l3",
-        "t0": 18.87,
-        "t1": 24.04,
+        "t0": 16.49,
+        "t1": 20.83,
         "speaker": "ATC",
-        "text": "November eight zero niner niner Papa, contact tower one two one point niner.",
+        "text": "JetBlue eight zero niner niner, contact tower one two one point niner.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N8099P"
+            "value": "JetBlue 8099"
           },
           {
             "type": "frequency",
@@ -1322,21 +1546,21 @@
       },
       {
         "id": "l4",
-        "t0": 24.84,
-        "t1": 29.78,
+        "t0": 21.63,
+        "t1": 25.96,
         "speaker": "PILOT",
-        "text": "Contact tower one two one point niner, November eight zero niner niner Papa."
+        "text": "Contact tower one two one point niner, JetBlue eight zero niner niner."
       },
       {
         "id": "l5",
-        "t0": 30.58,
-        "t1": 36.11,
+        "t0": 26.76,
+        "t1": 31.65,
         "speaker": "ATC",
-        "text": "November eight zero niner niner Papa, hold position, traffic on final runway two six right.",
+        "text": "JetBlue eight zero niner niner, hold position, traffic on final runway two six right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N8099P"
+            "value": "JetBlue 8099"
           },
           {
             "type": "holdShort",
@@ -1346,10 +1570,38 @@
       },
       {
         "id": "l6",
-        "t0": 36.91,
-        "t1": 40.31,
+        "t0": 32.45,
+        "t1": 35.48,
         "speaker": "PILOT",
-        "text": "Hold position, November eight zero niner niner Papa."
+        "text": "Hold position, JetBlue eight zero niner niner."
+      },
+      {
+        "id": "l7",
+        "t0": 36.28,
+        "t1": 40.9,
+        "speaker": "ATC",
+        "text": "JetBlue eight zero niner niner, cross runway two six right, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 41.7,
+        "t1": 46.74,
+        "speaker": "PILOT",
+        "text": "Cross runway two six right, hold position, JetBlue eight zero niner niner."
+      },
+      {
+        "id": "l9",
+        "t0": 47.54,
+        "t1": 52.4,
+        "speaker": "ATC",
+        "text": "JetBlue eight zero niner niner, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 53.2,
+        "t1": 58.01,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, JetBlue eight zero niner niner."
       }
     ],
     "questions": [
@@ -1378,7 +1630,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N8099P"
+        "answer": "JetBlue 8099"
       },
       {
         "id": "kord-syn-gnd-04-q4",
@@ -1414,21 +1666,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KORD/kord-syn-twr-05.mp3",
-    "durationSec": 43.08,
+    "durationSec": 58.87,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.41,
+        "t1": 8.15,
         "speaker": "ATC",
-        "text": "November two niner five zero Kilo, Chicago Tower, runway two six right, cleared for takeoff, wind three one zero at one zero.",
+        "text": "Southwest two niner five zero, Chicago Tower, runway two six right, cleared for takeoff, wind three one zero at one zero.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N2950K"
+            "value": "Southwest 2950"
           },
           {
             "type": "runway",
@@ -1448,21 +1700,21 @@
       },
       {
         "id": "l2",
-        "t0": 9.21,
-        "t1": 14.02,
+        "t0": 8.95,
+        "t1": 13.6,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway two six right, November two niner five zero Kilo."
+        "text": "Cleared for takeoff runway two six right, Southwest two niner five zero."
       },
       {
         "id": "l3",
-        "t0": 14.82,
-        "t1": 22.37,
+        "t0": 14.4,
+        "t1": 21.11,
         "speaker": "ATC",
-        "text": "November two niner five zero Kilo, turn left heading zero niner zero, contact departure one two one point niner.",
+        "text": "Southwest two niner five zero, turn left heading zero niner zero, contact departure one two one point niner.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N2950K"
+            "value": "Southwest 2950"
           },
           {
             "type": "heading",
@@ -1476,21 +1728,21 @@
       },
       {
         "id": "l4",
-        "t0": 23.17,
-        "t1": 31.68,
+        "t0": 21.91,
+        "t1": 29.28,
         "speaker": "PILOT",
-        "text": "Left heading zero niner zero, contact departure one two one point niner, November two niner five zero Kilo."
+        "text": "Left heading zero niner zero, contact departure one two one point niner, Southwest two niner five zero."
       },
       {
         "id": "l5",
-        "t0": 32.48,
-        "t1": 37.29,
+        "t0": 30.08,
+        "t1": 34.47,
         "speaker": "ATC",
-        "text": "November two niner five zero Kilo, climb and maintain six thousand feet.",
+        "text": "Southwest two niner five zero, climb and maintain six thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N2950K"
+            "value": "Southwest 2950"
           },
           {
             "type": "altitude",
@@ -1500,10 +1752,38 @@
       },
       {
         "id": "l6",
-        "t0": 38.09,
-        "t1": 43.08,
+        "t0": 35.27,
+        "t1": 40.02,
         "speaker": "PILOT",
-        "text": "Climb and maintain six thousand feet, November two niner five zero Kilo."
+        "text": "Climb and maintain six thousand feet, Southwest two niner five zero."
+      },
+      {
+        "id": "l7",
+        "t0": 40.82,
+        "t1": 44.85,
+        "speaker": "ATC",
+        "text": "Southwest two niner five zero, line up and wait runway two six right."
+      },
+      {
+        "id": "l8",
+        "t0": 45.65,
+        "t1": 50.03,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two six right, Southwest two niner five zero."
+      },
+      {
+        "id": "l9",
+        "t0": 50.83,
+        "t1": 54.52,
+        "speaker": "ATC",
+        "text": "Southwest two niner five zero, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 55.32,
+        "t1": 58.87,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Southwest two niner five zero."
       }
     ],
     "questions": [
@@ -1532,7 +1812,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N2950K"
+        "answer": "Southwest 2950"
       },
       {
         "id": "kord-syn-twr-05-q4",
@@ -1586,21 +1866,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDEN/kden-syn-gnd-01.mp3",
-    "durationSec": 37.31,
+    "durationSec": 55.94,
     "difficulty": 1,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.99,
+        "t1": 7.37,
         "speaker": "ATC",
-        "text": "November five six five zero Uniform, Denver Ground, taxi to runway one eight left via Bravo, hold short of runway one eight left.",
+        "text": "Delta five six five zero, Denver Ground, taxi to runway one eight left via Bravo, hold short of runway one eight left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5650U"
+            "value": "Delta 5650"
           },
           {
             "type": "runway",
@@ -1618,21 +1898,21 @@
       },
       {
         "id": "l2",
-        "t0": 8.79,
-        "t1": 16.29,
+        "t0": 8.17,
+        "t1": 15.19,
         "speaker": "PILOT",
-        "text": "Taxi to runway one eight left via Bravo, hold short of runway one eight left, November five six five zero Uniform."
+        "text": "Taxi to runway one eight left via Bravo, hold short of runway one eight left, Delta five six five zero."
       },
       {
         "id": "l3",
-        "t0": 17.09,
-        "t1": 21.37,
+        "t0": 15.99,
+        "t1": 19.6,
         "speaker": "ATC",
-        "text": "November five six five zero Uniform, contact tower one one eight point three.",
+        "text": "Delta five six five zero, contact tower one one eight point three.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5650U"
+            "value": "Delta 5650"
           },
           {
             "type": "frequency",
@@ -1642,21 +1922,21 @@
       },
       {
         "id": "l4",
-        "t0": 22.17,
-        "t1": 27.22,
+        "t0": 20.4,
+        "t1": 25.39,
         "speaker": "PILOT",
-        "text": "Contact tower one one eight point three, November five six five zero Uniform."
+        "text": "Contact tower one one eight point three, Delta five six five zero."
       },
       {
         "id": "l5",
-        "t0": 28.02,
-        "t1": 33.01,
+        "t0": 26.19,
+        "t1": 30.71,
         "speaker": "ATC",
-        "text": "November five six five zero Uniform, hold position, traffic on final runway one eight left.",
+        "text": "Delta five six five zero, hold position, traffic on final runway one eight left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5650U"
+            "value": "Delta 5650"
           },
           {
             "type": "holdShort",
@@ -1666,10 +1946,38 @@
       },
       {
         "id": "l6",
-        "t0": 33.81,
-        "t1": 37.31,
+        "t0": 31.51,
+        "t1": 34.69,
         "speaker": "PILOT",
-        "text": "Hold position, November five six five zero Uniform."
+        "text": "Hold position, Delta five six five zero."
+      },
+      {
+        "id": "l7",
+        "t0": 35.49,
+        "t1": 40.12,
+        "speaker": "ATC",
+        "text": "Delta five six five zero, cross runway one eight left, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 40.92,
+        "t1": 46.46,
+        "speaker": "PILOT",
+        "text": "Cross runway one eight left, hold position, Delta five six five zero."
+      },
+      {
+        "id": "l9",
+        "t0": 47.26,
+        "t1": 50.76,
+        "speaker": "ATC",
+        "text": "Delta five six five zero, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 51.56,
+        "t1": 55.94,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Delta five six five zero."
       }
     ],
     "questions": [
@@ -1698,7 +2006,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N5650U"
+        "answer": "Delta 5650"
       },
       {
         "id": "kden-syn-gnd-01-q4",
@@ -1734,21 +2042,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDEN/kden-syn-twr-02.mp3",
-    "durationSec": 41.49,
+    "durationSec": 55.5,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.81,
+        "t1": 7.39,
         "speaker": "ATC",
-        "text": "November one five five four Victor, Denver Tower, runway three five left, cleared for takeoff, wind three one zero at seven.",
+        "text": "United one five five four, Denver Tower, runway three five left, cleared for takeoff, wind three one zero at seven.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N1554V"
+            "value": "United 1554"
           },
           {
             "type": "runway",
@@ -1768,21 +2076,21 @@
       },
       {
         "id": "l2",
-        "t0": 8.61,
-        "t1": 13.42,
+        "t0": 8.19,
+        "t1": 12.66,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway three five left, November one five five four Victor."
+        "text": "Cleared for takeoff runway three five left, United one five five four."
       },
       {
         "id": "l3",
-        "t0": 14.22,
-        "t1": 21.35,
+        "t0": 13.46,
+        "t1": 20.02,
         "speaker": "ATC",
-        "text": "November one five five four Victor, turn left heading two seven zero, contact departure one two four point five.",
+        "text": "United one five five four, turn left heading two seven zero, contact departure one two four point five.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N1554V"
+            "value": "United 1554"
           },
           {
             "type": "heading",
@@ -1796,21 +2104,21 @@
       },
       {
         "id": "l4",
-        "t0": 22.15,
-        "t1": 30.12,
+        "t0": 20.82,
+        "t1": 27.35,
         "speaker": "PILOT",
-        "text": "Left heading two seven zero, contact departure one two four point five, November one five five four Victor."
+        "text": "Left heading two seven zero, contact departure one two four point five, United one five five four."
       },
       {
         "id": "l5",
-        "t0": 30.92,
-        "t1": 35.98,
+        "t0": 28.15,
+        "t1": 32.38,
         "speaker": "ATC",
-        "text": "November one five five four Victor, climb and maintain five thousand feet.",
+        "text": "United one five five four, climb and maintain five thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N1554V"
+            "value": "United 1554"
           },
           {
             "type": "altitude",
@@ -1820,10 +2128,38 @@
       },
       {
         "id": "l6",
-        "t0": 36.78,
-        "t1": 41.49,
+        "t0": 33.18,
+        "t1": 37.23,
         "speaker": "PILOT",
-        "text": "Climb and maintain five thousand feet, November one five five four Victor."
+        "text": "Climb and maintain five thousand feet, United one five five four."
+      },
+      {
+        "id": "l7",
+        "t0": 38.03,
+        "t1": 42.23,
+        "speaker": "ATC",
+        "text": "United one five five four, line up and wait runway three five left."
+      },
+      {
+        "id": "l8",
+        "t0": 43.03,
+        "t1": 47.24,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway three five left, United one five five four."
+      },
+      {
+        "id": "l9",
+        "t0": 48.04,
+        "t1": 51.44,
+        "speaker": "ATC",
+        "text": "United one five five four, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 52.24,
+        "t1": 55.5,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, United one five five four."
       }
     ],
     "questions": [
@@ -1852,7 +2188,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N1554V"
+        "answer": "United 1554"
       },
       {
         "id": "kden-syn-twr-02-q4",
@@ -1906,21 +2242,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDEN/kden-syn-dep-03.mp3",
-    "durationSec": 34.64,
+    "durationSec": 47.87,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.23,
+        "t1": 6.9,
         "speaker": "ATC",
-        "text": "November two one four two X-ray, Denver Departure, radar contact, climb and maintain four thousand feet.",
+        "text": "American two one four two, Denver Departure, radar contact, climb and maintain four thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N2142X"
+            "value": "American 2142"
           },
           {
             "type": "altitude",
@@ -1930,21 +2266,21 @@
       },
       {
         "id": "l2",
-        "t0": 9.03,
-        "t1": 14.44,
+        "t0": 7.7,
+        "t1": 11.85,
         "speaker": "PILOT",
-        "text": "Climb and maintain four thousand feet, November two one four two X-ray."
+        "text": "Climb and maintain four thousand feet, American two one four two."
       },
       {
         "id": "l3",
-        "t0": 15.24,
-        "t1": 19.89,
+        "t0": 12.65,
+        "t1": 16.2,
         "speaker": "ATC",
-        "text": "November two one four two X-ray, turn right heading two one zero.",
+        "text": "American two one four two, turn right heading two one zero.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N2142X"
+            "value": "American 2142"
           },
           {
             "type": "heading",
@@ -1954,21 +2290,21 @@
       },
       {
         "id": "l4",
-        "t0": 20.69,
-        "t1": 24.92,
+        "t0": 17,
+        "t1": 20.74,
         "speaker": "PILOT",
-        "text": "Right heading two one zero, November two one four two X-ray."
+        "text": "Right heading two one zero, American two one four two."
       },
       {
         "id": "l5",
-        "t0": 25.72,
-        "t1": 29.69,
+        "t0": 21.54,
+        "t1": 25.22,
         "speaker": "ATC",
-        "text": "November two one four two X-ray, squawk six two seven two.",
+        "text": "American two one four two, squawk six two seven two.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N2142X"
+            "value": "American 2142"
           },
           {
             "type": "squawk",
@@ -1978,10 +2314,38 @@
       },
       {
         "id": "l6",
-        "t0": 30.49,
-        "t1": 34.64,
+        "t0": 26.02,
+        "t1": 29.99,
         "speaker": "PILOT",
-        "text": "Squawk six two seven two, November two one four two X-ray."
+        "text": "Squawk six two seven two, American two one four two."
+      },
+      {
+        "id": "l7",
+        "t0": 30.79,
+        "t1": 34.81,
+        "speaker": "ATC",
+        "text": "American two one four two, reduce speed two five zero knots."
+      },
+      {
+        "id": "l8",
+        "t0": 35.61,
+        "t1": 39.64,
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, American two one four two."
+      },
+      {
+        "id": "l9",
+        "t0": 40.44,
+        "t1": 44.04,
+        "speaker": "ATC",
+        "text": "American two one four two, contact departure, good day."
+      },
+      {
+        "id": "l10",
+        "t0": 44.84,
+        "t1": 47.87,
+        "speaker": "PILOT",
+        "text": "Contact departure, American two one four two."
       }
     ],
     "questions": [
@@ -2010,7 +2374,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N2142X"
+        "answer": "American 2142"
       },
       {
         "id": "kden-syn-dep-03-q4",
@@ -2055,21 +2419,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDEN/kden-syn-gnd-04.mp3",
-    "durationSec": 38.38,
+    "durationSec": 58.16,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.9,
+        "t1": 6.74,
         "speaker": "ATC",
-        "text": "November five four two eight Romeo, Denver Ground, taxi to runway zero eight right via Alpha, hold short of runway zero eight right.",
+        "text": "JetBlue five four two eight, Denver Ground, taxi to runway zero eight right via Alpha, hold short of runway zero eight right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5428R"
+            "value": "JetBlue 5428"
           },
           {
             "type": "runway",
@@ -2087,21 +2451,21 @@
       },
       {
         "id": "l2",
-        "t0": 7.7,
-        "t1": 16.94,
+        "t0": 7.54,
+        "t1": 15.92,
         "speaker": "PILOT",
-        "text": "Taxi to runway zero eight right via Alpha, hold short of runway zero eight right, November five four two eight Romeo."
+        "text": "Taxi to runway zero eight right via Alpha, hold short of runway zero eight right, JetBlue five four two eight."
       },
       {
         "id": "l3",
-        "t0": 17.74,
-        "t1": 22.18,
+        "t0": 16.72,
+        "t1": 20.83,
         "speaker": "ATC",
-        "text": "November five four two eight Romeo, contact tower one two four point five.",
+        "text": "JetBlue five four two eight, contact tower one two four point five.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5428R"
+            "value": "JetBlue 5428"
           },
           {
             "type": "frequency",
@@ -2111,21 +2475,21 @@
       },
       {
         "id": "l4",
-        "t0": 22.98,
-        "t1": 28.47,
+        "t0": 21.63,
+        "t1": 26.38,
         "speaker": "PILOT",
-        "text": "Contact tower one two four point five, November five four two eight Romeo."
+        "text": "Contact tower one two four point five, JetBlue five four two eight."
       },
       {
         "id": "l5",
-        "t0": 29.27,
-        "t1": 34.02,
+        "t0": 27.18,
+        "t1": 32.35,
         "speaker": "ATC",
-        "text": "November five four two eight Romeo, hold position, traffic on final runway zero eight right.",
+        "text": "JetBlue five four two eight, hold position, traffic on final runway zero eight right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5428R"
+            "value": "JetBlue 5428"
           },
           {
             "type": "holdShort",
@@ -2135,10 +2499,38 @@
       },
       {
         "id": "l6",
-        "t0": 34.82,
-        "t1": 38.38,
+        "t0": 33.15,
+        "t1": 36.1,
         "speaker": "PILOT",
-        "text": "Hold position, November five four two eight Romeo."
+        "text": "Hold position, JetBlue five four two eight."
+      },
+      {
+        "id": "l7",
+        "t0": 36.9,
+        "t1": 41.55,
+        "speaker": "ATC",
+        "text": "JetBlue five four two eight, cross runway zero eight right, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 42.35,
+        "t1": 47.58,
+        "speaker": "PILOT",
+        "text": "Cross runway zero eight right, hold position, JetBlue five four two eight."
+      },
+      {
+        "id": "l9",
+        "t0": 48.38,
+        "t1": 52.66,
+        "speaker": "ATC",
+        "text": "JetBlue five four two eight, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 53.46,
+        "t1": 58.16,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, JetBlue five four two eight."
       }
     ],
     "questions": [
@@ -2167,7 +2559,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N5428R"
+        "answer": "JetBlue 5428"
       },
       {
         "id": "kden-syn-gnd-04-q4",
@@ -2203,21 +2595,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDEN/kden-syn-twr-05.mp3",
-    "durationSec": 38.77,
+    "durationSec": 57.59,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.81,
+        "t1": 7.99,
         "speaker": "ATC",
-        "text": "November one four six three Charlie, Denver Tower, runway zero eight right, cleared for takeoff, wind one eight zero at niner.",
+        "text": "Southwest one four six three, Denver Tower, runway zero eight right, cleared for takeoff, wind one eight zero at niner.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N1463C"
+            "value": "Southwest 1463"
           },
           {
             "type": "runway",
@@ -2237,21 +2629,21 @@
       },
       {
         "id": "l2",
-        "t0": 8.61,
-        "t1": 13.13,
+        "t0": 8.79,
+        "t1": 13.55,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway zero eight right, November one four six three Charlie."
+        "text": "Cleared for takeoff runway zero eight right, Southwest one four six three."
       },
       {
         "id": "l3",
-        "t0": 13.93,
-        "t1": 20.54,
+        "t0": 14.35,
+        "t1": 21.24,
         "speaker": "ATC",
-        "text": "November one four six three Charlie, turn left heading two one zero, contact departure one two four point five.",
+        "text": "Southwest one four six three, turn left heading two one zero, contact departure one two four point five.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N1463C"
+            "value": "Southwest 1463"
           },
           {
             "type": "heading",
@@ -2265,21 +2657,21 @@
       },
       {
         "id": "l4",
-        "t0": 21.34,
-        "t1": 28.31,
+        "t0": 22.04,
+        "t1": 28.05,
         "speaker": "PILOT",
-        "text": "Left heading two one zero, contact departure one two four point five, November one four six three Charlie."
+        "text": "Left heading two one zero, contact departure one two four point five, Southwest one four six three."
       },
       {
         "id": "l5",
-        "t0": 29.11,
-        "t1": 33.5,
+        "t0": 28.85,
+        "t1": 33.37,
         "speaker": "ATC",
-        "text": "November one four six three Charlie, climb and maintain three thousand feet.",
+        "text": "Southwest one four six three, climb and maintain three thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N1463C"
+            "value": "Southwest 1463"
           },
           {
             "type": "altitude",
@@ -2289,10 +2681,38 @@
       },
       {
         "id": "l6",
-        "t0": 34.3,
-        "t1": 38.77,
+        "t0": 34.17,
+        "t1": 38.4,
         "speaker": "PILOT",
-        "text": "Climb and maintain three thousand feet, November one four six three Charlie."
+        "text": "Climb and maintain three thousand feet, Southwest one four six three."
+      },
+      {
+        "id": "l7",
+        "t0": 39.2,
+        "t1": 44.01,
+        "speaker": "ATC",
+        "text": "Southwest one four six three, line up and wait runway zero eight right."
+      },
+      {
+        "id": "l8",
+        "t0": 44.81,
+        "t1": 49.25,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway zero eight right, Southwest one four six three."
+      },
+      {
+        "id": "l9",
+        "t0": 50.05,
+        "t1": 53.24,
+        "speaker": "ATC",
+        "text": "Southwest one four six three, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 54.04,
+        "t1": 57.59,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Southwest one four six three."
       }
     ],
     "questions": [
@@ -2321,7 +2741,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N1463C"
+        "answer": "Southwest 1463"
       },
       {
         "id": "kden-syn-twr-05-q4",
@@ -2375,21 +2795,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDFW/kdfw-syn-gnd-01.mp3",
-    "durationSec": 41.77,
+    "durationSec": 59.47,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 10.5,
+        "t1": 9.12,
         "speaker": "ATC",
-        "text": "November niner seven one niner Yankee, Dallas Fort Worth Ground, taxi to runway one eight left via Charlie, hold short of runway one eight left.",
+        "text": "Delta niner seven one niner, Dallas Fort Worth Ground, taxi to runway one eight left via Charlie, hold short of runway one eight left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9719Y"
+            "value": "Delta 9719"
           },
           {
             "type": "runway",
@@ -2407,21 +2827,21 @@
       },
       {
         "id": "l2",
-        "t0": 11.3,
-        "t1": 18.43,
+        "t0": 9.92,
+        "t1": 17.23,
         "speaker": "PILOT",
-        "text": "Taxi to runway one eight left via Charlie, hold short of runway one eight left, November niner seven one niner Yankee."
+        "text": "Taxi to runway one eight left via Charlie, hold short of runway one eight left, Delta niner seven one niner."
       },
       {
         "id": "l3",
-        "t0": 19.23,
-        "t1": 24.46,
+        "t0": 18.03,
+        "t1": 23.02,
         "speaker": "ATC",
-        "text": "November niner seven one niner Yankee, contact tower one two four point five.",
+        "text": "Delta niner seven one niner, contact tower one two four point five.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9719Y"
+            "value": "Delta 9719"
           },
           {
             "type": "frequency",
@@ -2431,21 +2851,21 @@
       },
       {
         "id": "l4",
-        "t0": 25.26,
-        "t1": 30.56,
+        "t0": 23.82,
+        "t1": 28.68,
         "speaker": "PILOT",
-        "text": "Contact tower one two four point five, November niner seven one niner Yankee."
+        "text": "Contact tower one two four point five, Delta niner seven one niner."
       },
       {
         "id": "l5",
-        "t0": 31.36,
-        "t1": 37.66,
+        "t0": 29.48,
+        "t1": 34.94,
         "speaker": "ATC",
-        "text": "November niner seven one niner Yankee, hold position, traffic on final runway one eight left.",
+        "text": "Delta niner seven one niner, hold position, traffic on final runway one eight left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9719Y"
+            "value": "Delta 9719"
           },
           {
             "type": "holdShort",
@@ -2455,10 +2875,38 @@
       },
       {
         "id": "l6",
-        "t0": 38.46,
-        "t1": 41.77,
+        "t0": 35.74,
+        "t1": 38.35,
         "speaker": "PILOT",
-        "text": "Hold position, November niner seven one niner Yankee."
+        "text": "Hold position, Delta niner seven one niner."
+      },
+      {
+        "id": "l7",
+        "t0": 39.15,
+        "t1": 44.14,
+        "speaker": "ATC",
+        "text": "Delta niner seven one niner, cross runway one eight left, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 44.94,
+        "t1": 49.41,
+        "speaker": "PILOT",
+        "text": "Cross runway one eight left, hold position, Delta niner seven one niner."
+      },
+      {
+        "id": "l9",
+        "t0": 50.21,
+        "t1": 54.65,
+        "speaker": "ATC",
+        "text": "Delta niner seven one niner, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 55.45,
+        "t1": 59.47,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Delta niner seven one niner."
       }
     ],
     "questions": [
@@ -2487,7 +2935,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N9719Y"
+        "answer": "Delta 9719"
       },
       {
         "id": "kdfw-syn-gnd-01-q4",
@@ -2523,21 +2971,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDFW/kdfw-syn-twr-02.mp3",
-    "durationSec": 39.97,
+    "durationSec": 59.03,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.15,
+        "t1": 7.37,
         "speaker": "ATC",
-        "text": "November eight niner niner seven Foxtrot, Dallas Fort Worth Tower, runway two six right, cleared for takeoff, wind two two zero at one two.",
+        "text": "United eight niner niner seven, Dallas Fort Worth Tower, runway two six right, cleared for takeoff, wind two two zero at one two.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N8997F"
+            "value": "United 8997"
           },
           {
             "type": "runway",
@@ -2557,21 +3005,21 @@
       },
       {
         "id": "l2",
-        "t0": 8.95,
-        "t1": 14.23,
+        "t0": 8.17,
+        "t1": 12.92,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway two six right, November eight niner niner seven Foxtrot."
+        "text": "Cleared for takeoff runway two six right, United eight niner niner seven."
       },
       {
         "id": "l3",
-        "t0": 15.03,
-        "t1": 21.22,
+        "t0": 13.72,
+        "t1": 19.86,
         "speaker": "ATC",
-        "text": "November eight niner niner seven Foxtrot, turn left heading two one zero, contact departure one two one point niner.",
+        "text": "United eight niner niner seven, turn left heading two one zero, contact departure one two one point niner.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N8997F"
+            "value": "United 8997"
           },
           {
             "type": "heading",
@@ -2585,21 +3033,21 @@
       },
       {
         "id": "l4",
-        "t0": 22.02,
-        "t1": 29.28,
+        "t0": 20.66,
+        "t1": 27.97,
         "speaker": "PILOT",
-        "text": "Left heading two one zero, contact departure one two one point niner, November eight niner niner seven Foxtrot."
+        "text": "Left heading two one zero, contact departure one two one point niner, United eight niner niner seven."
       },
       {
         "id": "l5",
-        "t0": 30.08,
-        "t1": 34.36,
+        "t0": 28.77,
+        "t1": 33.11,
         "speaker": "ATC",
-        "text": "November eight niner niner seven Foxtrot, climb and maintain five thousand feet.",
+        "text": "United eight niner niner seven, climb and maintain five thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N8997F"
+            "value": "United 8997"
           },
           {
             "type": "altitude",
@@ -2609,10 +3057,38 @@
       },
       {
         "id": "l6",
-        "t0": 35.16,
-        "t1": 39.97,
+        "t0": 33.91,
+        "t1": 38.38,
         "speaker": "PILOT",
-        "text": "Climb and maintain five thousand feet, November eight niner niner seven Foxtrot."
+        "text": "Climb and maintain five thousand feet, United eight niner niner seven."
+      },
+      {
+        "id": "l7",
+        "t0": 39.18,
+        "t1": 43.15,
+        "speaker": "ATC",
+        "text": "United eight niner niner seven, line up and wait runway two six right."
+      },
+      {
+        "id": "l8",
+        "t0": 43.95,
+        "t1": 50.48,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two six right, United eight niner niner seven."
+      },
+      {
+        "id": "l9",
+        "t0": 51.28,
+        "t1": 54.31,
+        "speaker": "ATC",
+        "text": "United eight niner niner seven, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 55.11,
+        "t1": 59.03,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, United eight niner niner seven."
       }
     ],
     "questions": [
@@ -2641,7 +3117,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N8997F"
+        "answer": "United 8997"
       },
       {
         "id": "kdfw-syn-twr-02-q4",
@@ -2695,21 +3171,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDFW/kdfw-syn-dep-03.mp3",
-    "durationSec": 32.37,
+    "durationSec": 47.72,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.58,
+        "t1": 7.08,
         "speaker": "ATC",
-        "text": "November five three one two Quebec, Dallas Fort Worth Departure, radar contact, climb and maintain five thousand feet.",
+        "text": "American five three one two, Dallas Fort Worth Departure, radar contact, climb and maintain five thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5312Q"
+            "value": "American 5312"
           },
           {
             "type": "altitude",
@@ -2719,21 +3195,21 @@
       },
       {
         "id": "l2",
-        "t0": 8.38,
-        "t1": 12.84,
+        "t0": 7.88,
+        "t1": 12.11,
         "speaker": "PILOT",
-        "text": "Climb and maintain five thousand feet, November five three one two Quebec."
+        "text": "Climb and maintain five thousand feet, American five three one two."
       },
       {
         "id": "l3",
-        "t0": 13.64,
-        "t1": 18.03,
+        "t0": 12.91,
+        "t1": 16.59,
         "speaker": "ATC",
-        "text": "November five three one two Quebec, turn right heading one eight zero.",
+        "text": "American five three one two, turn right heading one eight zero.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5312Q"
+            "value": "American 5312"
           },
           {
             "type": "heading",
@@ -2743,21 +3219,21 @@
       },
       {
         "id": "l4",
-        "t0": 18.83,
-        "t1": 22.51,
+        "t0": 17.39,
+        "t1": 20.95,
         "speaker": "PILOT",
-        "text": "Right heading one eight zero, November five three one two Quebec."
+        "text": "Right heading one eight zero, American five three one two."
       },
       {
         "id": "l5",
-        "t0": 23.31,
-        "t1": 27.42,
+        "t0": 21.75,
+        "t1": 25.3,
         "speaker": "ATC",
-        "text": "November five three one two Quebec, squawk two three seven seven.",
+        "text": "American five three one two, squawk two three seven seven.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N5312Q"
+            "value": "American 5312"
           },
           {
             "type": "squawk",
@@ -2767,10 +3243,38 @@
       },
       {
         "id": "l6",
-        "t0": 28.22,
-        "t1": 32.37,
+        "t0": 26.1,
+        "t1": 29.97,
         "speaker": "PILOT",
-        "text": "Squawk two three seven seven, November five three one two Quebec."
+        "text": "Squawk two three seven seven, American five three one two."
+      },
+      {
+        "id": "l7",
+        "t0": 30.77,
+        "t1": 34.63,
+        "speaker": "ATC",
+        "text": "American five three one two, reduce speed two five zero knots."
+      },
+      {
+        "id": "l8",
+        "t0": 35.43,
+        "t1": 39.48,
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, American five three one two."
+      },
+      {
+        "id": "l9",
+        "t0": 40.28,
+        "t1": 43.83,
+        "speaker": "ATC",
+        "text": "American five three one two, contact departure, good day."
+      },
+      {
+        "id": "l10",
+        "t0": 44.63,
+        "t1": 47.72,
+        "speaker": "PILOT",
+        "text": "Contact departure, American five three one two."
       }
     ],
     "questions": [
@@ -2799,7 +3303,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N5312Q"
+        "answer": "American 5312"
       },
       {
         "id": "kdfw-syn-dep-03-q4",
@@ -2844,21 +3348,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDFW/kdfw-syn-gnd-04.mp3",
-    "durationSec": 36.91,
+    "durationSec": 55.4,
     "difficulty": 1,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.99,
+        "t1": 7.92,
         "speaker": "ATC",
-        "text": "November six niner five six Lima, Dallas Fort Worth Ground, taxi to runway two via Alpha, hold short of runway two.",
+        "text": "JetBlue six niner five six, Dallas Fort Worth Ground, taxi to runway two via Alpha, hold short of runway two.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N6956L"
+            "value": "JetBlue 6956"
           },
           {
             "type": "runway",
@@ -2876,21 +3380,21 @@
       },
       {
         "id": "l2",
-        "t0": 8.79,
-        "t1": 14.98,
+        "t0": 8.72,
+        "t1": 14.44,
         "speaker": "PILOT",
-        "text": "Taxi to runway two via Alpha, hold short of runway two, November six niner five six Lima."
+        "text": "Taxi to runway two via Alpha, hold short of runway two, JetBlue six niner five six."
       },
       {
         "id": "l3",
-        "t0": 15.78,
-        "t1": 20.83,
+        "t0": 15.24,
+        "t1": 19.57,
         "speaker": "ATC",
-        "text": "November six niner five six Lima, contact tower one one niner point seven.",
+        "text": "JetBlue six niner five six, contact tower one one niner point seven.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N6956L"
+            "value": "JetBlue 6956"
           },
           {
             "type": "frequency",
@@ -2900,21 +3404,21 @@
       },
       {
         "id": "l4",
-        "t0": 21.63,
-        "t1": 26.75,
+        "t0": 20.37,
+        "t1": 24.94,
         "speaker": "PILOT",
-        "text": "Contact tower one one niner point seven, November six niner five six Lima."
+        "text": "Contact tower one one niner point seven, JetBlue six niner five six."
       },
       {
         "id": "l5",
-        "t0": 27.55,
-        "t1": 32.85,
+        "t0": 25.74,
+        "t1": 30.79,
         "speaker": "ATC",
-        "text": "November six niner five six Lima, hold position, traffic on final runway two.",
+        "text": "JetBlue six niner five six, hold position, traffic on final runway two.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N6956L"
+            "value": "JetBlue 6956"
           },
           {
             "type": "holdShort",
@@ -2924,10 +3428,38 @@
       },
       {
         "id": "l6",
-        "t0": 33.65,
-        "t1": 36.91,
+        "t0": 31.59,
+        "t1": 34.25,
         "speaker": "PILOT",
-        "text": "Hold position, November six niner five six Lima."
+        "text": "Hold position, JetBlue six niner five six."
+      },
+      {
+        "id": "l7",
+        "t0": 35.05,
+        "t1": 39.75,
+        "speaker": "ATC",
+        "text": "JetBlue six niner five six, cross runway two, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 40.55,
+        "t1": 44.71,
+        "speaker": "PILOT",
+        "text": "Cross runway two, hold position, JetBlue six niner five six."
+      },
+      {
+        "id": "l9",
+        "t0": 45.51,
+        "t1": 49.89,
+        "speaker": "ATC",
+        "text": "JetBlue six niner five six, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 50.69,
+        "t1": 55.4,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, JetBlue six niner five six."
       }
     ],
     "questions": [
@@ -2956,7 +3488,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N6956L"
+        "answer": "JetBlue 6956"
       },
       {
         "id": "kdfw-syn-gnd-04-q4",
@@ -2992,21 +3524,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KDFW/kdfw-syn-twr-05.mp3",
-    "durationSec": 40.47,
+    "durationSec": 55.58,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.58,
+        "t1": 7.26,
         "speaker": "ATC",
-        "text": "November seven four niner five Hotel, Dallas Fort Worth Tower, runway one eight left, cleared for takeoff, wind three one zero at niner.",
+        "text": "Southwest seven four niner five, Dallas Fort Worth Tower, runway one eight left, cleared for takeoff, wind three one zero at niner.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7495H"
+            "value": "Southwest 7495"
           },
           {
             "type": "runway",
@@ -3026,21 +3558,21 @@
       },
       {
         "id": "l2",
-        "t0": 8.38,
-        "t1": 13.5,
+        "t0": 8.06,
+        "t1": 12.4,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway one eight left, November seven four niner five Hotel."
+        "text": "Cleared for takeoff runway one eight left, Southwest seven four niner five."
       },
       {
         "id": "l3",
-        "t0": 14.3,
-        "t1": 21.09,
+        "t0": 13.2,
+        "t1": 19.21,
         "speaker": "ATC",
-        "text": "November seven four niner five Hotel, turn left heading two one zero, contact departure one two one point niner.",
+        "text": "Southwest seven four niner five, turn left heading two one zero, contact departure one two one point niner.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7495H"
+            "value": "Southwest 7495"
           },
           {
             "type": "heading",
@@ -3054,21 +3586,21 @@
       },
       {
         "id": "l4",
-        "t0": 21.89,
-        "t1": 29.88,
+        "t0": 20.01,
+        "t1": 26.98,
         "speaker": "PILOT",
-        "text": "Left heading two one zero, contact departure one two one point niner, November seven four niner five Hotel."
+        "text": "Left heading two one zero, contact departure one two one point niner, Southwest seven four niner five."
       },
       {
         "id": "l5",
-        "t0": 30.68,
-        "t1": 34.78,
+        "t0": 27.78,
+        "t1": 31.8,
         "speaker": "ATC",
-        "text": "November seven four niner five Hotel, climb and maintain four thousand feet.",
+        "text": "Southwest seven four niner five, climb and maintain four thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7495H"
+            "value": "Southwest 7495"
           },
           {
             "type": "altitude",
@@ -3078,10 +3610,38 @@
       },
       {
         "id": "l6",
-        "t0": 35.58,
-        "t1": 40.47,
+        "t0": 32.6,
+        "t1": 36.76,
         "speaker": "PILOT",
-        "text": "Climb and maintain four thousand feet, November seven four niner five Hotel."
+        "text": "Climb and maintain four thousand feet, Southwest seven four niner five."
+      },
+      {
+        "id": "l7",
+        "t0": 37.56,
+        "t1": 41.66,
+        "speaker": "ATC",
+        "text": "Southwest seven four niner five, line up and wait runway one eight left."
+      },
+      {
+        "id": "l8",
+        "t0": 42.46,
+        "t1": 47.08,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway one eight left, Southwest seven four niner five."
+      },
+      {
+        "id": "l9",
+        "t0": 47.88,
+        "t1": 51.1,
+        "speaker": "ATC",
+        "text": "Southwest seven four niner five, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 51.9,
+        "t1": 55.58,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Southwest seven four niner five."
       }
     ],
     "questions": [
@@ -3110,7 +3670,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N7495H"
+        "answer": "Southwest 7495"
       },
       {
         "id": "kdfw-syn-twr-05-q4",
@@ -3164,21 +3724,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KJFK/kjfk-syn-gnd-01.mp3",
-    "durationSec": 38.72,
+    "durationSec": 57.69,
     "difficulty": 1,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.8,
+        "t1": 8.2,
         "speaker": "ATC",
-        "text": "November niner one four seven Papa, Kennedy Ground, taxi to runway two six right via Charlie, hold short of runway two six right.",
+        "text": "Delta niner one four seven, Kennedy Ground, taxi to runway two six right via Charlie, hold short of runway two six right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9147P"
+            "value": "Delta 9147"
           },
           {
             "type": "runway",
@@ -3196,21 +3756,21 @@
       },
       {
         "id": "l2",
-        "t0": 9.6,
-        "t1": 16.81,
+        "t0": 9,
+        "t1": 15.61,
         "speaker": "PILOT",
-        "text": "Taxi to runway two six right via Charlie, hold short of runway two six right, November niner one four seven Papa."
+        "text": "Taxi to runway two six right via Charlie, hold short of runway two six right, Delta niner one four seven."
       },
       {
         "id": "l3",
-        "t0": 17.61,
-        "t1": 22.65,
+        "t0": 16.41,
+        "t1": 20.93,
         "speaker": "ATC",
-        "text": "November niner one four seven Papa, contact tower one two four point five.",
+        "text": "Delta niner one four seven, contact tower one two four point five.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9147P"
+            "value": "Delta 9147"
           },
           {
             "type": "frequency",
@@ -3220,21 +3780,21 @@
       },
       {
         "id": "l4",
-        "t0": 23.45,
-        "t1": 28.16,
+        "t0": 21.73,
+        "t1": 25.78,
         "speaker": "PILOT",
-        "text": "Contact tower one two four point five, November niner one four seven Papa."
+        "text": "Contact tower one two four point five, Delta niner one four seven."
       },
       {
         "id": "l5",
-        "t0": 28.96,
-        "t1": 34.6,
+        "t0": 26.58,
+        "t1": 31.99,
         "speaker": "ATC",
-        "text": "November niner one four seven Papa, hold position, traffic on final runway two six right.",
+        "text": "Delta niner one four seven, hold position, traffic on final runway two six right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9147P"
+            "value": "Delta 9147"
           },
           {
             "type": "holdShort",
@@ -3244,10 +3804,38 @@
       },
       {
         "id": "l6",
-        "t0": 35.4,
-        "t1": 38.72,
+        "t0": 32.79,
+        "t1": 35.5,
         "speaker": "PILOT",
-        "text": "Hold position, November niner one four seven Papa."
+        "text": "Hold position, Delta niner one four seven."
+      },
+      {
+        "id": "l7",
+        "t0": 36.3,
+        "t1": 41.42,
+        "speaker": "ATC",
+        "text": "Delta niner one four seven, cross runway two six right, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 42.22,
+        "t1": 46.66,
+        "speaker": "PILOT",
+        "text": "Cross runway two six right, hold position, Delta niner one four seven."
+      },
+      {
+        "id": "l9",
+        "t0": 47.46,
+        "t1": 52.27,
+        "speaker": "ATC",
+        "text": "Delta niner one four seven, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 53.07,
+        "t1": 57.69,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Delta niner one four seven."
       }
     ],
     "questions": [
@@ -3276,7 +3864,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N9147P"
+        "answer": "Delta 9147"
       },
       {
         "id": "kjfk-syn-gnd-01-q4",
@@ -3312,21 +3900,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KJFK/kjfk-syn-twr-02.mp3",
-    "durationSec": 43.24,
+    "durationSec": 56.88,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.15,
+        "t1": 7.86,
         "speaker": "ATC",
-        "text": "November niner seven eight zero Victor, Kennedy Tower, runway two, cleared for takeoff, wind one eight zero at one zero.",
+        "text": "United niner seven eight zero, Kennedy Tower, runway two, cleared for takeoff, wind one eight zero at one zero.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9780V"
+            "value": "United 9780"
           },
           {
             "type": "runway",
@@ -3346,21 +3934,21 @@
       },
       {
         "id": "l2",
-        "t0": 8.95,
-        "t1": 14.41,
+        "t0": 8.66,
+        "t1": 12.71,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway two, November niner seven eight zero Victor."
+        "text": "Cleared for takeoff runway two, United niner seven eight zero."
       },
       {
         "id": "l3",
-        "t0": 15.21,
-        "t1": 22.89,
+        "t0": 13.51,
+        "t1": 20.83,
         "speaker": "ATC",
-        "text": "November niner seven eight zero Victor, turn left heading three zero zero, contact departure one two one point niner.",
+        "text": "United niner seven eight zero, turn left heading three zero zero, contact departure one two one point niner.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9780V"
+            "value": "United 9780"
           },
           {
             "type": "heading",
@@ -3374,21 +3962,21 @@
       },
       {
         "id": "l4",
-        "t0": 23.69,
-        "t1": 31.37,
+        "t0": 21.63,
+        "t1": 28.71,
         "speaker": "PILOT",
-        "text": "Left heading three zero zero, contact departure one two one point niner, November niner seven eight zero Victor."
+        "text": "Left heading three zero zero, contact departure one two one point niner, United niner seven eight zero."
       },
       {
         "id": "l5",
-        "t0": 32.17,
-        "t1": 37.39,
+        "t0": 29.51,
+        "t1": 33.74,
         "speaker": "ATC",
-        "text": "November niner seven eight zero Victor, climb and maintain four thousand feet.",
+        "text": "United niner seven eight zero, climb and maintain four thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N9780V"
+            "value": "United 9780"
           },
           {
             "type": "altitude",
@@ -3398,10 +3986,38 @@
       },
       {
         "id": "l6",
-        "t0": 38.19,
-        "t1": 43.24,
+        "t0": 34.54,
+        "t1": 38.98,
         "speaker": "PILOT",
-        "text": "Climb and maintain four thousand feet, November niner seven eight zero Victor."
+        "text": "Climb and maintain four thousand feet, United niner seven eight zero."
+      },
+      {
+        "id": "l7",
+        "t0": 39.78,
+        "t1": 43.46,
+        "speaker": "ATC",
+        "text": "United niner seven eight zero, line up and wait runway two."
+      },
+      {
+        "id": "l8",
+        "t0": 44.26,
+        "t1": 48.05,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two, United niner seven eight zero."
+      },
+      {
+        "id": "l9",
+        "t0": 48.85,
+        "t1": 52.48,
+        "speaker": "ATC",
+        "text": "United niner seven eight zero, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 53.28,
+        "t1": 56.88,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, United niner seven eight zero."
       }
     ],
     "questions": [
@@ -3430,7 +4046,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N9780V"
+        "answer": "United 9780"
       },
       {
         "id": "kjfk-syn-twr-02-q4",
@@ -3484,21 +4100,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KJFK/kjfk-syn-dep-03.mp3",
-    "durationSec": 31.87,
+    "durationSec": 47.53,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.24,
+        "t1": 5.83,
         "speaker": "ATC",
-        "text": "November seven eight zero eight November, Kennedy Departure, radar contact, climb and maintain six thousand feet.",
+        "text": "American seven eight zero eight, Kennedy Departure, radar contact, climb and maintain six thousand feet.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7808N"
+            "value": "American 7808"
           },
           {
             "type": "altitude",
@@ -3508,21 +4124,21 @@
       },
       {
         "id": "l2",
-        "t0": 7.04,
-        "t1": 11.61,
+        "t0": 6.63,
+        "t1": 11.48,
         "speaker": "PILOT",
-        "text": "Climb and maintain six thousand feet, November seven eight zero eight November."
+        "text": "Climb and maintain six thousand feet, American seven eight zero eight."
       },
       {
         "id": "l3",
-        "t0": 12.41,
-        "t1": 16.52,
+        "t0": 12.28,
+        "t1": 15.97,
         "speaker": "ATC",
-        "text": "November seven eight zero eight November, turn right heading two one zero.",
+        "text": "American seven eight zero eight, turn right heading two one zero.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7808N"
+            "value": "American 7808"
           },
           {
             "type": "heading",
@@ -3532,21 +4148,21 @@
       },
       {
         "id": "l4",
-        "t0": 17.32,
-        "t1": 21.42,
+        "t0": 16.77,
+        "t1": 20.5,
         "speaker": "PILOT",
-        "text": "Right heading two one zero, November seven eight zero eight November."
+        "text": "Right heading two one zero, American seven eight zero eight."
       },
       {
         "id": "l5",
-        "t0": 22.22,
-        "t1": 25.72,
+        "t0": 21.3,
+        "t1": 24.52,
         "speaker": "ATC",
-        "text": "November seven eight zero eight November, squawk four five seven seven.",
+        "text": "American seven eight zero eight, squawk four five seven seven.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N7808N"
+            "value": "American 7808"
           },
           {
             "type": "squawk",
@@ -3556,10 +4172,38 @@
       },
       {
         "id": "l6",
-        "t0": 26.52,
-        "t1": 31.87,
+        "t0": 25.32,
+        "t1": 29.55,
         "speaker": "PILOT",
-        "text": "Squawk four five seven seven, November seven eight zero eight November."
+        "text": "Squawk four five seven seven, American seven eight zero eight."
+      },
+      {
+        "id": "l7",
+        "t0": 30.35,
+        "t1": 33.98,
+        "speaker": "ATC",
+        "text": "American seven eight zero eight, reduce speed two five zero knots."
+      },
+      {
+        "id": "l8",
+        "t0": 34.78,
+        "t1": 39.59,
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, American seven eight zero eight."
+      },
+      {
+        "id": "l9",
+        "t0": 40.39,
+        "t1": 43.42,
+        "speaker": "ATC",
+        "text": "American seven eight zero eight, contact departure, good day."
+      },
+      {
+        "id": "l10",
+        "t0": 44.22,
+        "t1": 47.53,
+        "speaker": "PILOT",
+        "text": "Contact departure, American seven eight zero eight."
       }
     ],
     "questions": [
@@ -3588,7 +4232,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N7808N"
+        "answer": "American 7808"
       },
       {
         "id": "kjfk-syn-dep-03-q4",
@@ -3633,21 +4277,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KJFK/kjfk-syn-gnd-04.mp3",
-    "durationSec": 38.38,
+    "durationSec": 58.27,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.83,
+        "t1": 7.78,
         "speaker": "ATC",
-        "text": "November eight zero six eight Uniform, Kennedy Ground, taxi to runway three five left via Bravo, hold short of runway three five left.",
+        "text": "JetBlue eight zero six eight, Kennedy Ground, taxi to runway three five left via Bravo, hold short of runway three five left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N8068U"
+            "value": "JetBlue 8068"
           },
           {
             "type": "runway",
@@ -3665,21 +4309,21 @@
       },
       {
         "id": "l2",
-        "t0": 9.63,
-        "t1": 16.6,
+        "t0": 8.58,
+        "t1": 15.61,
         "speaker": "PILOT",
-        "text": "Taxi to runway three five left via Bravo, hold short of runway three five left, November eight zero six eight Uniform."
+        "text": "Taxi to runway three five left via Bravo, hold short of runway three five left, JetBlue eight zero six eight."
       },
       {
         "id": "l3",
-        "t0": 17.4,
-        "t1": 22.29,
+        "t0": 16.41,
+        "t1": 21.06,
         "speaker": "ATC",
-        "text": "November eight zero six eight Uniform, contact tower one one eight point three.",
+        "text": "JetBlue eight zero six eight, contact tower one one eight point three.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N8068U"
+            "value": "JetBlue 8068"
           },
           {
             "type": "frequency",
@@ -3689,21 +4333,21 @@
       },
       {
         "id": "l4",
-        "t0": 23.09,
-        "t1": 27.74,
+        "t0": 21.86,
+        "t1": 25.96,
         "speaker": "PILOT",
-        "text": "Contact tower one one eight point three, November eight zero six eight Uniform."
+        "text": "Contact tower one one eight point three, JetBlue eight zero six eight."
       },
       {
         "id": "l5",
-        "t0": 28.54,
-        "t1": 34.36,
+        "t0": 26.76,
+        "t1": 32.35,
         "speaker": "ATC",
-        "text": "November eight zero six eight Uniform, hold position, traffic on final runway three five left.",
+        "text": "JetBlue eight zero six eight, hold position, traffic on final runway three five left.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N8068U"
+            "value": "JetBlue 8068"
           },
           {
             "type": "holdShort",
@@ -3713,10 +4357,38 @@
       },
       {
         "id": "l6",
-        "t0": 35.16,
-        "t1": 38.38,
+        "t0": 33.15,
+        "t1": 35.87,
         "speaker": "PILOT",
-        "text": "Hold position, November eight zero six eight Uniform."
+        "text": "Hold position, JetBlue eight zero six eight."
+      },
+      {
+        "id": "l7",
+        "t0": 36.67,
+        "t1": 41.89,
+        "speaker": "ATC",
+        "text": "JetBlue eight zero six eight, cross runway three five left, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 42.69,
+        "t1": 47.34,
+        "speaker": "PILOT",
+        "text": "Cross runway three five left, hold position, JetBlue eight zero six eight."
+      },
+      {
+        "id": "l9",
+        "t0": 48.14,
+        "t1": 52.9,
+        "speaker": "ATC",
+        "text": "JetBlue eight zero six eight, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 53.7,
+        "t1": 58.27,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, JetBlue eight zero six eight."
       }
     ],
     "questions": [
@@ -3745,7 +4417,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N8068U"
+        "answer": "JetBlue 8068"
       },
       {
         "id": "kjfk-syn-gnd-04-q4",
@@ -3781,10 +4453,10 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/KJFK/kjfk-syn-twr-05.mp3",
-    "durationSec": 43.55,
+    "durationSec": 64.72,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
@@ -3795,7 +4467,7 @@
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N2690J"
+            "value": "Southwest 2690"
           },
           {
             "type": "runway",
@@ -3829,7 +4501,7 @@
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N2690J"
+            "value": "Southwest 2690"
           },
           {
             "type": "heading",
@@ -3857,7 +4529,7 @@
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N2690J"
+            "value": "Southwest 2690"
           },
           {
             "type": "altitude",
@@ -3871,6 +4543,34 @@
         "t1": 43.55,
         "speaker": "PILOT",
         "text": "Climb and maintain four thousand feet, November two six niner zero Juliett."
+      },
+      {
+        "id": "l7",
+        "t0": 44.35,
+        "t1": 49.1,
+        "speaker": "ATC",
+        "text": "November two six niner zero Juliett, line up and wait runway three five left."
+      },
+      {
+        "id": "l8",
+        "t0": 49.9,
+        "t1": 54.97,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway three five left, November two six niner zero Juliett."
+      },
+      {
+        "id": "l9",
+        "t0": 55.77,
+        "t1": 59.82,
+        "speaker": "ATC",
+        "text": "November two six niner zero Juliett, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 60.62,
+        "t1": 64.72,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, November two six niner zero Juliett."
       }
     ],
     "questions": [
@@ -3899,7 +4599,7 @@
           "tr": "Hangi çağrı işareti hitap ediliyor?",
           "en": "Which callsign is addressed?"
         },
-        "answer": "N2690J"
+        "answer": "Southwest 2690"
       },
       {
         "id": "kjfk-syn-twr-05-q4",
@@ -3953,21 +4653,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/RJTT/rjtt-syn-gnd-01.mp3",
-    "durationSec": 29.94,
+    "durationSec": 45.57,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.92,
+        "t1": 6.9,
         "speaker": "ATC",
-        "text": "November one two three Alpha, Tokyo Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
+        "text": "Japan one two three, Tokyo Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N123A"
+            "value": "Japan 123"
           },
           {
             "type": "runway",
@@ -3977,38 +4677,66 @@
       },
       {
         "id": "l2",
-        "t0": 8.72,
-        "t1": 15.51,
+        "t0": 7.7,
+        "t1": 14.59,
         "speaker": "PILOT",
-        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, November one two three Alpha."
+        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, Japan one two three."
       },
       {
         "id": "l3",
-        "t0": 16.31,
-        "t1": 19.21,
+        "t0": 15.39,
+        "t1": 17.59,
         "speaker": "ATC",
-        "text": "November one two three Alpha, readback correct."
+        "text": "Japan one two three, readback correct."
       },
       {
         "id": "l4",
-        "t0": 20.01,
-        "t1": 21.29,
+        "t0": 18.39,
+        "t1": 19.67,
         "speaker": "PILOT",
         "text": "Roger, taxiing."
       },
       {
         "id": "l5",
-        "t0": 22.09,
-        "t1": 26.42,
+        "t0": 20.47,
+        "t1": 23.65,
         "speaker": "ATC",
-        "text": "November one two three Alpha, monitor frequency, report when ready."
+        "text": "Japan one two three, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 27.22,
-        "t1": 29.94,
+        "t0": 24.45,
+        "t1": 26.99,
         "speaker": "PILOT",
-        "text": "Wilco, November one two three Alpha."
+        "text": "Wilco, Japan one two three."
+      },
+      {
+        "id": "l7",
+        "t0": 27.79,
+        "t1": 32.18,
+        "speaker": "ATC",
+        "text": "Japan one two three, cross runway one six right, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 32.98,
+        "t1": 36.89,
+        "speaker": "PILOT",
+        "text": "Cross runway one six right, hold position, Japan one two three."
+      },
+      {
+        "id": "l9",
+        "t0": 37.69,
+        "t1": 40.96,
+        "speaker": "ATC",
+        "text": "Japan one two three, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 41.76,
+        "t1": 45.57,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Japan one two three."
       }
     ],
     "questions": [],
@@ -4027,21 +4755,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/RJTT/rjtt-syn-twr-02.mp3",
-    "durationSec": 29.97,
+    "durationSec": 43.54,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.5,
+        "t1": 7.92,
         "speaker": "ATC",
-        "text": "November four five six Bravo, Tokyo Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
+        "text": "Japan four five six, Tokyo Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N456B"
+            "value": "Japan 456"
           },
           {
             "type": "runway",
@@ -4051,38 +4779,66 @@
       },
       {
         "id": "l2",
-        "t0": 8.3,
-        "t1": 12.82,
+        "t0": 8.72,
+        "t1": 12.76,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway one six right, November four five six Bravo."
+        "text": "Cleared for takeoff runway one six right, Japan four five six."
       },
       {
         "id": "l3",
-        "t0": 13.62,
-        "t1": 17.12,
+        "t0": 13.56,
+        "t1": 16.23,
         "speaker": "ATC",
-        "text": "November four five six Bravo, contact departure."
+        "text": "Japan four five six, contact departure."
       },
       {
         "id": "l4",
-        "t0": 17.92,
-        "t1": 21.1,
+        "t0": 17.03,
+        "t1": 19.59,
         "speaker": "PILOT",
-        "text": "Contact departure, November four five six Bravo."
+        "text": "Contact departure, Japan four five six."
       },
       {
         "id": "l5",
-        "t0": 21.9,
-        "t1": 26.55,
+        "t0": 20.39,
+        "t1": 24.25,
         "speaker": "ATC",
-        "text": "November four five six Bravo, monitor frequency, report when ready."
+        "text": "Japan four five six, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 27.35,
-        "t1": 29.97,
+        "t0": 25.05,
+        "t1": 27.07,
         "speaker": "PILOT",
-        "text": "Wilco, November four five six Bravo."
+        "text": "Wilco, Japan four five six."
+      },
+      {
+        "id": "l7",
+        "t0": 27.87,
+        "t1": 31.73,
+        "speaker": "ATC",
+        "text": "Japan four five six, line up and wait runway one six right."
+      },
+      {
+        "id": "l8",
+        "t0": 32.53,
+        "t1": 36.03,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway one six right, Japan four five six."
+      },
+      {
+        "id": "l9",
+        "t0": 36.83,
+        "t1": 39.78,
+        "speaker": "ATC",
+        "text": "Japan four five six, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 40.58,
+        "t1": 43.54,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Japan four five six."
       }
     ],
     "questions": [],
@@ -4101,21 +4857,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/RJTT/rjtt-syn-dep-03.mp3",
-    "durationSec": 31.14,
+    "durationSec": 45.05,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.39,
+        "t1": 7.44,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, Tokyo Departure, turn left heading two one zero, climb and maintain five thousand.",
+        "text": "Japan seven eight nine, Tokyo Departure, turn left heading two one zero, climb and maintain five thousand.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N789C"
+            "value": "Japan 789"
           },
           {
             "type": "heading",
@@ -4125,38 +4881,66 @@
       },
       {
         "id": "l2",
-        "t0": 8.19,
-        "t1": 13.6,
+        "t0": 8.24,
+        "t1": 13.1,
         "speaker": "PILOT",
-        "text": "Left heading two one zero, climb and maintain five thousand, November seven eight nine Charlie."
+        "text": "Left heading two one zero, climb and maintain five thousand, Japan seven eight nine."
       },
       {
         "id": "l3",
-        "t0": 14.4,
-        "t1": 17.95,
+        "t0": 13.9,
+        "t1": 16.7,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, radar contact."
+        "text": "Japan seven eight nine, radar contact."
       },
       {
         "id": "l4",
-        "t0": 18.75,
-        "t1": 21.89,
+        "t0": 17.5,
+        "t1": 20.27,
         "speaker": "PILOT",
-        "text": "Radar contact, November seven eight nine Charlie."
+        "text": "Radar contact, Japan seven eight nine."
       },
       {
         "id": "l5",
-        "t0": 22.69,
-        "t1": 27.68,
+        "t0": 21.07,
+        "t1": 25.09,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, monitor frequency, report when ready."
+        "text": "Japan seven eight nine, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 28.48,
-        "t1": 31.14,
+        "t0": 25.89,
+        "t1": 28.08,
         "speaker": "PILOT",
-        "text": "Wilco, November seven eight nine Charlie."
+        "text": "Wilco, Japan seven eight nine."
+      },
+      {
+        "id": "l7",
+        "t0": 28.88,
+        "t1": 32.57,
+        "speaker": "ATC",
+        "text": "Japan seven eight nine, reduce speed two five zero knots."
+      },
+      {
+        "id": "l8",
+        "t0": 33.37,
+        "t1": 37.16,
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, Japan seven eight nine."
+      },
+      {
+        "id": "l9",
+        "t0": 37.96,
+        "t1": 41.46,
+        "speaker": "ATC",
+        "text": "Japan seven eight nine, contact departure, good day."
+      },
+      {
+        "id": "l10",
+        "t0": 42.26,
+        "t1": 45.05,
+        "speaker": "PILOT",
+        "text": "Contact departure, Japan seven eight nine."
       }
     ],
     "questions": [],
@@ -4175,21 +4959,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/RJTT/rjtt-syn-gnd-04.mp3",
-    "durationSec": 27.85,
+    "durationSec": 42.05,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.48,
+        "t1": 5.46,
         "speaker": "ATC",
-        "text": "November two two one Delta, Tokyo Ground, taxi to runway two eight via Delta, hold short of Echo.",
+        "text": "Japan two two one, Tokyo Ground, taxi to runway two eight via Delta, hold short of Echo.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N221D"
+            "value": "Japan 221"
           },
           {
             "type": "runway",
@@ -4199,38 +4983,66 @@
       },
       {
         "id": "l2",
-        "t0": 7.28,
-        "t1": 13.16,
+        "t0": 6.26,
+        "t1": 11.85,
         "speaker": "PILOT",
-        "text": "Taxi to runway two eight via Delta, hold short of Echo, November two two one Delta."
+        "text": "Taxi to runway two eight via Delta, hold short of Echo, Japan two two one."
       },
       {
         "id": "l3",
-        "t0": 13.96,
-        "t1": 16.52,
+        "t0": 12.65,
+        "t1": 14.77,
         "speaker": "ATC",
-        "text": "November two two one Delta, readback correct."
+        "text": "Japan two two one, readback correct."
       },
       {
         "id": "l4",
-        "t0": 17.32,
-        "t1": 19.85,
+        "t0": 15.57,
+        "t1": 17.39,
         "speaker": "PILOT",
-        "text": "Roger, November two two one Delta."
+        "text": "Roger, Japan two two one."
       },
       {
         "id": "l5",
-        "t0": 20.65,
-        "t1": 24.2,
+        "t0": 18.19,
+        "t1": 21.38,
         "speaker": "ATC",
-        "text": "November two two one Delta, monitor frequency, report when ready."
+        "text": "Japan two two one, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 25,
-        "t1": 27.85,
+        "t0": 22.18,
+        "t1": 24.32,
         "speaker": "PILOT",
-        "text": "Wilco, November two two one Delta."
+        "text": "Wilco, Japan two two one."
+      },
+      {
+        "id": "l7",
+        "t0": 25.12,
+        "t1": 28.44,
+        "speaker": "ATC",
+        "text": "Japan two two one, cross runway two eight, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 29.24,
+        "t1": 32.98,
+        "speaker": "PILOT",
+        "text": "Cross runway two eight, hold position, Japan two two one."
+      },
+      {
+        "id": "l9",
+        "t0": 33.78,
+        "t1": 37.46,
+        "speaker": "ATC",
+        "text": "Japan two two one, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 38.26,
+        "t1": 42.05,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Japan two two one."
       }
     ],
     "questions": [],
@@ -4249,21 +5061,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/RJTT/rjtt-syn-twr-05.mp3",
-    "durationSec": 27.98,
+    "durationSec": 41.47,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.16,
+        "t1": 6.9,
         "speaker": "ATC",
-        "text": "November three one seven Echo, Tokyo Tower, runway two eight, cleared to land, wind two six zero at eight.",
+        "text": "Japan three one seven, Tokyo Tower, runway two eight, cleared to land, wind two six zero at eight.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N317E"
+            "value": "Japan 317"
           },
           {
             "type": "runway",
@@ -4273,38 +5085,66 @@
       },
       {
         "id": "l2",
-        "t0": 7.96,
-        "t1": 12.01,
+        "t0": 7.7,
+        "t1": 11.14,
         "speaker": "PILOT",
-        "text": "Cleared to land runway two eight, November three one seven Echo."
+        "text": "Cleared to land runway two eight, Japan three one seven."
       },
       {
         "id": "l3",
-        "t0": 12.81,
-        "t1": 16.44,
+        "t0": 11.94,
+        "t1": 15.34,
         "speaker": "ATC",
-        "text": "November three one seven Echo, go around, traffic on runway."
+        "text": "Japan three one seven, go around, traffic on runway."
       },
       {
         "id": "l4",
-        "t0": 17.24,
-        "t1": 19.8,
+        "t0": 16.14,
+        "t1": 18.44,
         "speaker": "PILOT",
-        "text": "Going around, November three one seven Echo."
+        "text": "Going around, Japan three one seven."
       },
       {
         "id": "l5",
-        "t0": 20.6,
-        "t1": 24.75,
+        "t0": 19.24,
+        "t1": 22.84,
         "speaker": "ATC",
-        "text": "November three one seven Echo, monitor frequency, report when ready."
+        "text": "Japan three one seven, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 25.55,
-        "t1": 27.98,
+        "t0": 23.64,
+        "t1": 25.52,
         "speaker": "PILOT",
-        "text": "Wilco, November three one seven Echo."
+        "text": "Wilco, Japan three one seven."
+      },
+      {
+        "id": "l7",
+        "t0": 26.32,
+        "t1": 29.72,
+        "speaker": "ATC",
+        "text": "Japan three one seven, line up and wait runway two eight."
+      },
+      {
+        "id": "l8",
+        "t0": 30.52,
+        "t1": 33.97,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two eight, Japan three one seven."
+      },
+      {
+        "id": "l9",
+        "t0": 34.77,
+        "t1": 37.72,
+        "speaker": "ATC",
+        "text": "Japan three one seven, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 38.52,
+        "t1": 41.47,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Japan three one seven."
       }
     ],
     "questions": [],
@@ -4323,21 +5163,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/LTFM/ltfm-syn-gnd-01.mp3",
-    "durationSec": 30.25,
+    "durationSec": 48.34,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.8,
+        "t1": 8.15,
         "speaker": "ATC",
-        "text": "November one two three Alpha, Istanbul Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
+        "text": "Turkish one two three, Istanbul Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N123A"
+            "value": "Turkish 123"
           },
           {
             "type": "runway",
@@ -4347,38 +5187,66 @@
       },
       {
         "id": "l2",
-        "t0": 9.6,
-        "t1": 15.92,
+        "t0": 8.95,
+        "t1": 15.98,
         "speaker": "PILOT",
-        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, November one two three Alpha."
+        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, Turkish one two three."
       },
       {
         "id": "l3",
-        "t0": 16.72,
-        "t1": 19.49,
+        "t0": 16.78,
+        "t1": 19.39,
         "speaker": "ATC",
-        "text": "November one two three Alpha, readback correct."
+        "text": "Turkish one two three, readback correct."
       },
       {
         "id": "l4",
-        "t0": 20.29,
-        "t1": 21.76,
+        "t0": 20.19,
+        "t1": 21.65,
         "speaker": "PILOT",
         "text": "Roger, taxiing."
       },
       {
         "id": "l5",
-        "t0": 22.56,
-        "t1": 27.08,
+        "t0": 22.45,
+        "t1": 26.27,
         "speaker": "ATC",
-        "text": "November one two three Alpha, monitor frequency, report when ready."
+        "text": "Turkish one two three, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 27.88,
-        "t1": 30.25,
+        "t0": 27.07,
+        "t1": 29.13,
         "speaker": "PILOT",
-        "text": "Wilco, November one two three Alpha."
+        "text": "Wilco, Turkish one two three."
+      },
+      {
+        "id": "l7",
+        "t0": 29.93,
+        "t1": 34.5,
+        "speaker": "ATC",
+        "text": "Turkish one two three, cross runway one six right, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 35.3,
+        "t1": 39.27,
+        "speaker": "PILOT",
+        "text": "Cross runway one six right, hold position, Turkish one two three."
+      },
+      {
+        "id": "l9",
+        "t0": 40.07,
+        "t1": 44.04,
+        "speaker": "ATC",
+        "text": "Turkish one two three, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 44.84,
+        "t1": 48.34,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Turkish one two three."
       }
     ],
     "questions": [],
@@ -4397,21 +5265,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/LTFM/ltfm-syn-twr-02.mp3",
-    "durationSec": 30.62,
+    "durationSec": 44.19,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.97,
+        "t1": 7.26,
         "speaker": "ATC",
-        "text": "November four five six Bravo, Istanbul Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
+        "text": "Turkish four five six, Istanbul Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N456B"
+            "value": "Turkish 456"
           },
           {
             "type": "runway",
@@ -4421,38 +5289,66 @@
       },
       {
         "id": "l2",
-        "t0": 8.77,
-        "t1": 13.76,
+        "t0": 8.06,
+        "t1": 13.29,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway one six right, November four five six Bravo."
+        "text": "Cleared for takeoff runway one six right, Turkish four five six."
       },
       {
         "id": "l3",
-        "t0": 14.56,
-        "t1": 17.4,
+        "t0": 14.09,
+        "t1": 16.39,
         "speaker": "ATC",
-        "text": "November four five six Bravo, contact departure."
+        "text": "Turkish four five six, contact departure."
       },
       {
         "id": "l4",
-        "t0": 18.2,
-        "t1": 21.42,
+        "t0": 17.19,
+        "t1": 19.9,
         "speaker": "PILOT",
-        "text": "Contact departure, November four five six Bravo."
+        "text": "Contact departure, Turkish four five six."
       },
       {
         "id": "l5",
-        "t0": 22.22,
-        "t1": 26.61,
+        "t0": 20.7,
+        "t1": 24.07,
         "speaker": "ATC",
-        "text": "November four five six Bravo, monitor frequency, report when ready."
+        "text": "Turkish four five six, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 27.41,
-        "t1": 30.62,
+        "t0": 24.87,
+        "t1": 27.67,
         "speaker": "PILOT",
-        "text": "Wilco, November four five six Bravo."
+        "text": "Wilco, Turkish four five six."
+      },
+      {
+        "id": "l7",
+        "t0": 28.47,
+        "t1": 31.92,
+        "speaker": "ATC",
+        "text": "Turkish four five six, line up and wait runway one six right."
+      },
+      {
+        "id": "l8",
+        "t0": 32.72,
+        "t1": 36.53,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway one six right, Turkish four five six."
+      },
+      {
+        "id": "l9",
+        "t0": 37.33,
+        "t1": 39.99,
+        "speaker": "ATC",
+        "text": "Turkish four five six, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 40.79,
+        "t1": 44.19,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Turkish four five six."
       }
     ],
     "questions": [],
@@ -4471,21 +5367,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/LTFM/ltfm-syn-dep-03.mp3",
-    "durationSec": 30.33,
+    "durationSec": 43.85,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.16,
+        "t1": 7.03,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, Istanbul Departure, turn left heading two one zero, climb and maintain five thousand.",
+        "text": "Turkish seven eight nine, Istanbul Departure, turn left heading two one zero, climb and maintain five thousand.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N789C"
+            "value": "Turkish 789"
           },
           {
             "type": "heading",
@@ -4495,38 +5391,66 @@
       },
       {
         "id": "l2",
-        "t0": 7.96,
-        "t1": 13.31,
+        "t0": 7.83,
+        "t1": 13.29,
         "speaker": "PILOT",
-        "text": "Left heading two one zero, climb and maintain five thousand, November seven eight nine Charlie."
+        "text": "Left heading two one zero, climb and maintain five thousand, Turkish seven eight nine."
       },
       {
         "id": "l3",
-        "t0": 14.11,
-        "t1": 17.3,
+        "t0": 14.09,
+        "t1": 16.62,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, radar contact."
+        "text": "Turkish seven eight nine, radar contact."
       },
       {
         "id": "l4",
-        "t0": 18.1,
-        "t1": 21.08,
+        "t0": 17.42,
+        "t1": 20.19,
         "speaker": "PILOT",
-        "text": "Radar contact, November seven eight nine Charlie."
+        "text": "Radar contact, Turkish seven eight nine."
       },
       {
         "id": "l5",
-        "t0": 21.88,
-        "t1": 26.34,
+        "t0": 20.99,
+        "t1": 24.8,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, monitor frequency, report when ready."
+        "text": "Turkish seven eight nine, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 27.14,
-        "t1": 30.33,
+        "t0": 25.6,
+        "t1": 27.8,
         "speaker": "PILOT",
-        "text": "Wilco, November seven eight nine Charlie."
+        "text": "Wilco, Turkish seven eight nine."
+      },
+      {
+        "id": "l7",
+        "t0": 28.6,
+        "t1": 31.97,
+        "speaker": "ATC",
+        "text": "Turkish seven eight nine, reduce speed two five zero knots."
+      },
+      {
+        "id": "l8",
+        "t0": 32.77,
+        "t1": 36.56,
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, Turkish seven eight nine."
+      },
+      {
+        "id": "l9",
+        "t0": 37.36,
+        "t1": 40.39,
+        "speaker": "ATC",
+        "text": "Turkish seven eight nine, contact departure, good day."
+      },
+      {
+        "id": "l10",
+        "t0": 41.19,
+        "t1": 43.85,
+        "speaker": "PILOT",
+        "text": "Contact departure, Turkish seven eight nine."
       }
     ],
     "questions": [],
@@ -4545,21 +5469,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/LTFM/ltfm-syn-gnd-04.mp3",
-    "durationSec": 29.89,
+    "durationSec": 44.63,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.2,
+        "t1": 6.71,
         "speaker": "ATC",
-        "text": "November two two one Delta, Istanbul Ground, taxi to runway two eight via Delta, hold short of Echo.",
+        "text": "Turkish two two one, Istanbul Ground, taxi to runway two eight via Delta, hold short of Echo.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N221D"
+            "value": "Turkish 221"
           },
           {
             "type": "runway",
@@ -4569,38 +5493,66 @@
       },
       {
         "id": "l2",
-        "t0": 9,
-        "t1": 14.12,
+        "t0": 7.51,
+        "t1": 12.4,
         "speaker": "PILOT",
-        "text": "Taxi to runway two eight via Delta, hold short of Echo, November two two one Delta."
+        "text": "Taxi to runway two eight via Delta, hold short of Echo, Turkish two two one."
       },
       {
         "id": "l3",
-        "t0": 14.92,
-        "t1": 17.95,
+        "t0": 13.2,
+        "t1": 15.97,
         "speaker": "ATC",
-        "text": "November two two one Delta, readback correct."
+        "text": "Turkish two two one, readback correct."
       },
       {
         "id": "l4",
-        "t0": 18.75,
-        "t1": 21.18,
+        "t0": 16.77,
+        "t1": 18.54,
         "speaker": "PILOT",
-        "text": "Roger, November two two one Delta."
+        "text": "Roger, Turkish two two one."
       },
       {
         "id": "l5",
-        "t0": 21.98,
-        "t1": 26.61,
+        "t0": 19.34,
+        "t1": 23.26,
         "speaker": "ATC",
-        "text": "November two two one Delta, monitor frequency, report when ready."
+        "text": "Turkish two two one, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 27.41,
-        "t1": 29.89,
+        "t0": 24.06,
+        "t1": 26.13,
         "speaker": "PILOT",
-        "text": "Wilco, November two two one Delta."
+        "text": "Wilco, Turkish two two one."
+      },
+      {
+        "id": "l7",
+        "t0": 26.93,
+        "t1": 30.9,
+        "speaker": "ATC",
+        "text": "Turkish two two one, cross runway two eight, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 31.7,
+        "t1": 35.3,
+        "speaker": "PILOT",
+        "text": "Cross runway two eight, hold position, Turkish two two one."
+      },
+      {
+        "id": "l9",
+        "t0": 36.1,
+        "t1": 39.97,
+        "speaker": "ATC",
+        "text": "Turkish two two one, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 40.77,
+        "t1": 44.63,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Turkish two two one."
       }
     ],
     "questions": [],
@@ -4619,21 +5571,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/LTFM/ltfm-syn-twr-05.mp3",
-    "durationSec": 29,
+    "durationSec": 39.57,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.61,
+        "t1": 5.59,
         "speaker": "ATC",
-        "text": "November three one seven Echo, Istanbul Tower, runway two eight, cleared to land, wind two six zero at eight.",
+        "text": "Turkish three one seven, Istanbul Tower, runway two eight, cleared to land, wind two six zero at eight.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N317E"
+            "value": "Turkish 317"
           },
           {
             "type": "runway",
@@ -4643,38 +5595,66 @@
       },
       {
         "id": "l2",
-        "t0": 7.41,
-        "t1": 12.11,
+        "t0": 6.39,
+        "t1": 9.94,
         "speaker": "PILOT",
-        "text": "Cleared to land runway two eight, November three one seven Echo."
+        "text": "Cleared to land runway two eight, Turkish three one seven."
       },
       {
         "id": "l3",
-        "t0": 12.91,
-        "t1": 16.18,
+        "t0": 10.74,
+        "t1": 13.59,
         "speaker": "ATC",
-        "text": "November three one seven Echo, go around, traffic on runway."
+        "text": "Turkish three one seven, go around, traffic on runway."
       },
       {
         "id": "l4",
-        "t0": 16.98,
-        "t1": 19.88,
+        "t0": 14.39,
+        "t1": 16.77,
         "speaker": "PILOT",
-        "text": "Going around, November three one seven Echo."
+        "text": "Going around, Turkish three one seven."
       },
       {
         "id": "l5",
-        "t0": 20.68,
-        "t1": 24.41,
+        "t0": 17.57,
+        "t1": 20.83,
         "speaker": "ATC",
-        "text": "November three one seven Echo, monitor frequency, report when ready."
+        "text": "Turkish three one seven, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 25.21,
-        "t1": 29,
+        "t0": 21.63,
+        "t1": 23.77,
         "speaker": "PILOT",
-        "text": "Wilco, November three one seven Echo."
+        "text": "Wilco, Turkish three one seven."
+      },
+      {
+        "id": "l7",
+        "t0": 24.57,
+        "t1": 27.66,
+        "speaker": "ATC",
+        "text": "Turkish three one seven, line up and wait runway two eight."
+      },
+      {
+        "id": "l8",
+        "t0": 28.46,
+        "t1": 31.85,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two eight, Turkish three one seven."
+      },
+      {
+        "id": "l9",
+        "t0": 32.65,
+        "t1": 35.5,
+        "speaker": "ATC",
+        "text": "Turkish three one seven, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 36.3,
+        "t1": 39.57,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Turkish three one seven."
       }
     ],
     "questions": [],
@@ -4693,21 +5673,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/OMDB/omdb-syn-gnd-01.mp3",
-    "durationSec": 29.7,
+    "durationSec": 46.96,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.55,
+        "t1": 7.37,
         "speaker": "ATC",
-        "text": "November one two three Alpha, Dubai Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
+        "text": "Emirates one two three, Dubai Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N123A"
+            "value": "Emirates 123"
           },
           {
             "type": "runway",
@@ -4717,38 +5697,66 @@
       },
       {
         "id": "l2",
-        "t0": 8.35,
-        "t1": 15.06,
+        "t0": 8.17,
+        "t1": 14.72,
         "speaker": "PILOT",
-        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, November one two three Alpha."
+        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, Emirates one two three."
       },
       {
         "id": "l3",
-        "t0": 15.86,
-        "t1": 19.23,
+        "t0": 15.52,
+        "t1": 18,
         "speaker": "ATC",
-        "text": "November one two three Alpha, readback correct."
+        "text": "Emirates one two three, readback correct."
       },
       {
         "id": "l4",
-        "t0": 20.03,
-        "t1": 21.39,
+        "t0": 18.8,
+        "t1": 20.16,
         "speaker": "PILOT",
         "text": "Roger, taxiing."
       },
       {
         "id": "l5",
-        "t0": 22.19,
-        "t1": 26.48,
+        "t0": 20.96,
+        "t1": 24.7,
         "speaker": "ATC",
-        "text": "November one two three Alpha, monitor frequency, report when ready."
+        "text": "Emirates one two three, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 27.28,
-        "t1": 29.7,
+        "t0": 25.5,
+        "t1": 27.69,
         "speaker": "PILOT",
-        "text": "Wilco, November one two three Alpha."
+        "text": "Wilco, Emirates one two three."
+      },
+      {
+        "id": "l7",
+        "t0": 28.49,
+        "t1": 32.7,
+        "speaker": "ATC",
+        "text": "Emirates one two three, cross runway one six right, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 33.5,
+        "t1": 37.7,
+        "speaker": "PILOT",
+        "text": "Cross runway one six right, hold position, Emirates one two three."
+      },
+      {
+        "id": "l9",
+        "t0": 38.5,
+        "t1": 41.95,
+        "speaker": "ATC",
+        "text": "Emirates one two three, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 42.75,
+        "t1": 46.96,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Emirates one two three."
       }
     ],
     "questions": [],
@@ -4767,21 +5775,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/OMDB/omdb-syn-twr-02.mp3",
-    "durationSec": 31.12,
+    "durationSec": 45.5,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.73,
+        "t1": 8.1,
         "speaker": "ATC",
-        "text": "November four five six Bravo, Dubai Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
+        "text": "Emirates four five six, Dubai Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N456B"
+            "value": "Emirates 456"
           },
           {
             "type": "runway",
@@ -4791,38 +5799,66 @@
       },
       {
         "id": "l2",
-        "t0": 8.53,
-        "t1": 13.29,
+        "t0": 8.9,
+        "t1": 12.87,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway one six right, November four five six Bravo."
+        "text": "Cleared for takeoff runway one six right, Emirates four five six."
       },
       {
         "id": "l3",
-        "t0": 14.09,
-        "t1": 17.72,
+        "t0": 13.67,
+        "t1": 16.44,
         "speaker": "ATC",
-        "text": "November four five six Bravo, contact departure."
+        "text": "Emirates four five six, contact departure."
       },
       {
         "id": "l4",
-        "t0": 18.52,
-        "t1": 21.73,
+        "t0": 17.24,
+        "t1": 20.01,
         "speaker": "PILOT",
-        "text": "Contact departure, November four five six Bravo."
+        "text": "Contact departure, Emirates four five six."
       },
       {
         "id": "l5",
-        "t0": 22.53,
-        "t1": 27.52,
+        "t0": 20.81,
+        "t1": 25.14,
         "speaker": "ATC",
-        "text": "November four five six Bravo, monitor frequency, report when ready."
+        "text": "Emirates four five six, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 28.32,
-        "t1": 31.12,
+        "t0": 25.94,
+        "t1": 27.9,
         "speaker": "PILOT",
-        "text": "Wilco, November four five six Bravo."
+        "text": "Wilco, Emirates four five six."
+      },
+      {
+        "id": "l7",
+        "t0": 28.7,
+        "t1": 32.99,
+        "speaker": "ATC",
+        "text": "Emirates four five six, line up and wait runway one six right."
+      },
+      {
+        "id": "l8",
+        "t0": 33.79,
+        "t1": 37.42,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway one six right, Emirates four five six."
+      },
+      {
+        "id": "l9",
+        "t0": 38.22,
+        "t1": 41.48,
+        "speaker": "ATC",
+        "text": "Emirates four five six, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 42.28,
+        "t1": 45.5,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Emirates four five six."
       }
     ],
     "questions": [],
@@ -4841,21 +5877,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/OMDB/omdb-syn-dep-03.mp3",
-    "durationSec": 31.61,
+    "durationSec": 42.99,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.24,
+        "t1": 6.06,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, Dubai Departure, turn left heading two one zero, climb and maintain five thousand.",
+        "text": "Emirates seven eight nine, Dubai Departure, turn left heading two one zero, climb and maintain five thousand.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N789C"
+            "value": "Emirates 789"
           },
           {
             "type": "heading",
@@ -4865,38 +5901,66 @@
       },
       {
         "id": "l2",
-        "t0": 7.04,
-        "t1": 13.29,
+        "t0": 6.86,
+        "t1": 12.14,
         "speaker": "PILOT",
-        "text": "Left heading two one zero, climb and maintain five thousand, November seven eight nine Charlie."
+        "text": "Left heading two one zero, climb and maintain five thousand, Emirates seven eight nine."
       },
       {
         "id": "l3",
-        "t0": 14.09,
-        "t1": 16.99,
+        "t0": 12.94,
+        "t1": 15.37,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, radar contact."
+        "text": "Emirates seven eight nine, radar contact."
       },
       {
         "id": "l4",
-        "t0": 17.79,
-        "t1": 21.76,
+        "t0": 16.17,
+        "t1": 18.88,
         "speaker": "PILOT",
-        "text": "Radar contact, November seven eight nine Charlie."
+        "text": "Radar contact, Emirates seven eight nine."
       },
       {
         "id": "l5",
-        "t0": 22.56,
-        "t1": 27.18,
+        "t0": 19.68,
+        "t1": 23.31,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, monitor frequency, report when ready."
+        "text": "Emirates seven eight nine, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 27.98,
-        "t1": 31.61,
+        "t0": 24.11,
+        "t1": 27.07,
         "speaker": "PILOT",
-        "text": "Wilco, November seven eight nine Charlie."
+        "text": "Wilco, Emirates seven eight nine."
+      },
+      {
+        "id": "l7",
+        "t0": 27.87,
+        "t1": 31.05,
+        "speaker": "ATC",
+        "text": "Emirates seven eight nine, reduce speed two five zero knots."
+      },
+      {
+        "id": "l8",
+        "t0": 31.85,
+        "t1": 35.77,
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, Emirates seven eight nine."
+      },
+      {
+        "id": "l9",
+        "t0": 36.57,
+        "t1": 39.42,
+        "speaker": "ATC",
+        "text": "Emirates seven eight nine, contact departure, good day."
+      },
+      {
+        "id": "l10",
+        "t0": 40.22,
+        "t1": 42.99,
+        "speaker": "PILOT",
+        "text": "Contact departure, Emirates seven eight nine."
       }
     ],
     "questions": [],
@@ -4915,21 +5979,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/OMDB/omdb-syn-gnd-04.mp3",
-    "durationSec": 27.85,
+    "durationSec": 43.54,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.43,
+        "t1": 5.83,
         "speaker": "ATC",
-        "text": "November two two one Delta, Dubai Ground, taxi to runway two eight via Delta, hold short of Echo.",
+        "text": "Emirates two two one, Dubai Ground, taxi to runway two eight via Delta, hold short of Echo.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N221D"
+            "value": "Emirates 221"
           },
           {
             "type": "runway",
@@ -4939,38 +6003,66 @@
       },
       {
         "id": "l2",
-        "t0": 7.23,
-        "t1": 12.5,
+        "t0": 6.63,
+        "t1": 11.9,
         "speaker": "PILOT",
-        "text": "Taxi to runway two eight via Delta, hold short of Echo, November two two one Delta."
+        "text": "Taxi to runway two eight via Delta, hold short of Echo, Emirates two two one."
       },
       {
         "id": "l3",
-        "t0": 13.3,
-        "t1": 16.44,
+        "t0": 12.7,
+        "t1": 15.18,
         "speaker": "ATC",
-        "text": "November two two one Delta, readback correct."
+        "text": "Emirates two two one, readback correct."
       },
       {
         "id": "l4",
-        "t0": 17.24,
-        "t1": 19.67,
+        "t0": 15.98,
+        "t1": 17.92,
         "speaker": "PILOT",
-        "text": "Roger, November two two one Delta."
+        "text": "Roger, Emirates two two one."
       },
       {
         "id": "l5",
-        "t0": 20.47,
-        "t1": 24.75,
+        "t0": 18.72,
+        "t1": 22.35,
         "speaker": "ATC",
-        "text": "November two two one Delta, monitor frequency, report when ready."
+        "text": "Emirates two two one, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 25.55,
-        "t1": 27.85,
+        "t0": 23.15,
+        "t1": 25.21,
         "speaker": "PILOT",
-        "text": "Wilco, November two two one Delta."
+        "text": "Wilco, Emirates two two one."
+      },
+      {
+        "id": "l7",
+        "t0": 26.01,
+        "t1": 30.16,
+        "speaker": "ATC",
+        "text": "Emirates two two one, cross runway two eight, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 30.96,
+        "t1": 34.6,
+        "speaker": "PILOT",
+        "text": "Cross runway two eight, hold position, Emirates two two one."
+      },
+      {
+        "id": "l9",
+        "t0": 35.4,
+        "t1": 38.95,
+        "speaker": "ATC",
+        "text": "Emirates two two one, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 39.75,
+        "t1": 43.54,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, Emirates two two one."
       }
     ],
     "questions": [],
@@ -4989,21 +6081,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/OMDB/omdb-syn-twr-05.mp3",
-    "durationSec": 29.08,
+    "durationSec": 42.36,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.58,
+        "t1": 6.84,
         "speaker": "ATC",
-        "text": "November three one seven Echo, Dubai Tower, runway two eight, cleared to land, wind two six zero at eight.",
+        "text": "Emirates three one seven, Dubai Tower, runway two eight, cleared to land, wind two six zero at eight.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N317E"
+            "value": "Emirates 317"
           },
           {
             "type": "runway",
@@ -5013,38 +6105,66 @@
       },
       {
         "id": "l2",
-        "t0": 8.38,
-        "t1": 12.35,
+        "t0": 7.64,
+        "t1": 11.14,
         "speaker": "PILOT",
-        "text": "Cleared to land runway two eight, November three one seven Echo."
+        "text": "Cleared to land runway two eight, Emirates three one seven."
       },
       {
         "id": "l3",
-        "t0": 13.15,
-        "t1": 16.83,
+        "t0": 11.94,
+        "t1": 15.34,
         "speaker": "ATC",
-        "text": "November three one seven Echo, go around, traffic on runway."
+        "text": "Emirates three one seven, go around, traffic on runway."
       },
       {
         "id": "l4",
-        "t0": 17.63,
-        "t1": 20.16,
+        "t0": 16.14,
+        "t1": 18.26,
         "speaker": "PILOT",
-        "text": "Going around, November three one seven Echo."
+        "text": "Going around, Emirates three one seven."
       },
       {
         "id": "l5",
-        "t0": 20.96,
-        "t1": 25.43,
+        "t0": 19.06,
+        "t1": 23.08,
         "speaker": "ATC",
-        "text": "November three one seven Echo, monitor frequency, report when ready."
+        "text": "Emirates three one seven, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 26.23,
-        "t1": 29.08,
+        "t0": 23.88,
+        "t1": 26.07,
         "speaker": "PILOT",
-        "text": "Wilco, November three one seven Echo."
+        "text": "Wilco, Emirates three one seven."
+      },
+      {
+        "id": "l7",
+        "t0": 26.87,
+        "t1": 30.48,
+        "speaker": "ATC",
+        "text": "Emirates three one seven, line up and wait runway two eight."
+      },
+      {
+        "id": "l8",
+        "t0": 31.28,
+        "t1": 34.36,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two eight, Emirates three one seven."
+      },
+      {
+        "id": "l9",
+        "t0": 35.16,
+        "t1": 38.48,
+        "speaker": "ATC",
+        "text": "Emirates three one seven, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 39.28,
+        "t1": 42.36,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, Emirates three one seven."
       }
     ],
     "questions": [],
@@ -5063,21 +6183,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/FACT/fact-syn-gnd-01.mp3",
-    "durationSec": 29.65,
+    "durationSec": 49.91,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.63,
+        "t1": 7.97,
         "speaker": "ATC",
-        "text": "November one two three Alpha, Cape Town Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
+        "text": "South African one two three, Cape Town Ground, taxi to runway one six right via Charlie, hold short of runway one six right.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N123A"
+            "value": "South African 123"
           },
           {
             "type": "runway",
@@ -5087,38 +6207,66 @@
       },
       {
         "id": "l2",
-        "t0": 8.43,
-        "t1": 15.22,
+        "t0": 8.77,
+        "t1": 15.43,
         "speaker": "PILOT",
-        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, November one two three Alpha."
+        "text": "Taxi to runway one six right via Charlie, hold short of runway one six right, South African one two three."
       },
       {
         "id": "l3",
-        "t0": 16.02,
-        "t1": 18.92,
+        "t0": 16.23,
+        "t1": 18.95,
         "speaker": "ATC",
-        "text": "November one two three Alpha, readback correct."
+        "text": "South African one two three, readback correct."
       },
       {
         "id": "l4",
-        "t0": 19.72,
-        "t1": 21,
+        "t0": 19.75,
+        "t1": 21.03,
         "speaker": "PILOT",
         "text": "Roger, taxiing."
       },
       {
         "id": "l5",
-        "t0": 21.8,
-        "t1": 26.14,
+        "t0": 21.83,
+        "t1": 25.38,
         "speaker": "ATC",
-        "text": "November one two three Alpha, monitor frequency, report when ready."
+        "text": "South African one two three, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 26.94,
-        "t1": 29.65,
+        "t0": 26.18,
+        "t1": 28.95,
         "speaker": "PILOT",
-        "text": "Wilco, November one two three Alpha."
+        "text": "Wilco, South African one two three."
+      },
+      {
+        "id": "l7",
+        "t0": 29.75,
+        "t1": 34.45,
+        "speaker": "ATC",
+        "text": "South African one two three, cross runway one six right, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 35.25,
+        "t1": 40.29,
+        "speaker": "PILOT",
+        "text": "Cross runway one six right, hold position, South African one two three."
+      },
+      {
+        "id": "l9",
+        "t0": 41.09,
+        "t1": 45.01,
+        "speaker": "ATC",
+        "text": "South African one two three, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 45.81,
+        "t1": 49.91,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, South African one two three."
       }
     ],
     "questions": [],
@@ -5137,21 +6285,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/FACT/fact-syn-twr-02.mp3",
-    "durationSec": 30.1,
+    "durationSec": 47.56,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 7.63,
+        "t1": 7.81,
         "speaker": "ATC",
-        "text": "November four five six Bravo, Cape Town Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
+        "text": "South African four five six, Cape Town Tower, runway one six right, cleared for takeoff, wind two seven zero at six.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N456B"
+            "value": "South African 456"
           },
           {
             "type": "runway",
@@ -5161,38 +6309,66 @@
       },
       {
         "id": "l2",
-        "t0": 8.43,
-        "t1": 12.95,
+        "t0": 8.61,
+        "t1": 13.23,
         "speaker": "PILOT",
-        "text": "Cleared for takeoff runway one six right, November four five six Bravo."
+        "text": "Cleared for takeoff runway one six right, South African four five six."
       },
       {
         "id": "l3",
-        "t0": 13.75,
-        "t1": 17.25,
+        "t0": 14.03,
+        "t1": 17.01,
         "speaker": "ATC",
-        "text": "November four five six Bravo, contact departure."
+        "text": "South African four five six, contact departure."
       },
       {
         "id": "l4",
-        "t0": 18.05,
-        "t1": 21.23,
+        "t0": 17.81,
+        "t1": 20.84,
         "speaker": "PILOT",
-        "text": "Contact departure, November four five six Bravo."
+        "text": "Contact departure, South African four five six."
       },
       {
         "id": "l5",
-        "t0": 22.03,
-        "t1": 26.68,
+        "t0": 21.64,
+        "t1": 26.29,
         "speaker": "ATC",
-        "text": "November four five six Bravo, monitor frequency, report when ready."
+        "text": "South African four five six, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 27.48,
-        "t1": 30.1,
+        "t0": 27.09,
+        "t1": 29.65,
         "speaker": "PILOT",
-        "text": "Wilco, November four five six Bravo."
+        "text": "Wilco, South African four five six."
+      },
+      {
+        "id": "l7",
+        "t0": 30.45,
+        "t1": 34.66,
+        "speaker": "ATC",
+        "text": "South African four five six, line up and wait runway one six right."
+      },
+      {
+        "id": "l8",
+        "t0": 35.46,
+        "t1": 39.51,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway one six right, South African four five six."
+      },
+      {
+        "id": "l9",
+        "t0": 40.31,
+        "t1": 43.39,
+        "speaker": "ATC",
+        "text": "South African four five six, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 44.19,
+        "t1": 47.56,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, South African four five six."
       }
     ],
     "questions": [],
@@ -5211,21 +6387,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/FACT/fact-syn-dep-03.mp3",
-    "durationSec": 31.95,
+    "durationSec": 47.59,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 8.2,
+        "t1": 7.78,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, Cape Town Departure, turn left heading two one zero, climb and maintain five thousand.",
+        "text": "South African seven eight nine, Cape Town Departure, turn left heading two one zero, climb and maintain five thousand.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N789C"
+            "value": "South African 789"
           },
           {
             "type": "heading",
@@ -5235,38 +6411,66 @@
       },
       {
         "id": "l2",
-        "t0": 9,
-        "t1": 14.41,
+        "t0": 8.58,
+        "t1": 14.07,
         "speaker": "PILOT",
-        "text": "Left heading two one zero, climb and maintain five thousand, November seven eight nine Charlie."
+        "text": "Left heading two one zero, climb and maintain five thousand, South African seven eight nine."
       },
       {
         "id": "l3",
-        "t0": 15.21,
-        "t1": 18.76,
+        "t0": 14.87,
+        "t1": 17.9,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, radar contact."
+        "text": "South African seven eight nine, radar contact."
       },
       {
         "id": "l4",
-        "t0": 19.56,
-        "t1": 22.7,
+        "t0": 18.7,
+        "t1": 21.55,
         "speaker": "PILOT",
-        "text": "Radar contact, November seven eight nine Charlie."
+        "text": "Radar contact, South African seven eight nine."
       },
       {
         "id": "l5",
-        "t0": 23.5,
-        "t1": 28.49,
+        "t0": 22.35,
+        "t1": 26.55,
         "speaker": "ATC",
-        "text": "November seven eight nine Charlie, monitor frequency, report when ready."
+        "text": "South African seven eight nine, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 29.29,
-        "t1": 31.95,
+        "t0": 27.35,
+        "t1": 29.65,
         "speaker": "PILOT",
-        "text": "Wilco, November seven eight nine Charlie."
+        "text": "Wilco, South African seven eight nine."
+      },
+      {
+        "id": "l7",
+        "t0": 30.45,
+        "t1": 34.48,
+        "speaker": "ATC",
+        "text": "South African seven eight nine, reduce speed two five zero knots."
+      },
+      {
+        "id": "l8",
+        "t0": 35.28,
+        "t1": 39.38,
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, South African seven eight nine."
+      },
+      {
+        "id": "l9",
+        "t0": 40.18,
+        "t1": 43.81,
+        "speaker": "ATC",
+        "text": "South African seven eight nine, contact departure, good day."
+      },
+      {
+        "id": "l10",
+        "t0": 44.61,
+        "t1": 47.59,
+        "speaker": "PILOT",
+        "text": "Contact departure, South African seven eight nine."
       }
     ],
     "questions": [],
@@ -5285,21 +6489,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/FACT/fact-syn-gnd-04.mp3",
-    "durationSec": 28.16,
+    "durationSec": 47.53,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.79,
+        "t1": 6.32,
         "speaker": "ATC",
-        "text": "November two two one Delta, Cape Town Ground, taxi to runway two eight via Delta, hold short of Echo.",
+        "text": "South African two two one, Cape Town Ground, taxi to runway two eight via Delta, hold short of Echo.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N221D"
+            "value": "South African 221"
           },
           {
             "type": "runway",
@@ -5309,38 +6513,66 @@
       },
       {
         "id": "l2",
-        "t0": 7.59,
-        "t1": 13.47,
+        "t0": 7.12,
+        "t1": 12.24,
         "speaker": "PILOT",
-        "text": "Taxi to runway two eight via Delta, hold short of Echo, November two two one Delta."
+        "text": "Taxi to runway two eight via Delta, hold short of Echo, South African two two one."
       },
       {
         "id": "l3",
-        "t0": 14.27,
-        "t1": 16.83,
+        "t0": 13.04,
+        "t1": 15.52,
         "speaker": "ATC",
-        "text": "November two two one Delta, readback correct."
+        "text": "South African two two one, readback correct."
       },
       {
         "id": "l4",
-        "t0": 17.63,
-        "t1": 20.16,
+        "t0": 16.32,
+        "t1": 18.62,
         "speaker": "PILOT",
-        "text": "Roger, November two two one Delta."
+        "text": "Roger, South African two two one."
       },
       {
         "id": "l5",
-        "t0": 20.96,
-        "t1": 24.52,
+        "t0": 19.42,
+        "t1": 23.24,
         "speaker": "ATC",
-        "text": "November two two one Delta, monitor frequency, report when ready."
+        "text": "South African two two one, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 25.32,
-        "t1": 28.16,
+        "t0": 24.04,
+        "t1": 27.12,
         "speaker": "PILOT",
-        "text": "Wilco, November two two one Delta."
+        "text": "Wilco, South African two two one."
+      },
+      {
+        "id": "l7",
+        "t0": 27.92,
+        "t1": 32.67,
+        "speaker": "ATC",
+        "text": "South African two two one, cross runway two eight, then hold position."
+      },
+      {
+        "id": "l8",
+        "t0": 33.47,
+        "t1": 37.86,
+        "speaker": "PILOT",
+        "text": "Cross runway two eight, hold position, South African two two one."
+      },
+      {
+        "id": "l9",
+        "t0": 38.66,
+        "t1": 42.45,
+        "speaker": "ATC",
+        "text": "South African two two one, expect further clearance, hold position."
+      },
+      {
+        "id": "l10",
+        "t0": 43.25,
+        "t1": 47.53,
+        "speaker": "PILOT",
+        "text": "Expect further clearance, hold position, South African two two one."
       }
     ],
     "questions": [],
@@ -5359,21 +6591,21 @@
     "source": "synthetic",
     "synthetic": true,
     "audio": "audio/FACT/fact-syn-twr-05.mp3",
-    "durationSec": 27.77,
+    "durationSec": 44.82,
     "difficulty": 2,
-    "transcriptStatus": "approved",
-    "status": "approved",
+    "transcriptStatus": "draft",
+    "status": "draft",
     "lines": [
       {
         "id": "l1",
         "t0": 0,
-        "t1": 6.95,
+        "t1": 6.97,
         "speaker": "ATC",
-        "text": "November three one seven Echo, Cape Town Tower, runway two eight, cleared to land, wind two six zero at eight.",
+        "text": "South African three one seven, Cape Town Tower, runway two eight, cleared to land, wind two six zero at eight.",
         "readbackItems": [
           {
             "type": "callsign",
-            "value": "N317E"
+            "value": "South African 317"
           },
           {
             "type": "runway",
@@ -5383,38 +6615,66 @@
       },
       {
         "id": "l2",
-        "t0": 7.75,
-        "t1": 11.8,
+        "t0": 7.77,
+        "t1": 11.56,
         "speaker": "PILOT",
-        "text": "Cleared to land runway two eight, November three one seven Echo."
+        "text": "Cleared to land runway two eight, South African three one seven."
       },
       {
         "id": "l3",
-        "t0": 12.6,
-        "t1": 16.23,
+        "t0": 12.36,
+        "t1": 15.73,
         "speaker": "ATC",
-        "text": "November three one seven Echo, go around, traffic on runway."
+        "text": "South African three one seven, go around, traffic on runway."
       },
       {
         "id": "l4",
-        "t0": 17.03,
-        "t1": 19.59,
+        "t0": 16.53,
+        "t1": 19.07,
         "speaker": "PILOT",
-        "text": "Going around, November three one seven Echo."
+        "text": "Going around, South African three one seven."
       },
       {
         "id": "l5",
-        "t0": 20.39,
-        "t1": 24.54,
+        "t0": 19.87,
+        "t1": 24.52,
         "speaker": "ATC",
-        "text": "November three one seven Echo, monitor frequency, report when ready."
+        "text": "South African three one seven, monitor frequency, report when ready."
       },
       {
         "id": "l6",
-        "t0": 25.34,
-        "t1": 27.77,
+        "t0": 25.32,
+        "t1": 27.61,
         "speaker": "PILOT",
-        "text": "Wilco, November three one seven Echo."
+        "text": "Wilco, South African three one seven."
+      },
+      {
+        "id": "l7",
+        "t0": 28.41,
+        "t1": 32.2,
+        "speaker": "ATC",
+        "text": "South African three one seven, line up and wait runway two eight."
+      },
+      {
+        "id": "l8",
+        "t0": 33,
+        "t1": 36.63,
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two eight, South African three one seven."
+      },
+      {
+        "id": "l9",
+        "t0": 37.43,
+        "t1": 40.52,
+        "speaker": "ATC",
+        "text": "South African three one seven, report airport in sight."
+      },
+      {
+        "id": "l10",
+        "t0": 41.32,
+        "t1": 44.82,
+        "speaker": "PILOT",
+        "text": "Report airport in sight, South African three one seven."
       }
     ],
     "questions": [],
