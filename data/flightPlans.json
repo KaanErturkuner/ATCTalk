@@ -1,1 +1,2648 @@
-[]
+[
+  {
+    "id": "eddf-egcc",
+    "origin": "EDDF",
+    "destination": "EGCC",
+    "callsign": "Lufthansa 4417",
+    "steps": [
+      {
+        "clipId": "eddf-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eddf-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eddf-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "egcc-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "egcc-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "egcc-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eddf-eham",
+    "origin": "EDDF",
+    "destination": "EHAM",
+    "callsign": "Lufthansa 4417",
+    "steps": [
+      {
+        "clipId": "eddf-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eddf-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eddf-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eham-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eham-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eham-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eddf-lfpg",
+    "origin": "EDDF",
+    "destination": "LFPG",
+    "callsign": "Lufthansa 4417",
+    "steps": [
+      {
+        "clipId": "eddf-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eddf-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eddf-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lfpg-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lfpg-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eddf-rjbb",
+    "origin": "EDDF",
+    "destination": "RJBB",
+    "callsign": "Lufthansa 4417",
+    "steps": [
+      {
+        "clipId": "eddf-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eddf-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eddf-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rjbb-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rjbb-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eddf-rksi",
+    "origin": "EDDF",
+    "destination": "RKSI",
+    "callsign": "Lufthansa 4417",
+    "steps": [
+      {
+        "clipId": "eddf-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eddf-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eddf-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rksi-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rksi-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rksi-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eddf-lemd",
+    "origin": "EDDF",
+    "destination": "LEMD",
+    "callsign": "Lufthansa 4417",
+    "steps": [
+      {
+        "clipId": "eddf-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eddf-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eddf-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eddf-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lemd-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lemd-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lemd-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "egcc-eddf",
+    "origin": "EGCC",
+    "destination": "EDDF",
+    "callsign": "Speedbird 2231",
+    "steps": [
+      {
+        "clipId": "egcc-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "egcc-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "egcc-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eddf-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eddf-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eddf-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "egcc-eham",
+    "origin": "EGCC",
+    "destination": "EHAM",
+    "callsign": "Speedbird 2231",
+    "steps": [
+      {
+        "clipId": "egcc-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "egcc-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "egcc-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eham-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eham-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eham-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "egcc-lfpg",
+    "origin": "EGCC",
+    "destination": "LFPG",
+    "callsign": "Speedbird 2231",
+    "steps": [
+      {
+        "clipId": "egcc-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "egcc-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "egcc-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lfpg-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lfpg-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "egcc-rjbb",
+    "origin": "EGCC",
+    "destination": "RJBB",
+    "callsign": "Speedbird 2231",
+    "steps": [
+      {
+        "clipId": "egcc-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "egcc-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "egcc-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rjbb-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rjbb-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "egcc-rksi",
+    "origin": "EGCC",
+    "destination": "RKSI",
+    "callsign": "Speedbird 2231",
+    "steps": [
+      {
+        "clipId": "egcc-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "egcc-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "egcc-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rksi-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rksi-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rksi-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "egcc-lemd",
+    "origin": "EGCC",
+    "destination": "LEMD",
+    "callsign": "Speedbird 2231",
+    "steps": [
+      {
+        "clipId": "egcc-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "egcc-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "egcc-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "egcc-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lemd-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lemd-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lemd-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eham-eddf",
+    "origin": "EHAM",
+    "destination": "EDDF",
+    "callsign": "KLM 1024",
+    "steps": [
+      {
+        "clipId": "eham-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eham-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eham-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eham-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eddf-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eddf-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eddf-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eham-egcc",
+    "origin": "EHAM",
+    "destination": "EGCC",
+    "callsign": "KLM 1024",
+    "steps": [
+      {
+        "clipId": "eham-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eham-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eham-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eham-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "egcc-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "egcc-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "egcc-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eham-lfpg",
+    "origin": "EHAM",
+    "destination": "LFPG",
+    "callsign": "KLM 1024",
+    "steps": [
+      {
+        "clipId": "eham-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eham-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eham-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eham-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lfpg-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lfpg-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eham-rjbb",
+    "origin": "EHAM",
+    "destination": "RJBB",
+    "callsign": "KLM 1024",
+    "steps": [
+      {
+        "clipId": "eham-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eham-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eham-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eham-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rjbb-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rjbb-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eham-rksi",
+    "origin": "EHAM",
+    "destination": "RKSI",
+    "callsign": "KLM 1024",
+    "steps": [
+      {
+        "clipId": "eham-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eham-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eham-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eham-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rksi-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rksi-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rksi-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "eham-lemd",
+    "origin": "EHAM",
+    "destination": "LEMD",
+    "callsign": "KLM 1024",
+    "steps": [
+      {
+        "clipId": "eham-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "eham-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "eham-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "eham-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "eham-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lemd-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lemd-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lemd-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lfpg-eddf",
+    "origin": "LFPG",
+    "destination": "EDDF",
+    "callsign": "Air France 0083",
+    "steps": [
+      {
+        "clipId": "lfpg-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lfpg-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eddf-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eddf-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eddf-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lfpg-egcc",
+    "origin": "LFPG",
+    "destination": "EGCC",
+    "callsign": "Air France 0083",
+    "steps": [
+      {
+        "clipId": "lfpg-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lfpg-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "egcc-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "egcc-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "egcc-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lfpg-eham",
+    "origin": "LFPG",
+    "destination": "EHAM",
+    "callsign": "Air France 0083",
+    "steps": [
+      {
+        "clipId": "lfpg-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lfpg-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eham-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eham-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eham-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lfpg-rjbb",
+    "origin": "LFPG",
+    "destination": "RJBB",
+    "callsign": "Air France 0083",
+    "steps": [
+      {
+        "clipId": "lfpg-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lfpg-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rjbb-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rjbb-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lfpg-rksi",
+    "origin": "LFPG",
+    "destination": "RKSI",
+    "callsign": "Air France 0083",
+    "steps": [
+      {
+        "clipId": "lfpg-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lfpg-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rksi-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rksi-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rksi-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lfpg-lemd",
+    "origin": "LFPG",
+    "destination": "LEMD",
+    "callsign": "Air France 0083",
+    "steps": [
+      {
+        "clipId": "lfpg-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lfpg-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lfpg-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lemd-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lemd-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lemd-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rjbb-eddf",
+    "origin": "RJBB",
+    "destination": "EDDF",
+    "callsign": "Japan Air 0512",
+    "steps": [
+      {
+        "clipId": "rjbb-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rjbb-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eddf-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eddf-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eddf-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rjbb-egcc",
+    "origin": "RJBB",
+    "destination": "EGCC",
+    "callsign": "Japan Air 0512",
+    "steps": [
+      {
+        "clipId": "rjbb-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rjbb-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "egcc-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "egcc-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "egcc-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rjbb-eham",
+    "origin": "RJBB",
+    "destination": "EHAM",
+    "callsign": "Japan Air 0512",
+    "steps": [
+      {
+        "clipId": "rjbb-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rjbb-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eham-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eham-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eham-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rjbb-lfpg",
+    "origin": "RJBB",
+    "destination": "LFPG",
+    "callsign": "Japan Air 0512",
+    "steps": [
+      {
+        "clipId": "rjbb-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rjbb-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lfpg-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lfpg-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rjbb-rksi",
+    "origin": "RJBB",
+    "destination": "RKSI",
+    "callsign": "Japan Air 0512",
+    "steps": [
+      {
+        "clipId": "rjbb-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rjbb-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rksi-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rksi-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rksi-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rjbb-lemd",
+    "origin": "RJBB",
+    "destination": "LEMD",
+    "callsign": "Japan Air 0512",
+    "steps": [
+      {
+        "clipId": "rjbb-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rjbb-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rjbb-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lemd-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lemd-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lemd-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rksi-eddf",
+    "origin": "RKSI",
+    "destination": "EDDF",
+    "callsign": "Korean Air 0901",
+    "steps": [
+      {
+        "clipId": "rksi-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rksi-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rksi-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eddf-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eddf-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eddf-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rksi-egcc",
+    "origin": "RKSI",
+    "destination": "EGCC",
+    "callsign": "Korean Air 0901",
+    "steps": [
+      {
+        "clipId": "rksi-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rksi-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rksi-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "egcc-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "egcc-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "egcc-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rksi-eham",
+    "origin": "RKSI",
+    "destination": "EHAM",
+    "callsign": "Korean Air 0901",
+    "steps": [
+      {
+        "clipId": "rksi-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rksi-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rksi-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eham-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eham-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eham-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rksi-lfpg",
+    "origin": "RKSI",
+    "destination": "LFPG",
+    "callsign": "Korean Air 0901",
+    "steps": [
+      {
+        "clipId": "rksi-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rksi-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rksi-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lfpg-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lfpg-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rksi-rjbb",
+    "origin": "RKSI",
+    "destination": "RJBB",
+    "callsign": "Korean Air 0901",
+    "steps": [
+      {
+        "clipId": "rksi-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rksi-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rksi-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rjbb-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rjbb-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "rksi-lemd",
+    "origin": "RKSI",
+    "destination": "LEMD",
+    "callsign": "Korean Air 0901",
+    "steps": [
+      {
+        "clipId": "rksi-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "rksi-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "rksi-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "rksi-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lemd-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lemd-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lemd-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lemd-eddf",
+    "origin": "LEMD",
+    "destination": "EDDF",
+    "callsign": "Iberia 3421",
+    "steps": [
+      {
+        "clipId": "lemd-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lemd-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lemd-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eddf-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eddf-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eddf-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eddf-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lemd-egcc",
+    "origin": "LEMD",
+    "destination": "EGCC",
+    "callsign": "Iberia 3421",
+    "steps": [
+      {
+        "clipId": "lemd-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lemd-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lemd-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "egcc-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "egcc-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "egcc-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "egcc-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lemd-eham",
+    "origin": "LEMD",
+    "destination": "EHAM",
+    "callsign": "Iberia 3421",
+    "steps": [
+      {
+        "clipId": "lemd-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lemd-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lemd-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "eham-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "eham-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "eham-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "eham-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lemd-lfpg",
+    "origin": "LEMD",
+    "destination": "LFPG",
+    "callsign": "Iberia 3421",
+    "steps": [
+      {
+        "clipId": "lemd-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lemd-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lemd-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "lfpg-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "lfpg-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "lfpg-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lfpg-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lemd-rjbb",
+    "origin": "LEMD",
+    "destination": "RJBB",
+    "callsign": "Iberia 3421",
+    "steps": [
+      {
+        "clipId": "lemd-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lemd-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lemd-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rjbb-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rjbb-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rjbb-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rjbb-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  },
+  {
+    "id": "lemd-rksi",
+    "origin": "LEMD",
+    "destination": "RKSI",
+    "callsign": "Iberia 3421",
+    "steps": [
+      {
+        "clipId": "lemd-syn-del-d01",
+        "position": "DEL",
+        "phase": "delivery"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d02",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-gnd-d03",
+        "position": "GND",
+        "phase": "taxi"
+      },
+      {
+        "clipId": "lemd-syn-twr-d04",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "lemd-syn-dep-d05",
+        "position": "DEP",
+        "phase": "departure"
+      },
+      {
+        "clipId": "lemd-syn-rdr-d06",
+        "position": "RDR",
+        "phase": "climb"
+      },
+      {
+        "clipId": "lemd-syn-enr-d07",
+        "position": "ENR",
+        "phase": "enroute"
+      },
+      {
+        "clipId": "rksi-syn-rdr-a01",
+        "position": "RDR",
+        "phase": "descent"
+      },
+      {
+        "clipId": "rksi-syn-app-a02",
+        "position": "APP",
+        "phase": "approach"
+      },
+      {
+        "clipId": "rksi-syn-twr-a03",
+        "position": "TWR",
+        "phase": "takeoff"
+      },
+      {
+        "clipId": "rksi-syn-gnd-a04",
+        "position": "GND",
+        "phase": "taxi"
+      }
+    ]
+  }
+]
