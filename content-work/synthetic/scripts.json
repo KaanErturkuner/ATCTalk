@@ -3828,5 +3828,829 @@
         "text": "Report airport in sight, South African three one seven."
       }
     ]
+  },
+  {
+    "id": "katl-syn-app-01",
+    "airport": "KATL",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 3,
+    "region": "north-america",
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa",
+      "approach"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Delta four four seven one, Atlanta Approach, descend and maintain four thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Delta 4471"
+          },
+          {
+            "type": "altitude",
+            "value": "4000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend and maintain four thousand, Delta four four seven one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Delta four four seven one, turn left heading two seven zero, expect ILS approach runway two six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Delta 4471"
+          },
+          {
+            "type": "heading",
+            "value": "270"
+          },
+          {
+            "type": "clearance",
+            "value": "expect ILS approach"
+          },
+          {
+            "type": "runway",
+            "value": "26R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, expect ILS two six right, Delta four four seven one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Delta four four seven one, reduce speed two five zero knots.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Delta 4471"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, Delta four four seven one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Delta four four seven one, contact tower one one eight point three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Delta 4471"
+          },
+          {
+            "type": "frequency",
+            "value": "118.3"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point three, Delta four four seven one."
+      }
+    ]
+  },
+  {
+    "id": "kord-syn-app-01",
+    "airport": "KORD",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 4,
+    "region": "north-america",
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa",
+      "approach"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "United two two eight six, Chicago Approach, turn right heading three six zero, expect ILS approach runway one four right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "United 2286"
+          },
+          {
+            "type": "heading",
+            "value": "360"
+          },
+          {
+            "type": "clearance",
+            "value": "expect ILS approach"
+          },
+          {
+            "type": "runway",
+            "value": "14R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three six zero, expect ILS runway one four right, United two two eight six."
+      },
+      {
+        "speaker": "ATC",
+        "text": "United two two eight six, report traffic in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "United 2286"
+          },
+          {
+            "type": "clearance",
+            "value": "traffic in sight"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Traffic in sight, United two two eight six."
+      },
+      {
+        "speaker": "ATC",
+        "text": "United two two eight six, cleared visual approach runway one four right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "United 2286"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared visual approach"
+          },
+          {
+            "type": "runway",
+            "value": "14R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared visual approach runway one four right, United two two eight six."
+      },
+      {
+        "speaker": "ATC",
+        "text": "United two two eight six, contact tower one one eight point seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "United 2286"
+          },
+          {
+            "type": "frequency",
+            "value": "118.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point seven, United two two eight six."
+      }
+    ]
+  },
+  {
+    "id": "kden-syn-app-01",
+    "airport": "KDEN",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 4,
+    "region": "north-america",
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa",
+      "approach"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Southwest one one five four, Denver Approach, descend and maintain five thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Southwest 1154"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend and maintain five thousand, Southwest one one five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest one one five four, expect ILS approach runway one six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Southwest 1154"
+          },
+          {
+            "type": "clearance",
+            "value": "expect ILS approach"
+          },
+          {
+            "type": "runway",
+            "value": "16R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Expect ILS approach runway one six right, Southwest one one five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest one one five four, go around, climb and maintain four thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Southwest 1154"
+          },
+          {
+            "type": "clearance",
+            "value": "go around"
+          },
+          {
+            "type": "altitude",
+            "value": "4000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Going around, climb and maintain four thousand, Southwest one one five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Southwest one one five four, turn left heading two four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Southwest 1154"
+          },
+          {
+            "type": "heading",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two four zero, Southwest one one five four."
+      }
+    ]
+  },
+  {
+    "id": "kjfk-syn-app-01",
+    "airport": "KJFK",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 3,
+    "region": "north-america",
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa",
+      "approach"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "JetBlue six nine five six, New York Approach, maintain present heading.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "JetBlue 6956"
+          },
+          {
+            "type": "clearance",
+            "value": "maintain present heading"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain present heading, JetBlue six nine five six."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue six nine five six, reduce speed two one zero knots.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "JetBlue 6956"
+          },
+          {
+            "type": "speed",
+            "value": "210"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two one zero knots, JetBlue six nine five six."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue six nine five six, cleared ILS runway two two left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "JetBlue 6956"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared ILS"
+          },
+          {
+            "type": "runway",
+            "value": "22L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway two two left, JetBlue six nine five six."
+      },
+      {
+        "speaker": "ATC",
+        "text": "JetBlue six nine five six, contact tower one one nine point one.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "JetBlue 6956"
+          },
+          {
+            "type": "frequency",
+            "value": "119.1"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one nine point one, JetBlue six nine five six."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-app-01",
+    "airport": "LTFM",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 3,
+    "region": "turkiye",
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa",
+      "approach"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight three four, Istanbul Approach, descend and maintain three thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1834"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend and maintain three thousand, Turkish one eight three four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight three four, turn right heading zero nine zero, expect ILS approach runway three five left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1834"
+          },
+          {
+            "type": "heading",
+            "value": "090"
+          },
+          {
+            "type": "clearance",
+            "value": "expect ILS approach"
+          },
+          {
+            "type": "runway",
+            "value": "35L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading zero nine zero, expect ILS approach runway three five left, Turkish one eight three four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight three four, cleared ILS runway three five left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1834"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared ILS"
+          },
+          {
+            "type": "runway",
+            "value": "35L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway three five left, Turkish one eight three four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight three four, contact tower one one eight point one.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1834"
+          },
+          {
+            "type": "frequency",
+            "value": "118.1"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point one, Turkish one eight three four."
+      }
+    ]
+  },
+  {
+    "id": "omdb-syn-app-01",
+    "airport": "OMDB",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 4,
+    "region": "middle-east",
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa",
+      "approach"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Emirates two zero three, Dubai Approach, descend and maintain two thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Emirates 203"
+          },
+          {
+            "type": "altitude",
+            "value": "2000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend and maintain two thousand, Emirates two zero three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Emirates two zero three, turn left heading two eight zero, expect ILS approach runway three zero left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Emirates 203"
+          },
+          {
+            "type": "heading",
+            "value": "280"
+          },
+          {
+            "type": "clearance",
+            "value": "expect ILS approach"
+          },
+          {
+            "type": "runway",
+            "value": "30L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two eight zero, expect ILS approach runway three zero left, Emirates two zero three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Emirates two zero three, reduce speed two five zero knots.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Emirates 203"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, Emirates two zero three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Emirates two zero three, cleared ILS runway three zero left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Emirates 203"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared ILS"
+          },
+          {
+            "type": "runway",
+            "value": "30L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway three zero left, Emirates two zero three."
+      }
+    ]
+  },
+  {
+    "id": "rjtt-syn-app-01",
+    "airport": "RJTT",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 4,
+    "region": "east-asia",
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa",
+      "approach"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan six one, Tokyo Approach, turn right heading three three zero, expect ILS approach runway three four right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan 61"
+          },
+          {
+            "type": "heading",
+            "value": "330"
+          },
+          {
+            "type": "clearance",
+            "value": "expect ILS approach"
+          },
+          {
+            "type": "runway",
+            "value": "34R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three three zero, expect ILS runway three four right, Japan six one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan six one, descend and maintain three thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan 61"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend and maintain three thousand, Japan six one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan six one, cleared ILS runway three four right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan 61"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared ILS"
+          },
+          {
+            "type": "runway",
+            "value": "34R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway three four right, Japan six one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan six one, contact tower one one eight point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan 61"
+          },
+          {
+            "type": "frequency",
+            "value": "118.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point five, Japan six one."
+      }
+    ]
+  },
+  {
+    "id": "fact-syn-app-01",
+    "airport": "FACT",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 3,
+    "region": "other",
+    "recordedAt": "2026-12-18T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-faa",
+      "approach"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans ve havayolu/callsign değerleri örnektir; gerçek havalimanı verisi değildir. Frazeoloji kaynağı: FAA JO 7110.65.",
+      "en": "Synthetic, for training. Runway, frequency and callsign values are examples, not real airport data. Phraseology source: FAA JO 7110.65."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "South African seven six one four, Cape Town Approach, descend and maintain four thousand.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "South African 7614"
+          },
+          {
+            "type": "altitude",
+            "value": "4000"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend and maintain four thousand, South African seven six one four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "South African seven six one four, turn left heading one six zero, expect ILS approach runway two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "South African 7614"
+          },
+          {
+            "type": "heading",
+            "value": "160"
+          },
+          {
+            "type": "clearance",
+            "value": "expect ILS approach"
+          },
+          {
+            "type": "runway",
+            "value": "20"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading one six zero, expect ILS runway two zero, South African seven six one four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "South African seven six one four, reduce speed one eight zero knots.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "South African 7614"
+          },
+          {
+            "type": "speed",
+            "value": "180"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed one eight zero knots, South African seven six one four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "South African seven six one four, cleared ILS runway two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "South African 7614"
+          },
+          {
+            "type": "clearance",
+            "value": "cleared ILS"
+          },
+          {
+            "type": "runway",
+            "value": "20"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway two zero, South African seven six one four."
+      }
+    ]
   }
 ]
