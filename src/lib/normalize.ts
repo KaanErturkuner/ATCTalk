@@ -96,7 +96,8 @@ export function normalizeTokens(text: string): string[] {
     else merged.push(t);
     prevPiece = true;
   }
-  return merged;
+  // Baştaki sıfırlar önemsiz: "01" ve "1" (pist), "070" ve "70" (heading) aynı kabul edilir.
+  return merged.map((t) => t.replace(/(^|[^\d.])0+(?=\d)/g, '$1'));
 }
 
 /** `needle` belirteç dizisi `haystack` içinde ardışık olarak geçiyor mu? */

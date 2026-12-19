@@ -29,6 +29,9 @@ export function SegmentPlayer({
       />
       <button
         type="button"
+        // Dinle tuşuna basınca metin alanının odağı ve klavye kapanmasın.
+        onPointerDown={(e) => e.preventDefault()}
+        onMouseDown={(e) => e.preventDefault()}
         onClick={() => {
           const el = audio.current;
           if (!el) return;
