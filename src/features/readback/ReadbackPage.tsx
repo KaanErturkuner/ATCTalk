@@ -6,6 +6,8 @@ import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreReadback } from './score';
 import { VoiceReadback } from '../voice/VoiceReadback';
 import { logAttempt } from '../../lib/attempts';
+import { recordMistake } from '../review/mistakes';
+import { ReviewQueue } from '../review/ReviewQueue';
 
 export function ReadbackPage() {
   const { t } = useI18n();
@@ -17,6 +19,7 @@ export function ReadbackPage() {
         <button type="button" onClick={() => setVoice(false)}>
           {t('voice.toText')}
         </button>
+        <ReviewQueue />
         <VoiceReadback />
       </section>
     );
@@ -50,6 +53,7 @@ function TypedReadback({ onVoice }: { onVoice: () => void }) {
   return (
     <section>
       <h1>{t('nav.readback')}</h1>
+      <ReviewQueue />
       <p>{t('readback.prompt')}</p>
       <button type="button" onClick={onVoice}>
         {t('voice.toVoice')}
@@ -73,6 +77,7 @@ function TypedReadback({ onVoice }: { onVoice: () => void }) {
           onClick={() => {
             const r = scoreReadback(line.readbackItems ?? [], typed);
             setResult(r);
+            if (!r.passed) void recordMistake(clip.id, line.id);
             void logAttempt({
               module: 'readback',
               score: r.total === 0 ? 0 : r.correct / r.total,

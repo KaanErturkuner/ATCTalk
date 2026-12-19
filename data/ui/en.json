@@ -153,5 +153,9 @@
   "noise.medium": "Medium noise",
   "noise.hard": "High noise",
   "theme.dark": "Dark theme",
-  "theme.light": "Light theme"
+  "theme.light": "Light theme",
+  "review.title": "Today's review",
+  "review.reveal": "Show answer",
+  "review.known": "Got it",
+  "review.unknown": "Missed it"
 }

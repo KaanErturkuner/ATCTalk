@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { audioUrl } from '../../lib/audioUrl';
 import { logAttempt } from '../../lib/attempts';
+import { recordMistake } from '../review/mistakes';
 import { readbackPool } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
@@ -136,6 +137,7 @@ export function VoiceReadback() {
             onClick={async () => {
               const r = scoreVoiceReadback(line.readbackItems ?? [], transcript);
               setResult(r);
+              if (!r.passed) void recordMistake(clip.id, line.id);
               await logAttempt({
                 module: 'readback',
                 score: r.total === 0 ? 0 : r.correct / r.total,

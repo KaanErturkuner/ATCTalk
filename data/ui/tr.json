@@ -153,5 +153,9 @@
   "noise.medium": "Orta gürültü",
   "noise.hard": "Çok gürültü",
   "theme.dark": "Koyu tema",
-  "theme.light": "Açık tema"
+  "theme.light": "Açık tema",
+  "review.title": "Bugünün tekrarı",
+  "review.reveal": "Cevabı göster",
+  "review.known": "Bildim",
+  "review.unknown": "Bilmedim"
 }
