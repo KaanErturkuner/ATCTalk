@@ -78,5 +78,61 @@
     "region": "europe",
     "phraseology": "icao",
     "positions": []
+  },
+  {
+    "icao": "EDDF",
+    "name": "Frankfurt Airport",
+    "city": "Frankfurt",
+    "region": "europe",
+    "phraseology": "icao",
+    "positions": []
+  },
+  {
+    "icao": "EGCC",
+    "name": "Manchester Airport",
+    "city": "Manchester",
+    "region": "europe",
+    "phraseology": "icao",
+    "positions": []
+  },
+  {
+    "icao": "EHAM",
+    "name": "Amsterdam Schiphol Airport",
+    "city": "Amsterdam",
+    "region": "europe",
+    "phraseology": "icao",
+    "positions": []
+  },
+  {
+    "icao": "LFPG",
+    "name": "Paris Charles de Gaulle Airport",
+    "city": "Paris",
+    "region": "europe",
+    "phraseology": "icao",
+    "positions": []
+  },
+  {
+    "icao": "RJBB",
+    "name": "Kansai International Airport",
+    "city": "Osaka",
+    "region": "east-asia",
+    "phraseology": "icao",
+    "positions": []
+  },
+  {
+    "icao": "RKSI",
+    "name": "Incheon International Airport",
+    "city": "Seoul",
+    "region": "east-asia",
+    "phraseology": "icao",
+    "positions": []
+  },
+  {
+    "icao": "LEMD",
+    "name": "Madrid-Barajas Airport",
+    "city": "Madrid",
+    "region": "europe",
+    "phraseology": "icao",
+    "positions": []
   }
 ]

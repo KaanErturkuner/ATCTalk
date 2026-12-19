@@ -5968,5 +5968,5164 @@
         "text": "Contact ground one two one point niner, Turkish one eight two two."
       }
     ]
+  },
+  {
+    "id": "eddf-syn-del-d01",
+    "airport": "EDDF",
+    "position": "DEL",
+    "phase": "delivery",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4417"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, Frankfurt Delivery, cleared to Istanbul via the standard route, climb and maintain five thousand, squawk four two one five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "clearance",
+            "value": "Istanbul"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          },
+          {
+            "type": "squawk",
+            "value": "4215"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to Istanbul, climb five thousand, squawk four two one five, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, contact ground one two one point eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "frequency",
+            "value": "121.8"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact ground one two one point eight, Lufthansa four four one seven."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-gnd-d02",
+    "airport": "EDDF",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4417"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, Frankfurt Ground, push back approved, face east, start up approved.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Push back approved, face east, start up approved, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, taxi to runway two five center via Alpha, Bravo, hold short of runway two five center.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "runway",
+            "value": "25C"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Alpha, Bravo"
+          },
+          {
+            "type": "holdShort",
+            "value": "25C"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two five center via Alpha, Bravo, hold short of runway two five center, Lufthansa four four one seven."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-gnd-d03",
+    "airport": "EDDF",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4417"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, give way to the vehicle crossing from your left, continue via Bravo.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Bravo"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Give way, continue via Bravo, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, expect a three minute delay, hold position, traffic on final.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, contact tower one one eight point three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "frequency",
+            "value": "118.3"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point three, Lufthansa four four one seven."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-twr-d04",
+    "airport": "EDDF",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4417"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, line up and wait runway two five center.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "runway",
+            "value": "25C"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two five center, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, wind two five zero at one two, runway two five center, cleared for takeoff.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "runway",
+            "value": "25C"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two five center, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, contact departure, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, good day, Lufthansa four four one seven."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-dep-d05",
+    "airport": "EDDF",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4417"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, turn left heading two seven zero, climb flight level one two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "heading",
+            "value": "270"
+          },
+          {
+            "type": "flightLevel",
+            "value": "120"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, climb flight level one two zero, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, reduce speed two five zero knots, traffic one o'clock, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, traffic in sight, Lufthansa four four one seven."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-rdr-d06",
+    "airport": "EDDF",
+    "position": "RDR",
+    "phase": "climb",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4417"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, radar contact, turn right heading three three zero, climb flight level two four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "heading",
+            "value": "330"
+          },
+          {
+            "type": "flightLevel",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three three zero, climb flight level two four zero, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, traffic crossing left to right, one thousand feet below, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Traffic not yet in sight, will report, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, proceed direct next waypoint, cleared flight level three three zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Direct, cleared flight level three three zero, Lufthansa four four one seven."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-enr-d07",
+    "airport": "EDDF",
+    "position": "ENR",
+    "phase": "enroute",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4417"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, contact Karlsruhe Control one three four point three, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "frequency",
+            "value": "134.3"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Karlsruhe Control one three four point three, Lufthansa four four one seven."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four four one seven, identified, maintain flight level three three zero, turbulence reported ahead.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4417"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain flight level three three zero, Lufthansa four four one seven."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-rdr-a01",
+    "airport": "EDDF",
+    "position": "RDR",
+    "phase": "descent",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4554"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, descend flight level one zero zero, turn left heading two five zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          },
+          {
+            "type": "flightLevel",
+            "value": "100"
+          },
+          {
+            "type": "heading",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend flight level one zero zero, left heading two five zero, Lufthansa four five five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, reduce speed one eight zero knots, expect vectors ILS runway zero seven center.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          },
+          {
+            "type": "speed",
+            "value": "180"
+          },
+          {
+            "type": "runway",
+            "value": "07C"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce one eight zero knots, expect ILS runway zero seven center, Lufthansa four five five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, descend and maintain three thousand, QNH one zero one three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          },
+          {
+            "type": "qnh",
+            "value": "1013"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend three thousand, QNH one zero one three, Lufthansa four five five four."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-app-a02",
+    "airport": "EDDF",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4554"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, cleared ILS runway zero seven center approach, report established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          },
+          {
+            "type": "runway",
+            "value": "07C"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway zero seven center approach, Lufthansa four five five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, traffic two miles ahead on final, maintain three thousand until established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain three thousand until established, Lufthansa four five five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, contact tower one one eight point three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          },
+          {
+            "type": "frequency",
+            "value": "118.3"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point three, Lufthansa four five five four."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-twr-a03",
+    "airport": "EDDF",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4554"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, wind two five zero at one two, runway zero seven center, cleared to land.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          },
+          {
+            "type": "runway",
+            "value": "07C"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway zero seven center, Lufthansa four five five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, vacate runway via Kilo, contact ground one two one point eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Kilo"
+          },
+          {
+            "type": "frequency",
+            "value": "121.8"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Vacate via Kilo, contact ground one two one point eight, Lufthansa four five five four."
+      }
+    ]
+  },
+  {
+    "id": "eddf-syn-gnd-a04",
+    "airport": "EDDF",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Lufthansa-4554"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, taxi to stand via Alpha, Bravo, give way to the towing vehicle, hold short of Bravo.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Alpha, Bravo"
+          },
+          {
+            "type": "holdShort",
+            "value": "Bravo"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to stand via Alpha, Bravo, hold short of Bravo, Lufthansa four five five four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Lufthansa four five five four, stop at stand, welcome to Frankfurt.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Lufthansa 4554"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Stop at stand, Lufthansa four five five four."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-del-d01",
+    "airport": "EGCC",
+    "position": "DEL",
+    "phase": "delivery",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2231"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, Manchester Delivery, cleared to Istanbul via the standard route, climb and maintain five thousand, squawk three four one two.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "clearance",
+            "value": "Istanbul"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          },
+          {
+            "type": "squawk",
+            "value": "3412"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to Istanbul, climb five thousand, squawk three four one two, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, contact ground one two one point seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "frequency",
+            "value": "121.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact ground one two one point seven, Speedbird two two three one."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-gnd-d02",
+    "airport": "EGCC",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2231"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, Manchester Ground, push back approved, face east, start up approved.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Push back approved, face east, start up approved, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, taxi to runway two three left via Echo, Foxtrot, hold short of runway two three left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "runway",
+            "value": "23L"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Echo, Foxtrot"
+          },
+          {
+            "type": "holdShort",
+            "value": "23L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two three left via Echo, Foxtrot, hold short of runway two three left, Speedbird two two three one."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-gnd-d03",
+    "airport": "EGCC",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2231"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, give way to the vehicle crossing from your left, continue via Foxtrot.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Foxtrot"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Give way, continue via Foxtrot, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, expect a three minute delay, hold position, traffic on final.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, contact tower one one eight point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "frequency",
+            "value": "118.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point five, Speedbird two two three one."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-twr-d04",
+    "airport": "EGCC",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2231"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, line up and wait runway two three left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "runway",
+            "value": "23L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two three left, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, wind two three zero at eight, runway two three left, cleared for takeoff.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "runway",
+            "value": "23L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two three left, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, contact departure, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, good day, Speedbird two two three one."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-dep-d05",
+    "airport": "EGCC",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2231"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, turn left heading two seven zero, climb flight level one two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "heading",
+            "value": "270"
+          },
+          {
+            "type": "flightLevel",
+            "value": "120"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, climb flight level one two zero, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, reduce speed two five zero knots, traffic one o'clock, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, traffic in sight, Speedbird two two three one."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-rdr-d06",
+    "airport": "EGCC",
+    "position": "RDR",
+    "phase": "climb",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2231"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, radar contact, turn right heading three three zero, climb flight level two four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "heading",
+            "value": "330"
+          },
+          {
+            "type": "flightLevel",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three three zero, climb flight level two four zero, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, traffic crossing left to right, one thousand feet below, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Traffic not yet in sight, will report, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, proceed direct next waypoint, cleared flight level three three zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Direct, cleared flight level three three zero, Speedbird two two three one."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-enr-d07",
+    "airport": "EGCC",
+    "position": "ENR",
+    "phase": "enroute",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2231"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, contact Scottish Control one three two point five, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "frequency",
+            "value": "132.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Scottish Control one three two point five, Speedbird two two three one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two two three one, identified, maintain flight level three three zero, turbulence reported ahead.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2231"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain flight level three three zero, Speedbird two two three one."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-rdr-a01",
+    "airport": "EGCC",
+    "position": "RDR",
+    "phase": "descent",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2368"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, descend flight level one zero zero, turn left heading two five zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          },
+          {
+            "type": "flightLevel",
+            "value": "100"
+          },
+          {
+            "type": "heading",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend flight level one zero zero, left heading two five zero, Speedbird two three six eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, reduce speed one eight zero knots, expect vectors ILS runway zero five right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          },
+          {
+            "type": "speed",
+            "value": "180"
+          },
+          {
+            "type": "runway",
+            "value": "05R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce one eight zero knots, expect ILS runway zero five right, Speedbird two three six eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, descend and maintain three thousand, QNH one zero one three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          },
+          {
+            "type": "qnh",
+            "value": "1013"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend three thousand, QNH one zero one three, Speedbird two three six eight."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-app-a02",
+    "airport": "EGCC",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2368"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, cleared ILS runway zero five right approach, report established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          },
+          {
+            "type": "runway",
+            "value": "05R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway zero five right approach, Speedbird two three six eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, traffic two miles ahead on final, maintain three thousand until established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain three thousand until established, Speedbird two three six eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, contact tower one one eight point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          },
+          {
+            "type": "frequency",
+            "value": "118.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point five, Speedbird two three six eight."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-twr-a03",
+    "airport": "EGCC",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2368"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, wind two three zero at eight, runway zero five right, cleared to land.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          },
+          {
+            "type": "runway",
+            "value": "05R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway zero five right, Speedbird two three six eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, vacate runway via Golf, contact ground one two one point seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Golf"
+          },
+          {
+            "type": "frequency",
+            "value": "121.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Vacate via Golf, contact ground one two one point seven, Speedbird two three six eight."
+      }
+    ]
+  },
+  {
+    "id": "egcc-syn-gnd-a04",
+    "airport": "EGCC",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Speedbird-2368"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, taxi to stand via Echo, Foxtrot, give way to the towing vehicle, hold short of Foxtrot.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Echo, Foxtrot"
+          },
+          {
+            "type": "holdShort",
+            "value": "Foxtrot"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to stand via Echo, Foxtrot, hold short of Foxtrot, Speedbird two three six eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Speedbird two three six eight, stop at stand, welcome to Manchester.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Speedbird 2368"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Stop at stand, Speedbird two three six eight."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-del-d01",
+    "airport": "EHAM",
+    "position": "DEL",
+    "phase": "delivery",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1024"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, Schiphol Delivery, cleared to London via the standard route, climb and maintain five thousand, squawk five one three six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "clearance",
+            "value": "London"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          },
+          {
+            "type": "squawk",
+            "value": "5136"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to London, climb five thousand, squawk five one three six, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, contact ground one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact ground one two one point niner, KLM one zero two four."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-gnd-d02",
+    "airport": "EHAM",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1024"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, Amsterdam Ground, push back approved, face east, start up approved.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Push back approved, face east, start up approved, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, taxi to runway one eight right via Mike, November, hold short of runway one eight right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "runway",
+            "value": "18R"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Mike, November"
+          },
+          {
+            "type": "holdShort",
+            "value": "18R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway one eight right via Mike, November, hold short of runway one eight right, KLM one zero two four."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-gnd-d03",
+    "airport": "EHAM",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1024"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, give way to the vehicle crossing from your left, continue via November.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "November"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Give way, continue via November, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, expect a three minute delay, hold position, traffic on final.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, contact tower one one eight point seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "frequency",
+            "value": "118.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point seven, KLM one zero two four."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-twr-d04",
+    "airport": "EHAM",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1024"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, line up and wait runway one eight right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "runway",
+            "value": "18R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway one eight right, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, wind one eight zero at six, runway one eight right, cleared for takeoff.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "runway",
+            "value": "18R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway one eight right, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, contact departure, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, good day, KLM one zero two four."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-dep-d05",
+    "airport": "EHAM",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1024"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, turn left heading two seven zero, climb flight level one two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "heading",
+            "value": "270"
+          },
+          {
+            "type": "flightLevel",
+            "value": "120"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, climb flight level one two zero, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, reduce speed two five zero knots, traffic one o'clock, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, traffic in sight, KLM one zero two four."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-rdr-d06",
+    "airport": "EHAM",
+    "position": "RDR",
+    "phase": "climb",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1024"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, radar contact, turn right heading three three zero, climb flight level two four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "heading",
+            "value": "330"
+          },
+          {
+            "type": "flightLevel",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three three zero, climb flight level two four zero, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, traffic crossing left to right, one thousand feet below, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Traffic not yet in sight, will report, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, proceed direct next waypoint, cleared flight level three three zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Direct, cleared flight level three three zero, KLM one zero two four."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-enr-d07",
+    "airport": "EHAM",
+    "position": "ENR",
+    "phase": "enroute",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1024"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, contact Maastricht Control one two seven point one, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "frequency",
+            "value": "127.1"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maastricht Control one two seven point one, KLM one zero two four."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one zero two four, identified, maintain flight level three three zero, turbulence reported ahead.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1024"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain flight level three three zero, KLM one zero two four."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-rdr-a01",
+    "airport": "EHAM",
+    "position": "RDR",
+    "phase": "descent",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1161"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, descend flight level one zero zero, turn left heading two five zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          },
+          {
+            "type": "flightLevel",
+            "value": "100"
+          },
+          {
+            "type": "heading",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend flight level one zero zero, left heading two five zero, KLM one one six one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, reduce speed one eight zero knots, expect vectors ILS runway three six left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          },
+          {
+            "type": "speed",
+            "value": "180"
+          },
+          {
+            "type": "runway",
+            "value": "36L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce one eight zero knots, expect ILS runway three six left, KLM one one six one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, descend and maintain three thousand, QNH one zero one three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          },
+          {
+            "type": "qnh",
+            "value": "1013"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend three thousand, QNH one zero one three, KLM one one six one."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-app-a02",
+    "airport": "EHAM",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1161"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, cleared ILS runway three six left approach, report established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          },
+          {
+            "type": "runway",
+            "value": "36L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway three six left approach, KLM one one six one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, traffic two miles ahead on final, maintain three thousand until established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain three thousand until established, KLM one one six one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, contact tower one one eight point seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          },
+          {
+            "type": "frequency",
+            "value": "118.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point seven, KLM one one six one."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-twr-a03",
+    "airport": "EHAM",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1161"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, wind one eight zero at six, runway three six left, cleared to land.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          },
+          {
+            "type": "runway",
+            "value": "36L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway three six left, KLM one one six one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, vacate runway via Papa, contact ground one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Papa"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Vacate via Papa, contact ground one two one point niner, KLM one one six one."
+      }
+    ]
+  },
+  {
+    "id": "eham-syn-gnd-a04",
+    "airport": "EHAM",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-KLM-1161"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, taxi to stand via Mike, November, give way to the towing vehicle, hold short of November.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Mike, November"
+          },
+          {
+            "type": "holdShort",
+            "value": "November"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to stand via Mike, November, hold short of November, KLM one one six one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "KLM one one six one, stop at stand, welcome to Amsterdam.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "KLM 1161"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Stop at stand, KLM one one six one."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-del-d01",
+    "airport": "LFPG",
+    "position": "DEL",
+    "phase": "delivery",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0083"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, Charles de Gaulle Delivery, cleared to Istanbul via the standard route, climb and maintain five thousand, squawk two seven zero three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "clearance",
+            "value": "Istanbul"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          },
+          {
+            "type": "squawk",
+            "value": "2703"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to Istanbul, climb five thousand, squawk two seven zero three, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, contact ground one two one point six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "frequency",
+            "value": "121.6"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact ground one two one point six, Air France zero zero eight three."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-gnd-d02",
+    "airport": "LFPG",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0083"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, Paris Ground, push back approved, face east, start up approved.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Push back approved, face east, start up approved, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, taxi to runway two six right via Lima, Quebec, hold short of runway two six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "runway",
+            "value": "26R"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Lima, Quebec"
+          },
+          {
+            "type": "holdShort",
+            "value": "26R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two six right via Lima, Quebec, hold short of runway two six right, Air France zero zero eight three."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-gnd-d03",
+    "airport": "LFPG",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0083"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, give way to the vehicle crossing from your left, continue via Quebec.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Quebec"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Give way, continue via Quebec, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, expect a three minute delay, hold position, traffic on final.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, contact tower one one eight point six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "frequency",
+            "value": "118.6"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point six, Air France zero zero eight three."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-twr-d04",
+    "airport": "LFPG",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0083"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, line up and wait runway two six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "runway",
+            "value": "26R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two six right, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, wind two six zero at one zero, runway two six right, cleared for takeoff.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "runway",
+            "value": "26R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two six right, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, contact departure, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, good day, Air France zero zero eight three."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-dep-d05",
+    "airport": "LFPG",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0083"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, turn left heading two seven zero, climb flight level one two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "heading",
+            "value": "270"
+          },
+          {
+            "type": "flightLevel",
+            "value": "120"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, climb flight level one two zero, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, reduce speed two five zero knots, traffic one o'clock, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, traffic in sight, Air France zero zero eight three."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-rdr-d06",
+    "airport": "LFPG",
+    "position": "RDR",
+    "phase": "climb",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0083"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, radar contact, turn right heading three three zero, climb flight level two four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "heading",
+            "value": "330"
+          },
+          {
+            "type": "flightLevel",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three three zero, climb flight level two four zero, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, traffic crossing left to right, one thousand feet below, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Traffic not yet in sight, will report, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, proceed direct next waypoint, cleared flight level three three zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Direct, cleared flight level three three zero, Air France zero zero eight three."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-enr-d07",
+    "airport": "LFPG",
+    "position": "ENR",
+    "phase": "enroute",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0083"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, contact Brest Control one three two point seven, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "frequency",
+            "value": "132.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Brest Control one three two point seven, Air France zero zero eight three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero zero eight three, identified, maintain flight level three three zero, turbulence reported ahead.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0083"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain flight level three three zero, Air France zero zero eight three."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-rdr-a01",
+    "airport": "LFPG",
+    "position": "RDR",
+    "phase": "descent",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0220"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, descend flight level one zero zero, turn left heading two five zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          },
+          {
+            "type": "flightLevel",
+            "value": "100"
+          },
+          {
+            "type": "heading",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend flight level one zero zero, left heading two five zero, Air France zero two two zero."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, reduce speed one eight zero knots, expect vectors ILS runway zero eight left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          },
+          {
+            "type": "speed",
+            "value": "180"
+          },
+          {
+            "type": "runway",
+            "value": "08L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce one eight zero knots, expect ILS runway zero eight left, Air France zero two two zero."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, descend and maintain three thousand, QNH one zero one three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          },
+          {
+            "type": "qnh",
+            "value": "1013"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend three thousand, QNH one zero one three, Air France zero two two zero."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-app-a02",
+    "airport": "LFPG",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0220"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, cleared ILS runway zero eight left approach, report established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          },
+          {
+            "type": "runway",
+            "value": "08L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway zero eight left approach, Air France zero two two zero."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, traffic two miles ahead on final, maintain three thousand until established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain three thousand until established, Air France zero two two zero."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, contact tower one one eight point six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          },
+          {
+            "type": "frequency",
+            "value": "118.6"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point six, Air France zero two two zero."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-twr-a03",
+    "airport": "LFPG",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0220"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, wind two six zero at one zero, runway zero eight left, cleared to land.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          },
+          {
+            "type": "runway",
+            "value": "08L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway zero eight left, Air France zero two two zero."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, vacate runway via Tango, contact ground one two one point six.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Tango"
+          },
+          {
+            "type": "frequency",
+            "value": "121.6"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Vacate via Tango, contact ground one two one point six, Air France zero two two zero."
+      }
+    ]
+  },
+  {
+    "id": "lfpg-syn-gnd-a04",
+    "airport": "LFPG",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Air-France-0220"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, taxi to stand via Lima, Quebec, give way to the towing vehicle, hold short of Quebec.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Lima, Quebec"
+          },
+          {
+            "type": "holdShort",
+            "value": "Quebec"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to stand via Lima, Quebec, hold short of Quebec, Air France zero two two zero."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Air France zero two two zero, stop at stand, welcome to Paris.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Air France 0220"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Stop at stand, Air France zero two two zero."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-del-d01",
+    "airport": "RJBB",
+    "position": "DEL",
+    "phase": "delivery",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0512"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, Kansai Delivery, cleared to Istanbul via the standard route, climb and maintain five thousand, squawk six two four one.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "clearance",
+            "value": "Istanbul"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          },
+          {
+            "type": "squawk",
+            "value": "6241"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to Istanbul, climb five thousand, squawk six two four one, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, contact ground one two one point eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "frequency",
+            "value": "121.8"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact ground one two one point eight, Japan Air zero five one two."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-gnd-d02",
+    "airport": "RJBB",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0512"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, Osaka Ground, push back approved, face east, start up approved.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Push back approved, face east, start up approved, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, taxi to runway zero six right via Bravo, Charlie, hold short of runway zero six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "runway",
+            "value": "06R"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Bravo, Charlie"
+          },
+          {
+            "type": "holdShort",
+            "value": "06R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway zero six right via Bravo, Charlie, hold short of runway zero six right, Japan Air zero five one two."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-gnd-d03",
+    "airport": "RJBB",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0512"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, give way to the vehicle crossing from your left, continue via Charlie.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Charlie"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Give way, continue via Charlie, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, expect a three minute delay, hold position, traffic on final.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, contact tower one one eight point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "frequency",
+            "value": "118.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point five, Japan Air zero five one two."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-twr-d04",
+    "airport": "RJBB",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0512"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, line up and wait runway zero six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "runway",
+            "value": "06R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway zero six right, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, wind zero six zero at one zero, runway zero six right, cleared for takeoff.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "runway",
+            "value": "06R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway zero six right, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, contact departure, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, good day, Japan Air zero five one two."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-dep-d05",
+    "airport": "RJBB",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0512"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, turn left heading two seven zero, climb flight level one two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "heading",
+            "value": "270"
+          },
+          {
+            "type": "flightLevel",
+            "value": "120"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, climb flight level one two zero, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, reduce speed two five zero knots, traffic one o'clock, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, traffic in sight, Japan Air zero five one two."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-rdr-d06",
+    "airport": "RJBB",
+    "position": "RDR",
+    "phase": "climb",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0512"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, radar contact, turn right heading three three zero, climb flight level two four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "heading",
+            "value": "330"
+          },
+          {
+            "type": "flightLevel",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three three zero, climb flight level two four zero, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, traffic crossing left to right, one thousand feet below, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Traffic not yet in sight, will report, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, proceed direct next waypoint, cleared flight level three three zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Direct, cleared flight level three three zero, Japan Air zero five one two."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-enr-d07",
+    "airport": "RJBB",
+    "position": "ENR",
+    "phase": "enroute",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0512"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, contact Fukuoka Control one three three point four, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "frequency",
+            "value": "133.4"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Fukuoka Control one three three point four, Japan Air zero five one two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero five one two, identified, maintain flight level three three zero, turbulence reported ahead.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0512"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain flight level three three zero, Japan Air zero five one two."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-rdr-a01",
+    "airport": "RJBB",
+    "position": "RDR",
+    "phase": "descent",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0649"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, descend flight level one zero zero, turn left heading two five zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          },
+          {
+            "type": "flightLevel",
+            "value": "100"
+          },
+          {
+            "type": "heading",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend flight level one zero zero, left heading two five zero, Japan Air zero six four niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, reduce speed one eight zero knots, expect vectors ILS runway two four left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          },
+          {
+            "type": "speed",
+            "value": "180"
+          },
+          {
+            "type": "runway",
+            "value": "24L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce one eight zero knots, expect ILS runway two four left, Japan Air zero six four niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, descend and maintain three thousand, QNH one zero one three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          },
+          {
+            "type": "qnh",
+            "value": "1013"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend three thousand, QNH one zero one three, Japan Air zero six four niner."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-app-a02",
+    "airport": "RJBB",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0649"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, cleared ILS runway two four left approach, report established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          },
+          {
+            "type": "runway",
+            "value": "24L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway two four left approach, Japan Air zero six four niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, traffic two miles ahead on final, maintain three thousand until established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain three thousand until established, Japan Air zero six four niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, contact tower one one eight point five.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          },
+          {
+            "type": "frequency",
+            "value": "118.5"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point five, Japan Air zero six four niner."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-twr-a03",
+    "airport": "RJBB",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0649"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, wind zero six zero at one zero, runway two four left, cleared to land.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          },
+          {
+            "type": "runway",
+            "value": "24L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway two four left, Japan Air zero six four niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, vacate runway via Delta, contact ground one two one point eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Delta"
+          },
+          {
+            "type": "frequency",
+            "value": "121.8"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Vacate via Delta, contact ground one two one point eight, Japan Air zero six four niner."
+      }
+    ]
+  },
+  {
+    "id": "rjbb-syn-gnd-a04",
+    "airport": "RJBB",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Japan-Air-0649"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, taxi to stand via Bravo, Charlie, give way to the towing vehicle, hold short of Charlie.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Bravo, Charlie"
+          },
+          {
+            "type": "holdShort",
+            "value": "Charlie"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to stand via Bravo, Charlie, hold short of Charlie, Japan Air zero six four niner."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Japan Air zero six four niner, stop at stand, welcome to Osaka.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Japan Air 0649"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Stop at stand, Japan Air zero six four niner."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-del-d01",
+    "airport": "RKSI",
+    "position": "DEL",
+    "phase": "delivery",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-0901"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, Incheon Delivery, cleared to Istanbul via the standard route, climb and maintain five thousand, squawk one three five seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "clearance",
+            "value": "Istanbul"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          },
+          {
+            "type": "squawk",
+            "value": "1357"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to Istanbul, climb five thousand, squawk one three five seven, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, contact ground one two one point eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "frequency",
+            "value": "121.8"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact ground one two one point eight, Korean Air zero niner zero one."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-gnd-d02",
+    "airport": "RKSI",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-0901"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, Seoul Ground, push back approved, face east, start up approved.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Push back approved, face east, start up approved, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, taxi to runway three three left via Sierra, Tango, hold short of runway three three left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "runway",
+            "value": "33L"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Sierra, Tango"
+          },
+          {
+            "type": "holdShort",
+            "value": "33L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway three three left via Sierra, Tango, hold short of runway three three left, Korean Air zero niner zero one."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-gnd-d03",
+    "airport": "RKSI",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-0901"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, give way to the vehicle crossing from your left, continue via Tango.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Tango"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Give way, continue via Tango, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, expect a three minute delay, hold position, traffic on final.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, contact tower one one eight point one.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "frequency",
+            "value": "118.1"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point one, Korean Air zero niner zero one."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-twr-d04",
+    "airport": "RKSI",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-0901"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, line up and wait runway three three left.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "runway",
+            "value": "33L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway three three left, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, wind three three zero at seven, runway three three left, cleared for takeoff.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "runway",
+            "value": "33L"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway three three left, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, contact departure, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, good day, Korean Air zero niner zero one."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-dep-d05",
+    "airport": "RKSI",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-0901"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, turn left heading two seven zero, climb flight level one two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "heading",
+            "value": "270"
+          },
+          {
+            "type": "flightLevel",
+            "value": "120"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, climb flight level one two zero, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, reduce speed two five zero knots, traffic one o'clock, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, traffic in sight, Korean Air zero niner zero one."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-rdr-d06",
+    "airport": "RKSI",
+    "position": "RDR",
+    "phase": "climb",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-0901"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, radar contact, turn right heading three three zero, climb flight level two four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "heading",
+            "value": "330"
+          },
+          {
+            "type": "flightLevel",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three three zero, climb flight level two four zero, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, traffic crossing left to right, one thousand feet below, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Traffic not yet in sight, will report, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, proceed direct next waypoint, cleared flight level three three zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Direct, cleared flight level three three zero, Korean Air zero niner zero one."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-enr-d07",
+    "airport": "RKSI",
+    "position": "ENR",
+    "phase": "enroute",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-0901"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, contact Incheon Control one two eight point niner, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "frequency",
+            "value": "128.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Incheon Control one two eight point niner, Korean Air zero niner zero one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air zero niner zero one, identified, maintain flight level three three zero, turbulence reported ahead.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 0901"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain flight level three three zero, Korean Air zero niner zero one."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-rdr-a01",
+    "airport": "RKSI",
+    "position": "RDR",
+    "phase": "descent",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-1038"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, descend flight level one zero zero, turn left heading two five zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          },
+          {
+            "type": "flightLevel",
+            "value": "100"
+          },
+          {
+            "type": "heading",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend flight level one zero zero, left heading two five zero, Korean Air one zero three eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, reduce speed one eight zero knots, expect vectors ILS runway one five right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          },
+          {
+            "type": "speed",
+            "value": "180"
+          },
+          {
+            "type": "runway",
+            "value": "15R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce one eight zero knots, expect ILS runway one five right, Korean Air one zero three eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, descend and maintain three thousand, QNH one zero one three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          },
+          {
+            "type": "qnh",
+            "value": "1013"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend three thousand, QNH one zero one three, Korean Air one zero three eight."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-app-a02",
+    "airport": "RKSI",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-1038"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, cleared ILS runway one five right approach, report established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          },
+          {
+            "type": "runway",
+            "value": "15R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway one five right approach, Korean Air one zero three eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, traffic two miles ahead on final, maintain three thousand until established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain three thousand until established, Korean Air one zero three eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, contact tower one one eight point one.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          },
+          {
+            "type": "frequency",
+            "value": "118.1"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point one, Korean Air one zero three eight."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-twr-a03",
+    "airport": "RKSI",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-1038"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, wind three three zero at seven, runway one five right, cleared to land.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          },
+          {
+            "type": "runway",
+            "value": "15R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway one five right, Korean Air one zero three eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, vacate runway via Victor, contact ground one two one point eight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Victor"
+          },
+          {
+            "type": "frequency",
+            "value": "121.8"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Vacate via Victor, contact ground one two one point eight, Korean Air one zero three eight."
+      }
+    ]
+  },
+  {
+    "id": "rksi-syn-gnd-a04",
+    "airport": "RKSI",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "east-asia",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Korean-Air-1038"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, taxi to stand via Sierra, Tango, give way to the towing vehicle, hold short of Tango.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Sierra, Tango"
+          },
+          {
+            "type": "holdShort",
+            "value": "Tango"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to stand via Sierra, Tango, hold short of Tango, Korean Air one zero three eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Korean Air one zero three eight, stop at stand, welcome to Seoul.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Korean Air 1038"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Stop at stand, Korean Air one zero three eight."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-del-d01",
+    "airport": "LEMD",
+    "position": "DEL",
+    "phase": "delivery",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3421"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, Barajas Delivery, cleared to Istanbul via the standard route, climb and maintain five thousand, squawk seven zero two four.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "clearance",
+            "value": "Istanbul"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          },
+          {
+            "type": "squawk",
+            "value": "7024"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to Istanbul, climb five thousand, squawk seven zero two four, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, contact ground one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact ground one two one point niner, Iberia three four two one."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-gnd-d02",
+    "airport": "LEMD",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3421"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, Madrid Ground, push back approved, face east, start up approved.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Push back approved, face east, start up approved, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, taxi to runway three two right via Lima, Romeo, hold short of runway three two right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "runway",
+            "value": "32R"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Lima, Romeo"
+          },
+          {
+            "type": "holdShort",
+            "value": "32R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway three two right via Lima, Romeo, hold short of runway three two right, Iberia three four two one."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-gnd-d03",
+    "airport": "LEMD",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3421"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, give way to the vehicle crossing from your left, continue via Romeo.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Romeo"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Give way, continue via Romeo, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, expect a three minute delay, hold position, traffic on final.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, contact tower one one eight point seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "frequency",
+            "value": "118.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point seven, Iberia three four two one."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-twr-d04",
+    "airport": "LEMD",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3421"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, line up and wait runway three two right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "runway",
+            "value": "32R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway three two right, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, wind three two zero at one one, runway three two right, cleared for takeoff.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "runway",
+            "value": "32R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway three two right, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, contact departure, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact departure, good day, Iberia three four two one."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-dep-d05",
+    "airport": "LEMD",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3421"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, turn left heading two seven zero, climb flight level one two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "heading",
+            "value": "270"
+          },
+          {
+            "type": "flightLevel",
+            "value": "120"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, climb flight level one two zero, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, reduce speed two five zero knots, traffic one o'clock, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, traffic in sight, Iberia three four two one."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-rdr-d06",
+    "airport": "LEMD",
+    "position": "RDR",
+    "phase": "climb",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3421"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, radar contact, turn right heading three three zero, climb flight level two four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "heading",
+            "value": "330"
+          },
+          {
+            "type": "flightLevel",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Right heading three three zero, climb flight level two four zero, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, traffic crossing left to right, one thousand feet below, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Traffic not yet in sight, will report, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, proceed direct next waypoint, cleared flight level three three zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Direct, cleared flight level three three zero, Iberia three four two one."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-enr-d07",
+    "airport": "LEMD",
+    "position": "ENR",
+    "phase": "enroute",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3421"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, contact Madrid Control one three two point niner, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "frequency",
+            "value": "132.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Madrid Control one three two point niner, Iberia three four two one."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three four two one, identified, maintain flight level three three zero, turbulence reported ahead.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3421"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain flight level three three zero, Iberia three four two one."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-rdr-a01",
+    "airport": "LEMD",
+    "position": "RDR",
+    "phase": "descent",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3558"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, descend flight level one zero zero, turn left heading two five zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          },
+          {
+            "type": "flightLevel",
+            "value": "100"
+          },
+          {
+            "type": "heading",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend flight level one zero zero, left heading two five zero, Iberia three five five eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, reduce speed one eight zero knots, expect vectors ILS runway three six right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          },
+          {
+            "type": "speed",
+            "value": "180"
+          },
+          {
+            "type": "runway",
+            "value": "36R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce one eight zero knots, expect ILS runway three six right, Iberia three five five eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, descend and maintain three thousand, QNH one zero one three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          },
+          {
+            "type": "qnh",
+            "value": "1013"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend three thousand, QNH one zero one three, Iberia three five five eight."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-app-a02",
+    "airport": "LEMD",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3558"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, cleared ILS runway three six right approach, report established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          },
+          {
+            "type": "runway",
+            "value": "36R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared ILS runway three six right approach, Iberia three five five eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, traffic two miles ahead on final, maintain three thousand until established.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain three thousand until established, Iberia three five five eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, contact tower one one eight point seven.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          },
+          {
+            "type": "frequency",
+            "value": "118.7"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact tower one one eight point seven, Iberia three five five eight."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-twr-a03",
+    "airport": "LEMD",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3558"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, wind three two zero at one one, runway three six right, cleared to land.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          },
+          {
+            "type": "runway",
+            "value": "36R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway three six right, Iberia three five five eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, vacate runway via Uniform, contact ground one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Uniform"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Vacate via Uniform, contact ground one two one point niner, Iberia three five five eight."
+      }
+    ]
+  },
+  {
+    "id": "lemd-syn-gnd-a04",
+    "airport": "LEMD",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-Iberia-3558"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi değildir.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, taxi to stand via Lima, Romeo, give way to the towing vehicle, hold short of Romeo.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Lima, Romeo"
+          },
+          {
+            "type": "holdShort",
+            "value": "Romeo"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to stand via Lima, Romeo, hold short of Romeo, Iberia three five five eight."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Iberia three five five eight, stop at stand, welcome to Madrid.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Iberia 3558"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Stop at stand, Iberia three five five eight."
+      }
+    ]
   }
 ]
