@@ -272,7 +272,7 @@ async function main() {
     ),
   );
 
-  for (const [index, s] of scripts.entries()) {
+  for (const s of scripts) {
     if (only && !only.has(s.id)) continue;
     const pool = voices[s.region];
     if (!pool) throw new Error(`${s.id}: bölge için ses tanımı yok (${s.region})`);
