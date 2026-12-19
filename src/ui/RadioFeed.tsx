@@ -32,12 +32,12 @@ export function RadioFeed<T extends FeedLine>({
             }}
           >
             <div
+              className={pilot ? 'bubble bubble-pilot' : 'bubble bubble-atc'}
               style={{
                 maxWidth: '85%',
                 padding: '0.5rem 0.75rem',
                 borderRadius: '12px',
-                background: pilot ? '#e5e7eb' : '#dbeafe',
-                color: '#111827',
+                // renk CSS sınıflarında (koyu tema için)
               }}
             >
               <div style={{ fontSize: '0.8rem', color: '#374151', marginBottom: '0.2rem' }}>

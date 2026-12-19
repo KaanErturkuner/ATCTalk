@@ -146,10 +146,12 @@
   "fullflight.noHistory": "Henüz uçuş yok.",
   "fullflight.replay": "Tekrar et",
   "fullflight.expectedPilot": "Beklenen pilot cevabı",
-  "level.label": "Zorluk",
-  "level.all": "Hepsi",
-  "level.easy": "Kolay",
-  "level.hard": "Zor",
   "radio.atc": "Kule",
-  "radio.pilot": "Pilot"
+  "radio.pilot": "Pilot",
+  "noise.label": "Gürültü",
+  "noise.easy": "Az gürültü",
+  "noise.medium": "Orta gürültü",
+  "noise.hard": "Çok gürültü",
+  "theme.dark": "Koyu tema",
+  "theme.light": "Açık tema"
 }

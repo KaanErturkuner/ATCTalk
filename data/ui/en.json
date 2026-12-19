@@ -146,10 +146,12 @@
   "fullflight.noHistory": "No flights yet.",
   "fullflight.replay": "Replay",
   "fullflight.expectedPilot": "Expected pilot reply",
-  "level.label": "Level",
-  "level.all": "All",
-  "level.easy": "Easy",
-  "level.hard": "Hard",
   "radio.atc": "ATC",
-  "radio.pilot": "Pilot"
+  "radio.pilot": "Pilot",
+  "noise.label": "Noise",
+  "noise.easy": "Low noise",
+  "noise.medium": "Medium noise",
+  "noise.hard": "High noise",
+  "theme.dark": "Dark theme",
+  "theme.light": "Light theme"
 }

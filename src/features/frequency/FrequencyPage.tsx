@@ -1,8 +1,7 @@
 import { useState } from 'react';
 import { audioUrl } from '../../lib/audioUrl';
 import type { Clip } from '../../schemas/clip';
-import { frequencyClips as allFrequency } from '../../lib/content';
-import { useLevel, useLevelPool } from '../../lib/level';
+import { frequencyClips } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { RadioFeed } from '../../ui/RadioFeed';
@@ -20,15 +19,8 @@ function newRound(list: Clip[]): { index: number; qs: Question[] } {
   return { index, qs: shuffled.slice(0, k) };
 }
 
-/** Zorluk değişince tur baştan kurulur (key ile yeniden bağlanır). */
 export function FrequencyPage() {
-  const level = useLevel();
-  return <FrequencyRound key={level} />;
-}
-
-function FrequencyRound() {
   const { t, lang } = useI18n();
-  const frequencyClips = useLevelPool(allFrequency, (c) => c.difficulty);
   const [round, setRound] = useState(() => newRound(frequencyClips));
   const [answers, setAnswers] = useState<string[]>([]);
   const [checked, setChecked] = useState(false);

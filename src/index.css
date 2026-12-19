@@ -62,3 +62,58 @@ button:disabled {
   opacity: 0.5;
   cursor: default;
 }
+
+.bubble-atc {
+  background: #dbeafe;
+  color: #111827;
+}
+.bubble-pilot {
+  background: #e5e7eb;
+  color: #111827;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+}
+[data-theme='dark'] body,
+[data-theme='dark'] :root,
+[data-theme='dark'] {
+  color: #e5e7eb;
+  background: #0f172a;
+}
+[data-theme='dark'] main {
+  color: #e5e7eb;
+}
+[data-theme='dark'] header {
+  background: #0b1f3a;
+}
+[data-theme='dark'] button,
+[data-theme='dark'] select,
+[data-theme='dark'] input,
+[data-theme='dark'] textarea {
+  background: #1e293b;
+  color: #e5e7eb;
+  border-color: #475569;
+}
+[data-theme='dark'] header button,
+[data-theme='dark'] header select {
+  background: transparent;
+  color: #fff;
+  border-color: #fff;
+}
+[data-theme='dark'] nav a[aria-current='page'] {
+  background: #e5e7eb;
+  color: #0b1f3a;
+}
+[data-theme='dark'] table,
+[data-theme='dark'] th,
+[data-theme='dark'] td {
+  border-color: #334155;
+}
+[data-theme='dark'] .bubble-atc {
+  background: #1e3a5f;
+  color: #e5e7eb;
+}
+[data-theme='dark'] .bubble-pilot {
+  background: #334155;
+  color: #e5e7eb;
+}

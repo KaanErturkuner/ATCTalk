@@ -1,7 +1,6 @@
 import { audioUrl } from '../../lib/audioUrl';
 import { useState } from 'react';
-import { dictationPool as allDictation } from '../../lib/content';
-import { useLevelPool } from '../../lib/level';
+import { dictationPool } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreDictation } from './score';
@@ -9,7 +8,6 @@ import { logAttempt } from '../../lib/attempts';
 
 export function DictationPage() {
   const { t } = useI18n();
-  const dictationPool = useLevelPool(allDictation, (p) => p.clip.difficulty);
   const [index, setIndex] = useState(() =>
     Math.floor(Math.random() * Math.max(1, dictationPool.length)),
   );

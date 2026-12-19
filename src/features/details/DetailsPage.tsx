@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { audioUrl } from '../../lib/audioUrl';
 import { approvedClips } from '../../lib/content';
-import { useLevel, useLevelPool } from '../../lib/level';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreAnswer } from '../frequency/score';
@@ -20,7 +19,7 @@ interface Round {
   order: DetailQuestion[];
 }
 
-const detailClipsAll = approvedClips.filter(
+const detailClips = approvedClips.filter(
   (c) => buildDetailQuestions(c).length >= MIN_DETAIL_QUESTIONS,
 );
 
@@ -40,15 +39,8 @@ interface Answered {
   ok: boolean;
 }
 
-/** Zorluk değişince tur baştan kurulur (key ile yeniden bağlanır). */
 export function DetailsPage() {
-  const level = useLevel();
-  return <DetailsRound key={level} />;
-}
-
-function DetailsRound() {
   const { t, lang } = useI18n();
-  const detailClips = useLevelPool(detailClipsAll, (c) => c.difficulty);
   const [round, setRound] = useState<Round | null>(() => newRound(detailClips));
   const [phase, setPhase] = useState<'listen' | 'questions' | 'result'>('listen');
   const [qi, setQi] = useState(0);

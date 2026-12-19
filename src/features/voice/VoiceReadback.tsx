@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { audioUrl } from '../../lib/audioUrl';
 import { logAttempt } from '../../lib/attempts';
-import { readbackPool as allReadback } from '../../lib/content';
-import { useLevelPool } from '../../lib/level';
+import { readbackPool } from '../../lib/content';
 import { useI18n } from '../../lib/i18n';
 import { SegmentPlayer } from '../../ui/SegmentPlayer';
 import { scoreVoiceReadback } from './score';
@@ -12,7 +11,6 @@ const MODEL_KEY = 'atc-talk.voiceModel';
 
 export function VoiceReadback() {
   const { t } = useI18n();
-  const readbackPool = useLevelPool(allReadback, (p) => p.clip.difficulty);
   const [index, setIndex] = useState(() =>
     Math.floor(Math.random() * Math.max(1, readbackPool.length)),
   );

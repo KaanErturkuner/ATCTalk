@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import { playWithNoise, stopNoise, useNoiseLevel } from '../lib/noise';
 
 /** Yalnızca bir satırın aralığını (t0–t1) çalar, sonra durur. */
 export function SegmentPlayer({
@@ -14,6 +15,7 @@ export function SegmentPlayer({
 }) {
   const audio = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
+  const noise = useNoiseLevel();
   return (
     <>
       <audio
@@ -21,7 +23,10 @@ export function SegmentPlayer({
         src={src}
         preload="metadata"
         onPlay={() => setPlaying(true)}
-        onPause={() => setPlaying(false)}
+        onPause={() => {
+          stopNoise();
+          setPlaying(false);
+        }}
         onTimeUpdate={() => {
           const el = audio.current;
           if (el && el.currentTime >= t1) el.pause();
@@ -36,7 +41,7 @@ export function SegmentPlayer({
           const el = audio.current;
           if (!el) return;
           el.currentTime = t0;
-          void el.play();
+          playWithNoise(el, noise);
         }}
       >
         {playing ? '…' : label}
