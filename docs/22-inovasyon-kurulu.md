@@ -53,3 +53,29 @@ Amaç: ATC Talk'u nasıl güçlendirebileceğimizi araştırmak. Bu belge öneri
 4. Haftalık özet ve zayıf noktalar (veri).
 
 Kaynaklar: [Wilco](https://apps.apple.com/app/id6779737028), [Tower Drill](https://apps.apple.com/us/app/id6761797521), [ATC One](https://apps.apple.com/app/id6754663148), [PlaneEnglish ARSim](https://apps.apple.com/us/app/-/id1461037185), [Frontiers 2020](https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2020.00022/pdf), [Adacel gamification](https://adacel.com/gamification).
+
+## İkinci tur (2026-12-19): araştırma ve yeni öneriler
+
+Kaynaklar: rakip uygulama mağaza kayıtları ve pazarlama iddiaları (bağımsız test değil). Her öneri kendi içinde kaynağa ve ölçüme bağlanmalı.
+
+Bu turda değişmeyen kurallar: sunucu yok, takip yok, hesap yok; ses ve tanıma tarayıcıda; her kurgusal değer eğitim amaçlı olarak işaretli.
+
+### Yeni öneriler (öncelik sırasıyla)
+
+1. **Sadece ses modu (gerçekçi):** Metin gizli, kullanıcı yalnızca dinleyip cevaplar. Rakip ATC Readback Trainer'da "Realistic" modu bu şekilde çalışıyor. Maliyeti düşük; mevcut kesitlerle yapılabilir.
+2. **İpucu seviyeleri:** Üç kademe (yok / harf-kelime / tam cümle). Tower Drill'de ayarlanabilir ipucu var. Puanlama mevcut kuralla uyumlu kalır.
+3. **Telsiz kanalı bozulmaları:** "Say again", "unable", "standby" gibi kurtarma diyalogları. Yeni senaryo türü; her cümle için kaynak kimliği zorunlu.
+4. **Kalabalık frekans:** İki veya üç uçağın üst üste konuştuğu kesitler (mevcut kesitlerin birleşimi). Gerçek kanal yoğunluğu hissi verir.
+5. **Sınav modu:** Süre sınırı, ipucu yok, tekrar kuyruğu kapalı; sonuç yalnızca yerel olarak gösterilir.
+6. **Alfabe ve sayı alıştırması:** NATO alfabesi ve rakam okuma kısa alıştırmaları. Kısa, düşük maliyetli modül.
+7. **Telaffuz geri bildirimi:** Kelime bazlı ipucu (Going Around benzeri), yalnızca cihaz içinde. Doğruluk iddiası ölçülmeden yayınlanmaz; QA'da kendi ses testimiz şart.
+8. **Çevrimdışı kurulum (PWA):** Ses dosyaları önbelleğe alınır, uçuşta/çevrimdışıyken çalışır. Sunucu gerektirmez.
+9. **Eğitmene yerel dışa aktarma:** Kullanıcı isterse ilerleme JSON olarak indirir ve kendisi paylaşır. Otomatik gönderim yok.
+
+### Uygulanmayacaklar (bu proje kuralları ile çelişenler)
+- Hesap, bulut senkronizasyonu veya sunucu tarafı puanlama.
+- Analitik, izleyici veya reklam kimlikleri.
+- Gerçek çağrı işareti veya gerçek kayıt kullanımı.
+
+### Sonraki adım
+Kaan onayıyla 1, 2, 4 ve 8 numaralı öneriler için görev kartı açılır. Diğerleri AK kararı gerektirdiğinde Kaan'a sorulur.
