@@ -79,10 +79,6 @@
           {
             "type": "callsign",
             "value": "Delta 7312"
-          },
-          {
-            "type": "holdShort",
-            "value": "35L"
           }
         ]
       },
@@ -632,10 +628,6 @@
           {
             "type": "callsign",
             "value": "JetBlue 3279"
-          },
-          {
-            "type": "holdShort",
-            "value": "18L"
           }
         ]
       },
@@ -1008,10 +1000,6 @@
           {
             "type": "callsign",
             "value": "Delta 9487"
-          },
-          {
-            "type": "holdShort",
-            "value": "27"
           }
         ]
       },
@@ -1561,10 +1549,6 @@
           {
             "type": "callsign",
             "value": "JetBlue 8099"
-          },
-          {
-            "type": "holdShort",
-            "value": "26R"
           }
         ]
       },
@@ -1937,10 +1921,6 @@
           {
             "type": "callsign",
             "value": "Delta 5650"
-          },
-          {
-            "type": "holdShort",
-            "value": "18L"
           }
         ]
       },
@@ -2490,10 +2470,6 @@
           {
             "type": "callsign",
             "value": "JetBlue 5428"
-          },
-          {
-            "type": "holdShort",
-            "value": "08R"
           }
         ]
       },
@@ -2866,10 +2842,6 @@
           {
             "type": "callsign",
             "value": "Delta 9719"
-          },
-          {
-            "type": "holdShort",
-            "value": "18L"
           }
         ]
       },
@@ -3419,10 +3391,6 @@
           {
             "type": "callsign",
             "value": "JetBlue 6956"
-          },
-          {
-            "type": "holdShort",
-            "value": "27"
           }
         ]
       },
@@ -3795,10 +3763,6 @@
           {
             "type": "callsign",
             "value": "Delta 9147"
-          },
-          {
-            "type": "holdShort",
-            "value": "26R"
           }
         ]
       },
@@ -4348,10 +4312,6 @@
           {
             "type": "callsign",
             "value": "JetBlue 8068"
-          },
-          {
-            "type": "holdShort",
-            "value": "35L"
           }
         ]
       },
