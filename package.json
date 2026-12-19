@@ -16,7 +16,8 @@
     "content:report": "tsx scripts/content-report.ts",
     "preview": "vite preview",
     "voice:generate": "tsx scripts/voice/generate.ts",
-    "voice:cases": "tsx scripts/voice/generate.ts --cases"
+    "voice:cases": "tsx scripts/voice/generate.ts --cases",
+    "voice:plans": "tsx scripts/voice/plans.ts"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",
