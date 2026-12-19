@@ -13,7 +13,7 @@
     "publisher": "Heathrow Airport Ltd",
     "url": "https://www.heathrow.com/company/about-heathrow/company-faqs",
     "accessed": "2026-12-19",
-    "kind": "airport-operator"
+    "kind": "report"
   },
   {
     "id": "skyvector-egll",
@@ -21,6 +21,6 @@
     "publisher": "SkyVector",
     "url": "https://skyvector.com/airport/EGLL/London-Heathrow-Airport",
     "accessed": "2026-12-19",
-    "kind": "secondary"
+    "kind": "report"
   }
 ]
