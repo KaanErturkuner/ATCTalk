@@ -3955,8 +3955,8 @@
     "audio": "audio/RJTT/rjtt-syn-gnd-01.mp3",
     "durationSec": 29.94,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4029,8 +4029,8 @@
     "audio": "audio/RJTT/rjtt-syn-twr-02.mp3",
     "durationSec": 29.97,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4103,8 +4103,8 @@
     "audio": "audio/RJTT/rjtt-syn-dep-03.mp3",
     "durationSec": 31.14,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4177,8 +4177,8 @@
     "audio": "audio/RJTT/rjtt-syn-gnd-04.mp3",
     "durationSec": 27.85,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4251,8 +4251,8 @@
     "audio": "audio/RJTT/rjtt-syn-twr-05.mp3",
     "durationSec": 27.98,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4325,8 +4325,8 @@
     "audio": "audio/LTFM/ltfm-syn-gnd-01.mp3",
     "durationSec": 30.25,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4399,8 +4399,8 @@
     "audio": "audio/LTFM/ltfm-syn-twr-02.mp3",
     "durationSec": 30.62,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4473,8 +4473,8 @@
     "audio": "audio/LTFM/ltfm-syn-dep-03.mp3",
     "durationSec": 30.33,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4547,8 +4547,8 @@
     "audio": "audio/LTFM/ltfm-syn-gnd-04.mp3",
     "durationSec": 29.89,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4621,8 +4621,8 @@
     "audio": "audio/LTFM/ltfm-syn-twr-05.mp3",
     "durationSec": 29,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4695,8 +4695,8 @@
     "audio": "audio/OMDB/omdb-syn-gnd-01.mp3",
     "durationSec": 29.7,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4769,8 +4769,8 @@
     "audio": "audio/OMDB/omdb-syn-twr-02.mp3",
     "durationSec": 31.12,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4843,8 +4843,8 @@
     "audio": "audio/OMDB/omdb-syn-dep-03.mp3",
     "durationSec": 31.61,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4917,8 +4917,8 @@
     "audio": "audio/OMDB/omdb-syn-gnd-04.mp3",
     "durationSec": 27.85,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -4991,8 +4991,8 @@
     "audio": "audio/OMDB/omdb-syn-twr-05.mp3",
     "durationSec": 29.08,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -5065,8 +5065,8 @@
     "audio": "audio/FACT/fact-syn-gnd-01.mp3",
     "durationSec": 29.65,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -5139,8 +5139,8 @@
     "audio": "audio/FACT/fact-syn-twr-02.mp3",
     "durationSec": 30.1,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -5213,8 +5213,8 @@
     "audio": "audio/FACT/fact-syn-dep-03.mp3",
     "durationSec": 31.95,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -5287,8 +5287,8 @@
     "audio": "audio/FACT/fact-syn-gnd-04.mp3",
     "durationSec": 28.16,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -5361,8 +5361,8 @@
     "audio": "audio/FACT/fact-syn-twr-05.mp3",
     "durationSec": 27.77,
     "difficulty": 2,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",

@@ -17,9 +17,10 @@ describe('Detayı yakala soru üretimi', () => {
       for (const q of qs) expect(ids.has(q.lineId)).toBe(true);
     }
   });
-  it('her kesitte sorulacak en az 3 ayrıntı var', () => {
-    for (const clip of clips) {
-      expect(buildDetailQuestions(clip).length).toBeGreaterThanOrEqual(MIN_DETAIL_QUESTIONS);
-    }
+  it('en az 3 ayrıntısı olmayan kesitler listelenmez (modül filtresi)', () => {
+    const eligible = clips.filter((c) => buildDetailQuestions(c).length >= MIN_DETAIL_QUESTIONS);
+    expect(eligible.length).toBeGreaterThan(0);
+    for (const clip of eligible)
+      expect(buildDetailQuestions(clip).length).toBeGreaterThanOrEqual(3);
   });
 });

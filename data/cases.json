@@ -68,7 +68,7 @@
         "Do not omit the runway number or hold-short phrase."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-01-s1",
@@ -184,7 +184,7 @@
       "tr": ["İrtifa talimatları okunur.", "Kontrol 'confirm' ile doğrulanır."],
       "en": ["Altitude instructions are read back.", "Controllers verify with 'confirm'."]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-02-s1",
@@ -303,7 +303,7 @@
       "tr": ["Frekans değişimi okunur ve doğrulanır.", "Frekansı çevirdikten sonra kontrol et."],
       "en": ["Frequency changes are read back and verified.", "Check the frequency after tuning."]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-03-s1",
@@ -425,7 +425,7 @@
         "A hold-short violation is a serious risk."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-04-s1",
@@ -544,7 +544,7 @@
         "Correct a wrong readback with 'negative'."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-05-s1",
@@ -666,7 +666,7 @@
         "Do not enter the runway on a hold-position instruction."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-06-s1",
@@ -785,7 +785,7 @@
         "The controller confirms the code with 'verify'."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-07-s1",
@@ -901,7 +901,7 @@
         "Correct a wrong readback with 'negative'."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-08-s1",
@@ -1020,7 +1020,7 @@
       ],
       "en": ["Monitor traffic after a takeoff clearance.", "Read back stop instructions clearly."]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-09-s1",
@@ -1139,7 +1139,7 @@
         "Confirm the instruction by reading it back."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-10-s1",
@@ -1261,7 +1261,7 @@
         "Correct a wrong code immediately after verification."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-11-s1",
@@ -1379,7 +1379,7 @@
         "Controllers state stop instructions clearly."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-12-s1",
@@ -1495,7 +1495,7 @@
       "tr": ["İrtifa değişikliği yalnızca izinle yapılır.", "Seviye talimatı okunur."],
       "en": ["Altitude changes are made only with clearance.", "Level instructions are read back."]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-13-s1",
@@ -1614,7 +1614,7 @@
         "Acknowledge advisories even when short."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-14-s1",
@@ -1730,7 +1730,7 @@
       "tr": ["QNH okunur ve geri doğrulanır.", "Yanlış değer 'negative' ile düzeltilir."],
       "en": ["QNH is read back and verified.", "Correct a wrong value with 'negative'."]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-15-s1",
@@ -1846,7 +1846,7 @@
         "Correct a wrong waypoint with 'negative'."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-16-s1",
@@ -1962,7 +1962,7 @@
         "Read back the new instruction to confirm it."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-17-s1",
@@ -2081,7 +2081,7 @@
         "Correct a callsign error immediately."
       ]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-18-s1",
@@ -2199,7 +2199,7 @@
       ],
       "en": ["Follow holding point instructions exactly.", "Report a position error immediately."]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-19-s1",
@@ -2312,7 +2312,7 @@
       "tr": ["Hız talimatları okunur.", "Kısa 'roger' okuma yerine geçmez."],
       "en": ["Speed instructions are read back.", "A short 'roger' is not a readback."]
     },
-    "status": "draft",
+    "status": "approved",
     "steps": [
       {
         "id": "mf-syn-20-s1",
