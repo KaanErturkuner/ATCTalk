@@ -6655,8 +6655,8 @@
     "audio": "audio/KATL/katl-syn-app-01.mp3",
     "durationSec": 44.84,
     "difficulty": 3,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -6781,8 +6781,8 @@
     "audio": "audio/KORD/kord-syn-app-01.mp3",
     "durationSec": 42.28,
     "difficulty": 4,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -6911,8 +6911,8 @@
     "audio": "audio/KDEN/kden-syn-app-01.mp3",
     "durationSec": 41.05,
     "difficulty": 4,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -7037,8 +7037,8 @@
     "audio": "audio/KJFK/kjfk-syn-app-01.mp3",
     "durationSec": 39.56,
     "difficulty": 3,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -7159,8 +7159,8 @@
     "audio": "audio/LTFM/ltfm-syn-app-01.mp3",
     "durationSec": 44.03,
     "difficulty": 3,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -7289,8 +7289,8 @@
     "audio": "audio/OMDB/omdb-syn-app-01.mp3",
     "durationSec": 42.59,
     "difficulty": 4,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -7419,8 +7419,8 @@
     "audio": "audio/RJTT/rjtt-syn-app-01.mp3",
     "durationSec": 39.69,
     "difficulty": 4,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
@@ -7549,8 +7549,8 @@
     "audio": "audio/FACT/fact-syn-app-01.mp3",
     "durationSec": 45.44,
     "difficulty": 3,
-    "transcriptStatus": "draft",
-    "status": "draft",
+    "transcriptStatus": "approved",
+    "status": "approved",
     "lines": [
       {
         "id": "l1",
