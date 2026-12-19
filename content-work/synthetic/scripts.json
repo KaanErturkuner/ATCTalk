@@ -5570,5 +5570,403 @@
         "text": "Stop at the gate, Turkish one nine five three."
       }
     ]
+  },
+  {
+    "id": "egll-syn-rdr-flt04",
+    "airport": "EGLL",
+    "position": "RDR",
+    "phase": "climb",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi olarak kullanılmaz. Ses havuzu bölge bazlı ve karışık kullanılır.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data. Voices are mixed from the regional pool."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, radar contact, turn left heading two two zero, climb flight level one eight zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "heading",
+            "value": "220"
+          },
+          {
+            "type": "flightLevel",
+            "value": "180"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two two zero, climb flight level one eight zero, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, traffic crossing right to left, one thousand feet below, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Traffic not yet in sight, will report, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, proceed direct next waypoint, cleared flight level two four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "flightLevel",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Direct, cleared flight level two four zero, Turkish one nine five three."
+      }
+    ]
+  },
+  {
+    "id": "egll-syn-enr-flt05",
+    "airport": "EGLL",
+    "position": "ENR",
+    "phase": "enroute",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi olarak kullanılmaz. Ses havuzu bölge bazlı ve karışık kullanılır.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data. Voices are mixed from the regional pool."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, contact Istanbul Control on one three four point eight five, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "frequency",
+            "value": "134.85"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Istanbul Control on one three four point eight five, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, Istanbul Control, identified, maintain flight level three four zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "flightLevel",
+            "value": "340"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain flight level three four zero, Turkish one nine five three."
+      }
+    ]
+  },
+  {
+    "id": "egll-syn-app-flt06",
+    "airport": "EGLL",
+    "position": "APP",
+    "phase": "approach",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1822"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi olarak kullanılmaz. Ses havuzu bölge bazlı ve karışık kullanılır.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data. Voices are mixed from the regional pool."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight two two, London Approach, descend flight level one zero zero, turn right heading three three zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1822"
+          },
+          {
+            "type": "flightLevel",
+            "value": "100"
+          },
+          {
+            "type": "heading",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend flight level one zero zero, right heading three three zero, Turkish one eight two two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight two two, reduce speed one eight zero knots, expect ILS approach runway two seven right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1822"
+          },
+          {
+            "type": "speed",
+            "value": "180"
+          },
+          {
+            "type": "runway",
+            "value": "27R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce one eight zero knots, expect ILS runway two seven right, Turkish one eight two two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight two two, descend and maintain three thousand, QNH one zero one one.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1822"
+          },
+          {
+            "type": "altitude",
+            "value": "3000"
+          },
+          {
+            "type": "qnh",
+            "value": "1011"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend three thousand, QNH one zero one one, Turkish one eight two two."
+      }
+    ]
+  },
+  {
+    "id": "egll-syn-twr-flt06",
+    "airport": "EGLL",
+    "position": "TWR",
+    "phase": "landing",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1822"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi olarak kullanılmaz. Ses havuzu bölge bazlı ve karışık kullanılır.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data. Voices are mixed from the regional pool."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight two two, London Heathrow Tower, wind two six zero at one zero, runway two seven right, cleared to land.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1822"
+          },
+          {
+            "type": "runway",
+            "value": "27R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway two seven right, Turkish one eight two two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight two two, vacate runway via Bravo, contact ground.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1822"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Bravo"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Vacate via Bravo, contact ground, Turkish one eight two two."
+      }
+    ]
+  },
+  {
+    "id": "egll-syn-gnd-flt07",
+    "airport": "EGLL",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1822"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi olarak kullanılmaz. Ses havuzu bölge bazlı ve karışık kullanılır.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data. Voices are mixed from the regional pool."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight two two, taxi to stand via Bravo and Charlie, give way to the towing vehicle, hold short of Charlie.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1822"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Bravo, Charlie"
+          },
+          {
+            "type": "holdShort",
+            "value": "Charlie"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to stand via Bravo and Charlie, hold short of Charlie, Turkish one eight two two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight two two, stop at stand, welcome to London.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1822"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Stop at stand, Turkish one eight two two."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-del-flt01",
+    "airport": "LTFM",
+    "position": "DEL",
+    "phase": "delivery",
+    "difficulty": 9,
+    "region": "turkiye",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1822"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist, frekans, taksi yolu ve squawk değerleri eğitim amaçlı örnektir; gerçek havalimanı verisi olarak kullanılmaz. Ses havuzu bölge bazlı ve karışık kullanılır.",
+      "en": "Synthetic, for training. Runway, frequency, taxiway and squawk values are training examples, not real airport data. Voices are mixed from the regional pool."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight two two, Istanbul Delivery, cleared to London Heathrow via the standard route, climb and maintain five thousand, squawk two three one four.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1822"
+          },
+          {
+            "type": "clearance",
+            "value": "London Heathrow"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          },
+          {
+            "type": "squawk",
+            "value": "2314"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to London Heathrow, climb five thousand, squawk two three one four, Turkish one eight two two."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one eight two two, contact ground one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1822"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact ground one two one point niner, Turkish one eight two two."
+      }
+    ]
   }
 ]
