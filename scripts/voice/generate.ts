@@ -130,6 +130,37 @@ interface CaseScript {
   status: string;
 }
 
+/** Telsiz hissi: bant sınırı (300–3400 Hz) + hafif pembe gürültü; TTS önbelleğini değiştirmez. */
+function renderClip(listFile: string, out: string): void {
+  execFileSync('ffmpeg', [
+    '-hide_banner',
+    '-loglevel',
+    'error',
+    '-y',
+    '-f',
+    'concat',
+    '-safe',
+    '0',
+    '-i',
+    listFile,
+    '-f',
+    'lavfi',
+    '-i',
+    'anoisesrc=color=pink:amplitude=0.04:sample_rate=22050',
+    '-filter_complex',
+    '[0:a]highpass=f=300,lowpass=f=3400,volume=1.3[v];[1:a]volume=0.6[nz];[v][nz]amix=inputs=2:duration=first:normalize=0,loudnorm[o]',
+    '-map',
+    '[o]',
+    '-ac',
+    '1',
+    '-ar',
+    '22050',
+    '-b:a',
+    '32k',
+    out,
+  ]);
+}
+
 /** Mayday Files vakaları: `--cases` ile content-work/synthetic/cases.json → data/cases.json, public/audio/cases/. */
 async function generateCases() {
   const cases = JSON.parse(
@@ -157,27 +188,7 @@ async function generateCases() {
     const outRel = `audio/cases/${c.id}.mp3`;
     const out = join(root, 'public', outRel);
     mkdirSync(dirname(out), { recursive: true });
-    execFileSync('ffmpeg', [
-      '-hide_banner',
-      '-loglevel',
-      'error',
-      '-y',
-      '-f',
-      'concat',
-      '-safe',
-      '0',
-      '-i',
-      listFile,
-      '-af',
-      'loudnorm',
-      '-ac',
-      '1',
-      '-ar',
-      '22050',
-      '-b:a',
-      '32k',
-      out,
-    ]);
+    renderClip(listFile, out);
     rmSync(listFile);
     outCases.push({
       ...c,
@@ -252,27 +263,7 @@ async function main() {
     const outRel = `audio/${s.airport}/${s.id}.mp3`;
     const out = join(root, 'public', outRel);
     mkdirSync(dirname(out), { recursive: true });
-    execFileSync('ffmpeg', [
-      '-hide_banner',
-      '-loglevel',
-      'error',
-      '-y',
-      '-f',
-      'concat',
-      '-safe',
-      '0',
-      '-i',
-      listFile,
-      '-af',
-      'loudnorm',
-      '-ac',
-      '1',
-      '-ar',
-      '22050',
-      '-b:a',
-      '32k',
-      out,
-    ]);
+    renderClip(listFile, out);
     rmSync(listFile);
 
     clips.push({

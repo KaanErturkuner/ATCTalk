@@ -1,9 +1,11 @@
 import { expect, test } from '@playwright/test';
 
-test('Mayday Files: onay bekleyen vakalar açıklanır', async ({ page }) => {
+test('Mayday Files: onaylı vakalarla sayfa açılır', async ({ page }) => {
   await page.goto('/#/mayday-files');
   await expect(page.locator('h1')).toHaveText(/Mayday/);
-  await expect(page.getByText('Mayday vakaları henüz onaylanmadı', { exact: false })).toBeVisible();
+  await expect(page.getByText('Mayday vakaları henüz onaylanmadı', { exact: false })).toHaveCount(
+    0,
+  );
 });
 
 test('Tam uçuş: rastgele uçuş başlar ve adım sayısı görünür', async ({ page }) => {

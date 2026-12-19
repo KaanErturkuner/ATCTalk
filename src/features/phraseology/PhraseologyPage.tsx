@@ -47,6 +47,14 @@ export function PhraseologyPage() {
 
   if (states === null) return null;
 
+  // Önceki kart: yalnızca gezinme; tekrar cevaplanırsa Leitner kaydı yeniden yazılır.
+  const goPrev = () => {
+    setIndex(index - 1);
+    setFlipped(false);
+    setTyped('');
+    setVerdict(null);
+  };
+
   const answer = (known: boolean) => {
     if (!card) return;
     const next = review(states[card.id], known, today());
@@ -69,6 +77,11 @@ export function PhraseologyPage() {
   return (
     <section>
       <h1>{t('nav.phraseology')}</h1>
+      {index > 0 && (
+        <button type="button" onClick={goPrev}>
+          {t('practice.prev')}
+        </button>
+      )}
       <p>{t('phraseology.hint')}</p>
       <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '0.5rem' }}>
         <button type="button" aria-pressed={mode === 'see'} onClick={() => setMode('see')}>

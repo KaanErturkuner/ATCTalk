@@ -2,6 +2,7 @@
   {
     "icao": "LTFM",
     "name": "Istanbul Airport",
+    "city": "Istanbul",
     "region": "turkiye",
     "phraseology": "icao",
     "positions": []
@@ -9,6 +10,7 @@
   {
     "icao": "OMDB",
     "name": "Dubai International",
+    "city": "Dubai",
     "region": "middle-east",
     "phraseology": "icao",
     "positions": []
@@ -16,6 +18,7 @@
   {
     "icao": "RJTT",
     "name": "Tokyo Haneda",
+    "city": "Tokyo",
     "region": "east-asia",
     "phraseology": "icao",
     "positions": []
@@ -23,6 +26,7 @@
   {
     "icao": "KATL",
     "name": "Atlanta Hartsfield-Jackson",
+    "city": "Atlanta",
     "region": "north-america",
     "phraseology": "faa",
     "positions": []
@@ -30,6 +34,7 @@
   {
     "icao": "KORD",
     "name": "Chicago O'Hare",
+    "city": "Chicago",
     "region": "north-america",
     "phraseology": "faa",
     "positions": []
@@ -37,6 +42,7 @@
   {
     "icao": "KDEN",
     "name": "Denver International",
+    "city": "Denver",
     "region": "north-america",
     "phraseology": "faa",
     "positions": []
@@ -44,6 +50,7 @@
   {
     "icao": "KDFW",
     "name": "Dallas/Fort Worth International",
+    "city": "Dallas",
     "region": "north-america",
     "phraseology": "faa",
     "positions": []
@@ -51,6 +58,7 @@
   {
     "icao": "KJFK",
     "name": "John F. Kennedy International",
+    "city": "New York",
     "region": "north-america",
     "phraseology": "faa",
     "positions": []
@@ -58,6 +66,7 @@
   {
     "icao": "FACT",
     "name": "Cape Town International",
+    "city": "Cape Town",
     "region": "other",
     "phraseology": "icao",
     "positions": []

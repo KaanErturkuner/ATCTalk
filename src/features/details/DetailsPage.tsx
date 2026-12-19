@@ -96,6 +96,16 @@ export function DetailsPage() {
     );
   }
 
+  // Önceki soru: cevaplanmış son soruya döner (answers her zaman qi uzunluğundadır).
+  const goPrev = () => {
+    if (qi === 0) return;
+    const last = answers[qi - 1];
+    setAnswers(answers.slice(0, -1));
+    setQi(qi - 1);
+    setInput(last?.typed ?? '');
+    setLeft(SECONDS_PER_QUESTION);
+  };
+
   const restart = () => {
     setRound(newRound());
     setPhase('listen');
@@ -158,6 +168,15 @@ export function DetailsPage() {
         <button type="button" onClick={() => submit(input)} style={{ marginTop: '0.5rem' }}>
           {t('details.submit')}
         </button>
+        {qi > 0 && (
+          <button
+            type="button"
+            onClick={goPrev}
+            style={{ marginTop: '0.5rem', marginLeft: '0.5rem' }}
+          >
+            {t('practice.prev')}
+          </button>
+        )}
       </section>
     );
   }

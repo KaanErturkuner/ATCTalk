@@ -15,6 +15,7 @@ export const airportSchema = z
   .object({
     icao,
     name: z.string().min(1),
+    city: z.string().min(1),
     region: z.enum(regions),
     phraseology: z.enum(phraseologyTypes),
     positions: z.array(z.string().min(1)),

@@ -10,6 +10,7 @@ const airports = [
   {
     icao: 'RJTT',
     name: 'Tokyo Haneda',
+    city: 'Tokyo',
     region: 'east-asia',
     phraseology: 'icao',
     positions: ['TWR'],

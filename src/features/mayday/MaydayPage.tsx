@@ -19,19 +19,17 @@ const ROUTES = [
   ['Denver', 'Dallas'],
   ['New York', 'Boston'],
 ];
-const CALLSIGNS = ['TC-SYN1', 'TC-SYN2', 'N4721K', 'N8130Q', 'JA-SYN7', 'A6-SYN3'];
 const pick = <T,>(xs: readonly T[]): T => xs[Math.floor(Math.random() * xs.length)]!;
 
 interface Flight {
   from: string;
   to: string;
-  callsign: string;
   pob: number;
 }
 
 function newFlight(): Flight {
   const [from, to] = pick(ROUTES) as [string, string];
-  return { from, to, callsign: pick(CALLSIGNS), pob: 20 + Math.floor(Math.random() * 160) };
+  return { from, to, pob: 20 + Math.floor(Math.random() * 160) };
 }
 
 type Phase = 'idle' | 'brief' | 'listen' | 'step' | 'reveal';
@@ -96,9 +94,8 @@ export function MaydayPage() {
         {header}
         <div style={{ border: '1px solid #ccc', padding: '0.75rem', borderRadius: '6px' }}>
           <p>
-            <strong>{t('mayday.flight')}:</strong> {flight.from} → {flight.to} ·{' '}
-            {t('mayday.aircraft')}: {flight.callsign} · {t('mayday.pob')}: {flight.pob} ·{' '}
-            {t('mayday.position')}: {active.location}
+            <strong>{t('mayday.flight')}:</strong> {flight.from} → {flight.to} · {t('mayday.pob')}:{' '}
+            {flight.pob} · {t('mayday.position')}: {active.location}
           </p>
           <p>{active.briefing?.[lang]}</p>
         </div>
@@ -132,6 +129,12 @@ export function MaydayPage() {
       const r = evaluateRubric(step.concepts, answer);
       setResult(r);
       setPasses((p) => [...p, r.passed]);
+    };
+    const goPrev = () => {
+      setStepIndex(stepIndex - 1);
+      setPasses(passes.slice(0, -1));
+      setAnswer('');
+      setResult(null);
     };
     const next = () => {
       const last = stepIndex + 1 >= active.steps.length;
@@ -189,6 +192,11 @@ export function MaydayPage() {
               {stepIndex + 1 >= active.steps.length ? t('mayday.finish') : t('practice.next')}
             </button>
           </div>
+        )}
+        {stepIndex > 0 && (
+          <button type="button" onClick={goPrev} style={{ marginTop: '0.5rem' }}>
+            {t('practice.prev')}
+          </button>
         )}
       </section>
     );

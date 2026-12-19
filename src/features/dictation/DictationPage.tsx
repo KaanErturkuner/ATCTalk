@@ -13,6 +13,9 @@ export function DictationPage() {
   );
   const [typed, setTyped] = useState('');
   const [result, setResult] = useState<ReturnType<typeof scoreDictation> | null>(null);
+  const [prev, setPrev] = useState<
+    { index: number; typed: string; result: ReturnType<typeof scoreDictation> | null }[]
+  >([]);
 
   if (dictationPool.length === 0) {
     return (
@@ -59,6 +62,7 @@ export function DictationPage() {
         <button
           type="button"
           onClick={() => {
+            setPrev([...prev, { index, typed, result }]);
             setIndex(Math.floor(Math.random() * dictationPool.length));
             setTyped('');
             setResult(null);
@@ -66,6 +70,20 @@ export function DictationPage() {
         >
           {t('practice.next')}
         </button>
+        {prev.length > 0 && (
+          <button
+            type="button"
+            onClick={() => {
+              const last = prev[prev.length - 1]!;
+              setPrev(prev.slice(0, -1));
+              setIndex(last.index);
+              setTyped(last.typed);
+              setResult(last.result);
+            }}
+          >
+            {t('practice.prev')}
+          </button>
+        )}
       </div>
       {result && (
         <div>

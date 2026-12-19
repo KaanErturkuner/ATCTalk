@@ -99,10 +99,10 @@
         "id": "katl-syn-gnd-01-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KATL"
+        "answer": "Atlanta"
       },
       {
         "id": "katl-syn-gnd-01-q2",
@@ -253,10 +253,10 @@
         "id": "katl-syn-twr-02-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KATL"
+        "answer": "Atlanta"
       },
       {
         "id": "katl-syn-twr-02-q2",
@@ -411,10 +411,10 @@
         "id": "katl-syn-dep-03-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KATL"
+        "answer": "Atlanta"
       },
       {
         "id": "katl-syn-dep-03-q2",
@@ -568,10 +568,10 @@
         "id": "katl-syn-gnd-04-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KATL"
+        "answer": "Atlanta"
       },
       {
         "id": "katl-syn-gnd-04-q2",
@@ -722,10 +722,10 @@
         "id": "katl-syn-twr-05-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KATL"
+        "answer": "Atlanta"
       },
       {
         "id": "katl-syn-twr-05-q2",
@@ -888,10 +888,10 @@
         "id": "kord-syn-gnd-01-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KORD"
+        "answer": "Chicago"
       },
       {
         "id": "kord-syn-gnd-01-q2",
@@ -1042,10 +1042,10 @@
         "id": "kord-syn-twr-02-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KORD"
+        "answer": "Chicago"
       },
       {
         "id": "kord-syn-twr-02-q2",
@@ -1200,10 +1200,10 @@
         "id": "kord-syn-dep-03-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KORD"
+        "answer": "Chicago"
       },
       {
         "id": "kord-syn-dep-03-q2",
@@ -1357,10 +1357,10 @@
         "id": "kord-syn-gnd-04-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KORD"
+        "answer": "Chicago"
       },
       {
         "id": "kord-syn-gnd-04-q2",
@@ -1511,10 +1511,10 @@
         "id": "kord-syn-twr-05-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KORD"
+        "answer": "Chicago"
       },
       {
         "id": "kord-syn-twr-05-q2",
@@ -1677,10 +1677,10 @@
         "id": "kden-syn-gnd-01-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDEN"
+        "answer": "Denver"
       },
       {
         "id": "kden-syn-gnd-01-q2",
@@ -1831,10 +1831,10 @@
         "id": "kden-syn-twr-02-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDEN"
+        "answer": "Denver"
       },
       {
         "id": "kden-syn-twr-02-q2",
@@ -1989,10 +1989,10 @@
         "id": "kden-syn-dep-03-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDEN"
+        "answer": "Denver"
       },
       {
         "id": "kden-syn-dep-03-q2",
@@ -2146,10 +2146,10 @@
         "id": "kden-syn-gnd-04-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDEN"
+        "answer": "Denver"
       },
       {
         "id": "kden-syn-gnd-04-q2",
@@ -2300,10 +2300,10 @@
         "id": "kden-syn-twr-05-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDEN"
+        "answer": "Denver"
       },
       {
         "id": "kden-syn-twr-05-q2",
@@ -2466,10 +2466,10 @@
         "id": "kdfw-syn-gnd-01-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDFW"
+        "answer": "Dallas"
       },
       {
         "id": "kdfw-syn-gnd-01-q2",
@@ -2620,10 +2620,10 @@
         "id": "kdfw-syn-twr-02-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDFW"
+        "answer": "Dallas"
       },
       {
         "id": "kdfw-syn-twr-02-q2",
@@ -2778,10 +2778,10 @@
         "id": "kdfw-syn-dep-03-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDFW"
+        "answer": "Dallas"
       },
       {
         "id": "kdfw-syn-dep-03-q2",
@@ -2935,10 +2935,10 @@
         "id": "kdfw-syn-gnd-04-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDFW"
+        "answer": "Dallas"
       },
       {
         "id": "kdfw-syn-gnd-04-q2",
@@ -3089,10 +3089,10 @@
         "id": "kdfw-syn-twr-05-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KDFW"
+        "answer": "Dallas"
       },
       {
         "id": "kdfw-syn-twr-05-q2",
@@ -3255,10 +3255,10 @@
         "id": "kjfk-syn-gnd-01-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KJFK"
+        "answer": "New York"
       },
       {
         "id": "kjfk-syn-gnd-01-q2",
@@ -3409,10 +3409,10 @@
         "id": "kjfk-syn-twr-02-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KJFK"
+        "answer": "New York"
       },
       {
         "id": "kjfk-syn-twr-02-q2",
@@ -3567,10 +3567,10 @@
         "id": "kjfk-syn-dep-03-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KJFK"
+        "answer": "New York"
       },
       {
         "id": "kjfk-syn-dep-03-q2",
@@ -3724,10 +3724,10 @@
         "id": "kjfk-syn-gnd-04-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KJFK"
+        "answer": "New York"
       },
       {
         "id": "kjfk-syn-gnd-04-q2",
@@ -3878,10 +3878,10 @@
         "id": "kjfk-syn-twr-05-q1",
         "kind": "airport",
         "q": {
-          "tr": "Hangi havalimanı?",
-          "en": "Which airport?"
+          "tr": "Kule hangi şehirden / havalimanından seslendi?",
+          "en": "Which city / airport is the tower calling from?"
         },
-        "answer": "KJFK"
+        "answer": "New York"
       },
       {
         "id": "kjfk-syn-twr-05-q2",

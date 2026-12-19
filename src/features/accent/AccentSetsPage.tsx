@@ -30,6 +30,7 @@ export function AccentSetsPage() {
   const { t } = useI18n();
   const [region, setRegion] = useState<Region | null>(null);
   const [index, setIndex] = useState(0);
+  const [prev, setPrev] = useState<number[]>([]);
   const [typed, setTyped] = useState('');
   const [result, setResult] = useState<ReturnType<typeof scoreDictation> | null>(null);
 
@@ -72,6 +73,7 @@ export function AccentSetsPage() {
 
   const { clip, line } = set.lines[index % set.lines.length]!;
   const next = () => {
+    setPrev([...prev, index]);
     setIndex(pick(set.lines.length));
     setTyped('');
     setResult(null);
@@ -115,6 +117,19 @@ export function AccentSetsPage() {
         <button type="button" onClick={next}>
           {t('practice.next')}
         </button>
+        {prev.length > 0 && (
+          <button
+            type="button"
+            onClick={() => {
+              setIndex(prev[prev.length - 1]!);
+              setPrev(prev.slice(0, -1));
+              setTyped('');
+              setResult(null);
+            }}
+          >
+            {t('practice.prev')}
+          </button>
+        )}
         <button
           type="button"
           onClick={() => {

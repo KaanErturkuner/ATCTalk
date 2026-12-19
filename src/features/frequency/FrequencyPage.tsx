@@ -23,6 +23,9 @@ export function FrequencyPage() {
   const [round, setRound] = useState(newRound);
   const [answers, setAnswers] = useState<string[]>([]);
   const [checked, setChecked] = useState(false);
+  const [prev, setPrev] = useState<{ round: typeof round; answers: string[]; checked: boolean }[]>(
+    [],
+  );
 
   if (frequencyClips.length === 0) {
     return (
@@ -37,7 +40,16 @@ export function FrequencyPage() {
   const qs = round.qs;
   const results = qs.map((q, i) => scoreAnswer(q.answer, answers[i] ?? ''));
 
+  const goPrev = () => {
+    const last = prev[prev.length - 1]!;
+    setPrev(prev.slice(0, -1));
+    setRound(last.round);
+    setAnswers(last.answers);
+    setChecked(last.checked);
+  };
+
   const next = () => {
+    setPrev([...prev, { round, answers, checked }]);
     setRound(newRound());
     setAnswers([]);
     setChecked(false);
@@ -89,12 +101,10 @@ export function FrequencyPage() {
             type="button"
             onClick={() => {
               setChecked(true);
-              const ok = clip.questions.filter((q, i) =>
-                scoreAnswer(q.answer, answers[i] ?? ''),
-              ).length;
+              const ok = results.filter(Boolean).length;
               void logAttempt({
                 module: 'frequency',
-                score: ok / clip.questions.length,
+                score: qs.length === 0 ? 0 : ok / qs.length,
                 clipId: clip.id,
               });
             }}
@@ -104,6 +114,11 @@ export function FrequencyPage() {
         ) : (
           <button type="button" onClick={next}>
             {t('practice.next')}
+          </button>
+        )}
+        {prev.length > 0 && (
+          <button type="button" onClick={goPrev}>
+            {t('practice.prev')}
           </button>
         )}
       </div>

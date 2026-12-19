@@ -31,6 +31,9 @@ function TypedReadback({ onVoice }: { onVoice: () => void }) {
   );
   const [typed, setTyped] = useState('');
   const [result, setResult] = useState<ReturnType<typeof scoreReadback> | null>(null);
+  const [prev, setPrev] = useState<
+    { index: number; typed: string; result: ReturnType<typeof scoreReadback> | null }[]
+  >([]);
 
   if (readbackPool.length === 0) {
     return (
@@ -82,6 +85,7 @@ function TypedReadback({ onVoice }: { onVoice: () => void }) {
         <button
           type="button"
           onClick={() => {
+            setPrev([...prev, { index, typed, result }]);
             setIndex(Math.floor(Math.random() * readbackPool.length));
             setTyped('');
             setResult(null);
@@ -89,6 +93,20 @@ function TypedReadback({ onVoice }: { onVoice: () => void }) {
         >
           {t('practice.next')}
         </button>
+        {prev.length > 0 && (
+          <button
+            type="button"
+            onClick={() => {
+              const last = prev[prev.length - 1]!;
+              setPrev(prev.slice(0, -1));
+              setIndex(last.index);
+              setTyped(last.typed);
+              setResult(last.result);
+            }}
+          >
+            {t('practice.prev')}
+          </button>
+        )}
       </div>
       {result && (
         <div>

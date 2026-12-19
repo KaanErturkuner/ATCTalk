@@ -33,6 +33,7 @@
   "practice.input": "Your answer",
   "practice.check": "Check",
   "practice.next": "Next",
+  "practice.prev": "Previous",
   "practice.score": "Score",
   "practice.pass": "Passed",
   "practice.expected": "Expected text",

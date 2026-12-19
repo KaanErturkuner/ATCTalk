@@ -22,6 +22,7 @@ export function VoiceReadback() {
   const [transcript, setTranscript] = useState('');
   const [result, setResult] = useState<ReturnType<typeof scoreVoiceReadback> | null>(null);
   const [error, setError] = useState('');
+  const [prev, setPrev] = useState<number[]>([]);
   const rec = useRef<Recognizer | null>(null);
   const loadedModel = useRef<ModelKey | null>(null);
   const media = useRef<MediaRecorder | null>(null);
@@ -167,6 +168,7 @@ export function VoiceReadback() {
       <button
         type="button"
         onClick={() => {
+          setPrev([...prev, index]);
           setIndex(Math.floor(Math.random() * readbackPool.length));
           setTranscript('');
           setResult(null);
@@ -174,6 +176,19 @@ export function VoiceReadback() {
       >
         {t('practice.next')}
       </button>
+      {prev.length > 0 && (
+        <button
+          type="button"
+          onClick={() => {
+            setIndex(prev[prev.length - 1]!);
+            setPrev(prev.slice(0, -1));
+            setTranscript('');
+            setResult(null);
+          }}
+        >
+          {t('practice.prev')}
+        </button>
+      )}
     </section>
   );
 }
