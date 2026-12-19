@@ -50,6 +50,31 @@ mkdirSync(ttsDir, { recursive: true });
 
 const sha = (s: string) => createHash('sha1').update(s).digest('hex').slice(0, 12);
 
+// Ses eşleşmesi: her kesit için ATC ve PILOT sesi rastgele seçilir ve kaydedilir.
+// Sonraki üretimlerde aynı kesit aynı sesleri kullanır (önbellek ve kota korunur).
+const voiceMapFile = join(root, 'content-work/synthetic/voice-map.json');
+const voiceMap: Record<string, Record<'ATC' | 'PILOT', string>> = existsSync(voiceMapFile)
+  ? JSON.parse(readFileSync(voiceMapFile, 'utf8'))
+  : {};
+function assignVoices(
+  clipId: string,
+  pool: Record<'ATC' | 'PILOT', string[]>,
+): Record<'ATC' | 'PILOT', string> {
+  const existing = voiceMap[clipId];
+  if (existing && pool.ATC.includes(existing.ATC) && pool.PILOT.includes(existing.PILOT)) {
+    return existing;
+  }
+  const pick = (list: string[], avoid?: string) => {
+    const options = list.filter((v) => v !== avoid);
+    const pool2 = options.length ? options : list;
+    return pool2[Math.floor(Math.random() * pool2.length)]!;
+  };
+  const atc = pick(pool.ATC);
+  const chosen = { ATC: atc, PILOT: pick(pool.PILOT, atc) };
+  voiceMap[clipId] = chosen;
+  return chosen;
+}
+
 async function tts(text: string, voiceId: string, out: string): Promise<void> {
   if (existsSync(out)) return; // önbellek: aynı metin ve ses bir daha ücretlendirilmez
   const key = process.env.ELEVENLABS_API_KEY ?? 'proxy-injected';
@@ -255,9 +280,9 @@ async function main() {
     const times: { t0: number; t1: number }[] = [];
     let cursor = 0;
 
+    const assigned = assignVoices(s.id, pool);
     for (const line of s.lines) {
-      const voices = pool[line.speaker];
-      const voiceId = voices[index % voices.length] as string;
+      const voiceId = assigned[line.speaker];
       const file = join(ttsDir, `${voiceId}-${sha(line.text)}.mp3`);
       await tts(line.text, voiceId, file);
       const d = duration(file);
@@ -314,6 +339,7 @@ async function main() {
         ...clips.filter((x) => !prevList.some((c) => c.id === x.id)),
       ]
     : clips;
+  writeFileSync(voiceMapFile, JSON.stringify(voiceMap, null, 2) + '\n');
   writeFileSync(join(root, 'data/clips.json'), JSON.stringify(finalClips, null, 2) + '\n');
   console.log(`data/clips.json: ${finalClips.length} kesit yazıldı`);
 }
