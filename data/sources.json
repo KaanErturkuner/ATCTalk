@@ -6,5 +6,21 @@
     "url": "https://www.faa.gov/air_traffic/publications/atpubs/atc_html/",
     "accessed": "2026-12-18",
     "kind": "regulation"
+  },
+  {
+    "id": "heathrow-faq",
+    "title": "Heathrow Airport: Company FAQs (runway designators 09L/27R, 09R/27L)",
+    "publisher": "Heathrow Airport Ltd",
+    "url": "https://www.heathrow.com/company/about-heathrow/company-faqs",
+    "accessed": "2026-12-19",
+    "kind": "airport-operator"
+  },
+  {
+    "id": "skyvector-egll",
+    "title": "SkyVector EGLL frequency listing (secondary; not verified against UK AIP)",
+    "publisher": "SkyVector",
+    "url": "https://skyvector.com/airport/EGLL/London-Heathrow-Airport",
+    "accessed": "2026-12-19",
+    "kind": "secondary"
   }
 ]

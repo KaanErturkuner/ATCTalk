@@ -70,5 +70,13 @@
     "region": "other",
     "phraseology": "icao",
     "positions": []
+  },
+  {
+    "icao": "EGLL",
+    "name": "London Heathrow Airport",
+    "city": "London",
+    "region": "europe",
+    "phraseology": "icao",
+    "positions": []
   }
 ]

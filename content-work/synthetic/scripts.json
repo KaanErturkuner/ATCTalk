@@ -5020,5 +5020,555 @@
         "text": "Cleared ILS runway two zero, South African seven six one four."
       }
     ]
+  },
+  {
+    "id": "egll-syn-del-flt01",
+    "airport": "EGLL",
+    "position": "DEL",
+    "phase": "delivery",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist 27L/27R Heathrow resmi SSS sayfasından; frekanslar, taksi yolu adları ve squawk örnektir, doğrulanmadan kullanılmaz. Frazeoloji: ICAO ilkeleri.",
+      "en": "Synthetic, for training. Runways 27L/27R from the Heathrow official FAQ; frequencies, taxiway names and squawk are examples, not verified. Phraseology: ICAO principles."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, London Heathrow Delivery, cleared to Istanbul Airport via the standard route, climb and maintain five thousand, squawk four seven two one.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "clearance",
+            "value": "Istanbul Airport"
+          },
+          {
+            "type": "altitude",
+            "value": "5000"
+          },
+          {
+            "type": "squawk",
+            "value": "4721"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to Istanbul Airport, climb and maintain five thousand, squawk four seven two one, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, contact ground one two one point niner.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "frequency",
+            "value": "121.9"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact ground one two one point niner, Turkish one nine five three."
+      }
+    ]
+  },
+  {
+    "id": "egll-syn-gnd-flt03",
+    "airport": "EGLL",
+    "position": "GND",
+    "phase": "pushback",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist 27L/27R Heathrow resmi SSS sayfasından; frekanslar, taksi yolu adları ve squawk örnektir, doğrulanmadan kullanılmaz. Frazeoloji: ICAO ilkeleri.",
+      "en": "Synthetic, for training. Runways 27L/27R from the Heathrow official FAQ; frequencies, taxiway names and squawk are examples, not verified. Phraseology: ICAO principles."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, London Ground, push back approved, face north, start up approved.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Push back approved, face north, start up approved, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, taxi to runway two seven right via Alpha, hold short of runway two seven right, report ready.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "runway",
+            "value": "27R"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Alpha"
+          },
+          {
+            "type": "holdShort",
+            "value": "27R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to runway two seven right via Alpha, hold short of runway two seven right, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, expect a delay of three minutes, hold position, traffic on final.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Hold position, Turkish one nine five three."
+      }
+    ]
+  },
+  {
+    "id": "egll-syn-twr-flt03",
+    "airport": "EGLL",
+    "position": "TWR",
+    "phase": "takeoff",
+    "difficulty": 10,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist 27L/27R Heathrow resmi SSS sayfasından; frekanslar, taksi yolu adları ve squawk örnektir, doğrulanmadan kullanılmaz. Frazeoloji: ICAO ilkeleri.",
+      "en": "Synthetic, for training. Runways 27L/27R from the Heathrow official FAQ; frequencies, taxiway names and squawk are examples, not verified. Phraseology: ICAO principles."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, London Heathrow Tower, line up and wait runway two seven right.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "runway",
+            "value": "27R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Line up and wait runway two seven right, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, wind two seven zero at one zero, runway two seven right, cleared for takeoff.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "runway",
+            "value": "27R"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared for takeoff runway two seven right, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, contact London Control, good day.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Contact London Control, good day, Turkish one nine five three."
+      }
+    ]
+  },
+  {
+    "id": "egll-syn-dep-flt02",
+    "airport": "EGLL",
+    "position": "DEP",
+    "phase": "departure",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist 27L/27R Heathrow resmi SSS sayfasından; frekanslar, taksi yolu adları ve squawk örnektir, doğrulanmadan kullanılmaz. Frazeoloji: ICAO ilkeleri.",
+      "en": "Synthetic, for training. Runways 27L/27R from the Heathrow official FAQ; frequencies, taxiway names and squawk are examples, not verified. Phraseology: ICAO principles."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, turn left heading two seven zero, climb flight level one two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "heading",
+            "value": "270"
+          },
+          {
+            "type": "flightLevel",
+            "value": "120"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Left heading two seven zero, climb flight level one two zero, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, reduce speed two five zero knots, traffic one o'clock, same level, report in sight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "speed",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce speed two five zero knots, traffic in sight, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, climb flight level three three zero, proceed direct, contact control.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Climb flight level three three zero, Turkish one nine five three."
+      }
+    ]
+  },
+  {
+    "id": "egll-syn-enr-flt01",
+    "airport": "EGLL",
+    "position": "ENR",
+    "phase": "enroute",
+    "difficulty": 9,
+    "region": "europe",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist 27L/27R Heathrow resmi SSS sayfasından; frekanslar, taksi yolu adları ve squawk örnektir, doğrulanmadan kullanılmaz. Frazeoloji: ICAO ilkeleri.",
+      "en": "Synthetic, for training. Runways 27L/27R from the Heathrow official FAQ; frequencies, taxiway names and squawk are examples, not verified. Phraseology: ICAO principles."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, maintain flight level three three zero, turbulence reported ahead, report when level.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "flightLevel",
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Maintain flight level three three zero, will report, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, proceed direct, expect descent in two zero minutes, contact Istanbul Control on the next frequency.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Direct, expect descent in two zero minutes, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, no further restrictions, have a good flight.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Thank you, Turkish one nine five three."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-rdr-flt01",
+    "airport": "LTFM",
+    "position": "RDR",
+    "phase": "descent",
+    "difficulty": 10,
+    "region": "turkiye",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist 27L/27R Heathrow resmi SSS sayfasından; frekanslar, taksi yolu adları ve squawk örnektir, doğrulanmadan kullanılmaz. Frazeoloji: ICAO ilkeleri.",
+      "en": "Synthetic, for training. Runways 27L/27R from the Heathrow official FAQ; frequencies, taxiway names and squawk are examples, not verified. Phraseology: ICAO principles."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, Istanbul Control, descend flight level one zero zero, turn right heading three one zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "flightLevel",
+            "value": "100"
+          },
+          {
+            "type": "heading",
+            "value": "310"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend flight level one zero zero, right heading three one zero, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, reduce speed two one zero knots, expect vectors for the ILS approach.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "speed",
+            "value": "210"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Reduce two one zero knots, vectors for the ILS approach, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, descend and maintain four thousand, QNH one zero one three.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "altitude",
+            "value": "4000"
+          },
+          {
+            "type": "qnh",
+            "value": "1013"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Descend four thousand, QNH one zero one three, Turkish one nine five three."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-twr-flt02",
+    "airport": "LTFM",
+    "position": "TWR",
+    "phase": "landing",
+    "difficulty": 9,
+    "region": "turkiye",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist 27L/27R Heathrow resmi SSS sayfasından; frekanslar, taksi yolu adları ve squawk örnektir, doğrulanmadan kullanılmaz. Frazeoloji: ICAO ilkeleri.",
+      "en": "Synthetic, for training. Runways 27L/27R from the Heathrow official FAQ; frequencies, taxiway names and squawk are examples, not verified. Phraseology: ICAO principles."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, Istanbul Tower, wind two six zero at eight, runway two zero, cleared to land runway two zero.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "runway",
+            "value": "20"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Cleared to land runway two zero, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, vacate runway via the first available taxiway, contact ground.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Vacate via first available, contact ground, Turkish one nine five three."
+      }
+    ]
+  },
+  {
+    "id": "ltfm-syn-gnd-flt02",
+    "airport": "LTFM",
+    "position": "GND",
+    "phase": "taxi",
+    "difficulty": 9,
+    "region": "turkiye",
+    "recordedAt": "2026-12-19T00:00:00Z",
+    "status": "draft",
+    "tags": [
+      "synthetic",
+      "phraseology-icao",
+      "flight-TK1953"
+    ],
+    "notes": {
+      "tr": "Sentetik, eğitim amaçlı. Pist 27L/27R Heathrow resmi SSS sayfasından; frekanslar, taksi yolu adları ve squawk örnektir, doğrulanmadan kullanılmaz. Frazeoloji: ICAO ilkeleri.",
+      "en": "Synthetic, for training. Runways 27L/27R from the Heathrow official FAQ; frequencies, taxiway names and squawk are examples, not verified. Phraseology: ICAO principles."
+    },
+    "lines": [
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, taxi to the gate via Charlie and Bravo, give way to the company vehicle, hold short of Bravo.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          },
+          {
+            "type": "taxiRoute",
+            "value": "Charlie, Bravo"
+          },
+          {
+            "type": "holdShort",
+            "value": "Bravo"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Taxi to the gate via Charlie and Bravo, hold short of Bravo, Turkish one nine five three."
+      },
+      {
+        "speaker": "ATC",
+        "text": "Turkish one nine five three, stop at the gate, shutdown approved, thank you for flying with us.",
+        "readbackItems": [
+          {
+            "type": "callsign",
+            "value": "Turkish 1953"
+          }
+        ]
+      },
+      {
+        "speaker": "PILOT",
+        "text": "Stop at the gate, Turkish one nine five three."
+      }
+    ]
   }
 ]

@@ -36,6 +36,8 @@ interface Script {
 }
 
 const dry = process.argv.includes('--dry');
+const onlyArg = process.argv.find((a) => a.startsWith('--only='));
+const only = onlyArg ? new Set(onlyArg.slice(7).split(',')) : null;
 const voices = JSON.parse(readFileSync(join(root, 'scripts/voice/voices.json'), 'utf8')) as Record<
   string,
   Record<'ATC' | 'PILOT', string[]>
@@ -227,12 +229,15 @@ async function main() {
   if (dry) return;
 
   const silence = ensureSilence();
-  const clips: unknown[] = [];
+  const clips: { id: string; [k: string]: unknown }[] = [];
   // Metin değiştiyse onay sıfırlanır: onaylanmış transkript yeni metinle geçerli sayılmaz.
   const textSame = (id: string, lines: { text: string }[]) =>
     JSON.stringify(previous.get(id)?.lines?.map((l) => l.text)) ===
     JSON.stringify(lines.map((l) => l.text));
   // Onay durumu korunur: Kaan'ın onayladığı kesitler üretimde 'draft'a dönmez.
+  const prevList = JSON.parse(readFileSync(join(root, 'data/clips.json'), 'utf8')) as {
+    id: string;
+  }[];
   const previous = new Map<
     string,
     { status?: string; transcriptStatus?: string; questions?: unknown; lines?: { text: string }[] }
@@ -243,6 +248,7 @@ async function main() {
   );
 
   for (const [index, s] of scripts.entries()) {
+    if (only && !only.has(s.id)) continue;
     const pool = voices[s.region];
     if (!pool) throw new Error(`${s.id}: bölge için ses tanımı yok (${s.region})`);
     const parts: string[] = [];
@@ -301,8 +307,15 @@ async function main() {
     console.log(`✓ ${s.id} (${total}s)`);
   }
 
-  writeFileSync(join(root, 'data/clips.json'), JSON.stringify(clips, null, 2) + '\n');
-  console.log(`data/clips.json: ${clips.length} kesit yazıldı`);
+  // --only=id,id: yalnızca bu kesitler üretilir; diğer kesitler data/clips.json'da olduğu gibi kalır.
+  const finalClips = only
+    ? [
+        ...prevList.map((c) => clips.find((x) => x.id === c.id) ?? c),
+        ...clips.filter((x) => !prevList.some((c) => c.id === x.id)),
+      ]
+    : clips;
+  writeFileSync(join(root, 'data/clips.json'), JSON.stringify(finalClips, null, 2) + '\n');
+  console.log(`data/clips.json: ${finalClips.length} kesit yazıldı`);
 }
 
 function round(n: number): number {
